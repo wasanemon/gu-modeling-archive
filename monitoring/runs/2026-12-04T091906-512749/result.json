@@ -1,0 +1,24 @@
+{
+  "started_at": "2026-12-04T09:19:06+09:00",
+  "source_url": "https://www.gu-global.com/jp/ja/men/all-item?sort=1",
+  "api_url": "https://www.gu-global.com/jp/api/commerce/v5/ja/products?path=2257&sort=1&offset=0&limit=100",
+  "run_path": "/Users/hitodekai/Desktop/photo/monitoring/runs/2026-12-04T091906-512749",
+  "baseline_updated": true,
+  "status": "success",
+  "item_count": 100,
+  "image_hash_count": 100,
+  "total_listed": 463,
+  "diff": {
+    "initial_baseline": false,
+    "entered": [],
+    "left_window": [],
+    "changed": [],
+    "reordered": [],
+    "meaningful": false
+  },
+  "candidate_count": 0,
+  "candidate_errors": {},
+  "meaningful": false,
+  "gallery": "/Users/hitodekai/Desktop/photo/monitoring/runs/2026-12-04T091906-512749/index.html",
+  "completed_at": "2026-12-04T09:19:15+09:00"
+}

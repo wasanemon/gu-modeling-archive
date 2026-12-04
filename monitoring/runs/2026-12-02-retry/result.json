@@ -1,0 +1,13 @@
+{
+  "source_url": "https://www.gu-global.com/jp/ja/men/all-item?sort=1",
+  "checked_at": "2026-12-02T02:27:08.952Z",
+  "completed_at": "2026-12-02T11:28:43.971636+09:00",
+  "status": "success",
+  "baseline_created": true,
+  "comparison_status": "initial_baseline",
+  "item_count": 100,
+  "image_hash_count": 100,
+  "method": "rendered_browser_dom",
+  "note": "初回の正常取得。既存100商品を新規公開とは扱わず、今後の比較基準とします。",
+  "report_path": "/Users/hitodekai/Desktop/photo/monitoring/runs/2026-12-02-retry/index.html"
+}

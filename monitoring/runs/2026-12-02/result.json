@@ -1,0 +1,24 @@
+{
+  "automation_id": "gu",
+  "scheduled_at": "2026-12-02T08:55:50.514+09:00",
+  "checked_at": "2026-12-02T08:56:37.116158+09:00",
+  "source_url": "https://www.gu-global.com/jp/ja/men/all-item?sort=1",
+  "status": "access_denied",
+  "comparison_status": "not_completed",
+  "http_status": 403,
+  "fetch_attempts": [
+    {
+      "method": "web_open",
+      "result": "not_accessible"
+    },
+    {
+      "method": "curl",
+      "result": "HTTP 403",
+      "exit_code": 56
+    }
+  ],
+  "item_count": null,
+  "baseline_created": false,
+  "baseline_overwritten": false,
+  "note": "一覧を取得できず初回の比較基準は未作成。新商品・並び替え・画像変更の有無は判定できません。既存アーカイブは変更していません。"
+}

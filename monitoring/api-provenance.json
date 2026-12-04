@@ -1,0 +1,16 @@
+{
+  "public_javascript_url": "https://www.gu-global.com/jp/ja/navigation/main-5f390b4ece178359d629.js",
+  "verified_at": "2026-12-04",
+  "catalog_url": "https://www.gu-global.com/jp/api/commerce/v5/ja/products?path=2257&sort=1&offset=0&limit=100",
+  "notes": [
+    "GU production MEN taxonomy id 2257",
+    "sort 1 maps to new_arrivals",
+    "GET products takes path, sort, offset, limit",
+    "Public API returned HTTP 200 without cookies, login, or custom headers."
+  ],
+  "excerpts": [
+    "EN\"}],Ao),Co),wo[da.Ts.GU]=(Ro={},Ro[da.Np.JA]=(xo={},xo[va.Bz.production]=[{id:2256,name:\"WOMEN\"},{id:2257,name:\"MEN\"},{id:2258,name:\"KIDS・TEEN\"}],xo[va.Bz.staging]=[{id:2256,name:\"WOMEN\"},{id:2257,name:\"MEN\"},{id:2258,name:\"KIDS・TEEN\"}],xo),Ro),wo),nudeDimensionUrlSuffix:(Lo={},Lo[da.Ts.UQ]=(ko={},ko[da.Np.JA]=(No={},No[sa.S.women]=\"/jp/ja/size/dimension_women.html\",No[sa.S.men]=\"/jp/ja/size/dimension_men.html\",No[sa.S.kids]=\"/jp/ja/size/dimension_kids.html\",No[sa.S.baby]=\"/jp/ja/size/dimension_baby.html\",No),ko),Lo[da.Ts.GU]=(Do={},Do[da.Np.JA]=(jo={},jo[sa.S.women]=\"/jp/ja/size/dimension_women.html\",jo[sa.S.men]=\"/jp/ja/size/dimension_men.html\",jo[sa.S.kids]=\"/jp/ja/size/dimension_kidsbaby.html\",jo[sa.S.baby]=\"/jp/ja/size/dimension_kids",
+    "t){(null==t||t>e.length)&&(t=e.length);for(var r=0,n=new Array(t);r<t;r++)n[r]=e[r];return n}var l={0:\"featured\",1:\"new_arrivals\",2:\"price_low_to_high\",3:\"price_high_to_low\",4:\"top_rated\"};var u=function(e,t){var r,o,i,a=null!==(r=l[String(e.sort)])&&void 0!==r?r:\"featured\",c=\",\"===e.q?\"\":null!==(o=e.q)&&void 0!==o?o:\"\",u=null!==(i=null==t?void 0:t.total)&&void 0!==i?i:0;(0,n.B2)(u,c,a)},s=function(e,t,r,i){var c,u,s,d=null!==(c=l[String(e.sort)])&&void 0!==c?c:\"featured\",p=\",\"===e.q?\"\":null!==(u=e.q)&&void 0!==u?u:\"\",f=null!==(s=null==t?void 0:t.total)&&void 0!==s?s:0,v=a((0,o.FZ)(r),2),h=v[0],y=v[1];(0,n.k)(f,p,d,h,y,i)},d=function(e,t,r){var o,a,c,u=null!==(o=e.q)&&void 0!==o?o:\"\",s=null!==(a=l[String(e.sort)])&&void 0!==a?a:\"featured\",d",
+    "ction(e){return Object.keys(e).reduce((function(t,r){var n=e[r];return n&&\"\"!==n&&(t[r]=n),t}),{})},t.prototype.getQueriesObject=function(e){var t,r,n=this,o=n.algorithm===c.eH.VECTOR_DATA_ENRICHMENT?c.jp.VECTOR_DATA_ENRICHMENT:n.algorithm===c.eH.VECTOR_SEARCH?c.jp.VECTOR_SEARCH:\"\";return this.reduceObjectKeys(u(u({q:this.q,path:this.getPathQuery(),colorCodes:this.colorCodes.join(\",\"),pldCodes:this.pldCodes.join(\",\"),flagCodes:d(d([],s(this.flagCodes),!1),s(this.hiddenFlagCodes),!1).join(\",\"),tagCodes:this.tagCodes.join(\",\"),sizeCodes:this.sizeCodes.join(\",\"),productIds:this.productIds.join(\",\"),sort:this.sort,priceRanges:this.priceRanges.join(\"|\"),promoId:this.promoId,storeId:1===this.inventoryCondition||2===this.inventoryCondition||0===th"
+  ]
+}

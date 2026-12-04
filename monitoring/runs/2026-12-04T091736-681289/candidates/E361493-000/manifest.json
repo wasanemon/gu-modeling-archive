@@ -1,0 +1,48 @@
+{
+  "product_key": "E361493-000",
+  "name": "マルチボーダーグローブ",
+  "url": "https://www.gu-global.com/jp/ja/products/E361493-000/00?colorDisplayCode=25",
+  "checked_at": "2026-12-04T09:18:00+09:00",
+  "photos": [
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361493/item/goods_15_361493_3x4.jpg",
+      "file": "001.jpg",
+      "sha256": "9905e6793b7742001b9346eb8ddb04421733f3767b726d52c1b33b1631849815"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361493/item/goods_25_361493_3x4.jpg",
+      "file": "002.jpg",
+      "sha256": "97c687a7dfa60570314cc92ee28faa7543c89defa9ffa4a3b7ad27edaaf0c400"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361493/sub/jpgoods_361493_sub10_3x4.jpg",
+      "file": "003.jpg",
+      "sha256": "db89d1f7f3bf3fbd4d29a83c4e967e325f2456c4eb0da1c6303f89a5f822bda3"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361493/sub/goods_361493_sub31_3x4.jpg",
+      "file": "004.jpg",
+      "sha256": "93329ab7b3988da9a5562be7cb1a9214c4c4f30c54d99c68ea9e1ebfeba7cfdc"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361493/sub/goods_361493_sub32_3x4.jpg",
+      "file": "005.jpg",
+      "sha256": "40859d0f036fe483d1027c1ad7bdd3d97e3e2624d778a9adce750f8c12a332e4"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361493/sub/goods_361493_sub51_3x4.jpg",
+      "file": "006.jpg",
+      "sha256": "9905e6793b7742001b9346eb8ddb04421733f3767b726d52c1b33b1631849815"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361493/sub/goods_361493_sub52_3x4.jpg",
+      "file": "007.jpg",
+      "sha256": "97c687a7dfa60570314cc92ee28faa7543c89defa9ffa4a3b7ad27edaaf0c400"
+    }
+  ],
+  "source_html": "saved",
+  "known_product_id": false,
+  "same_name_product_ids": [],
+  "reused_image_product_ids": [],
+  "person_identification": "未確認（顔から本人判定は行わない）"
+}

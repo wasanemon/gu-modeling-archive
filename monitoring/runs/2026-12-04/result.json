@@ -1,0 +1,33 @@
+{
+  "automation_id": "gu",
+  "scheduled_at": "2026-12-03T23:56:30.925Z",
+  "checked_at": "2026-12-04T09:10:14.650790+09:00",
+  "source_url": "https://www.gu-global.com/jp/ja/men/all-item?sort=1",
+  "status": "fetch_failed",
+  "comparison_status": "not_completed",
+  "fetch_attempts": [
+    {
+      "method": "browser_inventory",
+      "result": "available browser connections: 0"
+    },
+    {
+      "method": "native_chrome",
+      "result": "computer-use connection failed; continuation expired",
+      "elapsed_seconds": 769.6574
+    },
+    {
+      "method": "curl",
+      "http_status": 403,
+      "result": "access_denied"
+    }
+  ],
+  "item_count": null,
+  "baseline_created": false,
+  "baseline_overwritten": false,
+  "last_successful_checked_at": "2026-12-02T02:27:08.952Z",
+  "preserved_baseline_sha256": "e8911c6ed7e103fd9cf9cd2528ffc8af79763edc946a6a971058d7a1f8b6ca2c",
+  "consecutive_failed_daily_checks": 2,
+  "notification_decision": "DONT_NOTIFY",
+  "notification_reason": "前日通知済みの取得障害が継続し、新たな商品情報や対応事項はない。",
+  "note": "ブラウザ接続がなく、ネイティブChromeの接続も失敗。通常HTTP取得は403。12月2日の100商品・画像ハッシュの比較基準を維持し、商品更新の有無は未判定。"
+}
