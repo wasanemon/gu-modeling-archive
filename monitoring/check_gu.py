@@ -80,7 +80,7 @@ def thumbnail(url):
     return urlunsplit((u.scheme, u.netloc, u.path, urlencode(q), ''))
 
 
-def normalize(payload):
+def normalize(payload, fetch=None, resolution_dir=None):
     if payload.get('status') != 'ok':
         raise FetchError('Catalog response status is not ok')
     r = payload['result']
@@ -94,10 +94,29 @@ def normalize(payload):
         color = p['representativeColorDisplayCode']
         if not re.fullmatch(r'E\d{6}-\d{3}', key) or not re.fullmatch(r'\d{2}', p['priceGroup']):
             raise FetchError('Unexpected product identifier')
+        main_image = p.get('images', {}).get('main', {}).get(color, {}).get('image')
+        image_source = 'catalog'
+        if not main_image and fetch is not None:
+            # The catalog can omit a sold-out color while still selecting it as
+            # representative. Resolve that exact color from public details;
+            # never silently substitute a different color or invent an image URL.
+            endpoint = f'{API}/products/{key}/price-groups/{p["priceGroup"]}/details'
+            details = json.loads(fetch(endpoint))
+            if resolution_dir is not None:
+                write_json(resolution_dir / (key + '.json'), details)
+            product = details.get('result', {})
+            if (details.get('status') != 'ok' or product.get('productId') != key
+                    or product.get('priceGroup') != p['priceGroup']):
+                raise FetchError('Mismatched image detail response: ' + key)
+            main_image = product.get('images', {}).get('main', {}).get(color, {}).get('image')
+            image_source = 'product_details'
+        if not isinstance(main_image, str) or not main_image:
+            raise FetchError(f'Missing representative image: {key}, color {color}')
         canonical = f'https://www.gu-global.com/jp/ja/products/{key}/{p["priceGroup"]}'
         items.append(dict(rank=rank, product_key=key, name=p['name'],
             canonical_url=canonical, url=canonical + '?colorDisplayCode=' + color,
-            price_group=p['priceGroup'], image_url=thumbnail(p['images']['main'][color]['image'])))
+            price_group=p['priceGroup'], image_url=thumbnail(main_image),
+            image_source=image_source, representative_color=color))
     if len({x['product_key'] for x in items}) != len(items):
         raise FetchError('Duplicate product IDs in catalog')
     return items, page['total']
@@ -226,7 +245,7 @@ def run_check(root=ROOT, fetch=None):
     try:
         raw = fetch(CATALOG)
         (run / 'catalog-response.json').write_bytes(raw)
-        items, total = normalize(json.loads(raw))
+        items, total = normalize(json.loads(raw), fetch, run / 'image-metadata')
         def download(item):
             dest = run / 'images' / (item['product_key'] + '.jpg')
             item['image_sha256'] = save_image(fetch, item['image_url'], dest)

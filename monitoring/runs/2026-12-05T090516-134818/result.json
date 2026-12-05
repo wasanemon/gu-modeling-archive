@@ -1,0 +1,13 @@
+{
+  "started_at": "2026-12-05T09:05:16+09:00",
+  "source_url": "https://www.gu-global.com/jp/ja/men/all-item?sort=1",
+  "api_url": "https://www.gu-global.com/jp/api/commerce/v5/ja/products?path=2257&sort=1&offset=0&limit=100",
+  "run_path": "/Users/hitodekai/Desktop/photo/monitoring/runs/2026-12-05T090516-134818",
+  "baseline_updated": false,
+  "previous_status": "failed",
+  "status": "failed",
+  "error": "'07'",
+  "error_type": "parse_or_io_error",
+  "meaningful": false,
+  "completed_at": "2026-12-05T09:05:18+09:00"
+}

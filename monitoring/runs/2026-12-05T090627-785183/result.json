@@ -1,0 +1,171 @@
+{
+  "started_at": "2026-12-05T09:06:27+09:00",
+  "source_url": "https://www.gu-global.com/jp/ja/men/all-item?sort=1",
+  "api_url": "https://www.gu-global.com/jp/api/commerce/v5/ja/products?path=2257&sort=1&offset=0&limit=100",
+  "run_path": "/Users/hitodekai/Desktop/photo/monitoring/runs/2026-12-05T090627-785183",
+  "baseline_updated": true,
+  "previous_status": "failed",
+  "status": "success",
+  "item_count": 100,
+  "image_hash_count": 100,
+  "total_listed": 465,
+  "diff": {
+    "initial_baseline": false,
+    "entered": [
+      "E360451-000"
+    ],
+    "left_window": [
+      "E361599-000"
+    ],
+    "changed": [
+      {
+        "product_key": "E362251-000",
+        "fields": [
+          "image_url",
+          "image_sha256"
+        ],
+        "before": {
+          "image_url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362251/item/jpgoods_30_362251_3x4.jpg?width=300",
+          "image_sha256": "09ce1fa1f03336b97ac4a0d92c27b6e274d6e456a870aa3859b255eafb544517"
+        },
+        "after": {
+          "image_url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362251/item/jpgoods_09_362251_3x4.jpg?width=300",
+          "image_sha256": "c48106c50b15e822725f6f4b8b0e9d2e6615ab38829dcca810714431f11f8b7b"
+        }
+      }
+    ],
+    "reordered": [
+      {
+        "product_key": "E360440-000",
+        "before": 75,
+        "after": 76
+      },
+      {
+        "product_key": "E361849-000",
+        "before": 76,
+        "after": 77
+      },
+      {
+        "product_key": "E361344-000",
+        "before": 77,
+        "after": 78
+      },
+      {
+        "product_key": "E361827-001",
+        "before": 78,
+        "after": 79
+      },
+      {
+        "product_key": "E361827-000",
+        "before": 79,
+        "after": 80
+      },
+      {
+        "product_key": "E361825-001",
+        "before": 80,
+        "after": 81
+      },
+      {
+        "product_key": "E361825-000",
+        "before": 81,
+        "after": 82
+      },
+      {
+        "product_key": "E361730-002",
+        "before": 82,
+        "after": 83
+      },
+      {
+        "product_key": "E361730-001",
+        "before": 83,
+        "after": 84
+      },
+      {
+        "product_key": "E361730-000",
+        "before": 84,
+        "after": 85
+      },
+      {
+        "product_key": "E361587-001",
+        "before": 85,
+        "after": 86
+      },
+      {
+        "product_key": "E361587-000",
+        "before": 86,
+        "after": 87
+      },
+      {
+        "product_key": "E361311-001",
+        "before": 87,
+        "after": 88
+      },
+      {
+        "product_key": "E361311-000",
+        "before": 88,
+        "after": 89
+      },
+      {
+        "product_key": "E361125-000",
+        "before": 89,
+        "after": 90
+      },
+      {
+        "product_key": "E360793-000",
+        "before": 90,
+        "after": 91
+      },
+      {
+        "product_key": "E361738-000",
+        "before": 91,
+        "after": 92
+      },
+      {
+        "product_key": "E361737-000",
+        "before": 92,
+        "after": 93
+      },
+      {
+        "product_key": "E361703-000",
+        "before": 93,
+        "after": 94
+      },
+      {
+        "product_key": "E361666-000",
+        "before": 94,
+        "after": 95
+      },
+      {
+        "product_key": "E361299-000",
+        "before": 95,
+        "after": 96
+      },
+      {
+        "product_key": "E360903-000",
+        "before": 96,
+        "after": 97
+      },
+      {
+        "product_key": "E363338-000",
+        "before": 97,
+        "after": 98
+      },
+      {
+        "product_key": "E361838-000",
+        "before": 98,
+        "after": 99
+      },
+      {
+        "product_key": "E361740-000",
+        "before": 99,
+        "after": 100
+      }
+    ],
+    "meaningful": true
+  },
+  "candidate_count": 2,
+  "candidate_errors": {},
+  "meaningful": true,
+  "gallery": "/Users/hitodekai/Desktop/photo/monitoring/runs/2026-12-05T090627-785183/index.html",
+  "completed_at": "2026-12-05T09:07:47+09:00"
+}
