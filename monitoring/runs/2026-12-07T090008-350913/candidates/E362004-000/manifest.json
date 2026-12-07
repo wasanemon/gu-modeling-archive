@@ -1,0 +1,63 @@
+{
+  "product_key": "E362004-000",
+  "name": "ドライボクサーパンツ(メッシュ)",
+  "url": "https://www.gu-global.com/jp/ja/products/E362004-000/00?colorDisplayCode=07",
+  "checked_at": "2026-12-07T09:05:38+09:00",
+  "photos": [
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362004/item/goods_24_362004_3x4.jpg",
+      "file": "001.jpg",
+      "sha256": "c39298fc4d4eec4a780431f850e35c379b868c63925af2c211fe74dfcdf39d28"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362004/item/goods_69_362004_3x4.jpg",
+      "file": "002.jpg",
+      "sha256": "456a62c62b021da14c35637c7de874c0c8a1a55abe7a7a2a099863af5723b530"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362004/item/goods_07_362004_3x4.jpg",
+      "file": "003.jpg",
+      "sha256": "2ca3c836097b26336ca5fece7355bd3c0a907faa2f10a87630e08e9ce5c1d752"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362004/item/goods_09_362004_3x4.jpg",
+      "file": "004.jpg",
+      "sha256": "d9b7ef95a0301a5048d2e1154aa083389d236ce05eb4c900dfae001866162a0d"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362004/sub/goods_362004_sub51_3x4.jpg",
+      "file": "005.jpg",
+      "sha256": "2ca3c836097b26336ca5fece7355bd3c0a907faa2f10a87630e08e9ce5c1d752"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362004/sub/goods_362004_sub52_3x4.jpg",
+      "file": "006.jpg",
+      "sha256": "d9b7ef95a0301a5048d2e1154aa083389d236ce05eb4c900dfae001866162a0d"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362004/sub/goods_362004_sub53_3x4.jpg",
+      "file": "007.jpg",
+      "sha256": "c39298fc4d4eec4a780431f850e35c379b868c63925af2c211fe74dfcdf39d28"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362004/sub/goods_362004_sub54_3x4.jpg",
+      "file": "008.jpg",
+      "sha256": "456a62c62b021da14c35637c7de874c0c8a1a55abe7a7a2a099863af5723b530"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362004/sub/goods_362004_sub81_3x4.jpg",
+      "file": "009.jpg",
+      "sha256": "940302c6d791d7b49a94ab6e10094fdb2c3063de0230359beac4664ba33a6ebe"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362004/sub/goods_362004_sub82_3x4.jpg",
+      "file": "010.jpg",
+      "sha256": "cccf688a62c25ed2a1196fa0ea4a19c02f8c1da88a5c988d12d5cfbc57de9d96"
+    }
+  ],
+  "source_html": "saved",
+  "known_product_id": false,
+  "same_name_product_ids": [],
+  "reused_image_product_ids": [],
+  "person_identification": "未確認（顔から本人判定は行わない）"
+}

@@ -1,0 +1,340 @@
+{
+  "status": "ok",
+  "result": {
+    "breadcrumbs": {
+      "gender": {
+        "id": "2257",
+        "level": 1,
+        "name": "MEN",
+        "locale": "MEN"
+      },
+      "class": {
+        "id": "36382",
+        "level": 2,
+        "name": "underwear",
+        "locale": "インナー・下着"
+      },
+      "category": {
+        "id": "36507",
+        "level": 3,
+        "name": "boxers",
+        "locale": "ボクサーパンツ・トランクス"
+      },
+      "subcategory": {
+        "id": "36911",
+        "level": 4,
+        "name": "dry",
+        "locale": "ドライボクサーパンツ（レギュラー）"
+      }
+    },
+    "careInstruction": "濃色は単独洗いして下さい。 生成り・淡色には蛍光増白剤の入っていない洗剤をご使用下さい。 水洗い後の乾燥機のご使用はお避け下さい。 クリーニングネットを使用して下さい。",
+    "colors": [
+      {
+        "code": "GCL06",
+        "displayCode": "06",
+        "name": "GRAY",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "GRAY"
+      },
+      {
+        "code": "GCL09",
+        "displayCode": "09",
+        "name": "BLACK",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BLACK"
+      },
+      {
+        "code": "GCL57",
+        "displayCode": "57",
+        "name": "OLIVE",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "GREEN"
+      },
+      {
+        "code": "GCL69",
+        "displayCode": "69",
+        "name": "NAVY",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BLUE"
+      }
+    ],
+    "composition": "本体:ポリエステル94%(リサイクルポリエステル繊維を100%使用)・ポリウレタン6%,ウエスト部分:ポリエステル90%・ポリウレタン10%または本体:ポリエステル96%(リサイクルポリエステル繊維を100%使用)・ポリウレタン4%,ウエスト部分:ポリエステル90%・ポリウレタン10%のうちどちらかの組成の商品をお送りします。お客様にてお選び頂くことはできません。",
+    "designDetail": "",
+    "freeInformation": "<br><br>【注意事項】<br>※XXL・3XLサイズは、オンラインストアのみでの販売となります。​",
+    "genderName": "men",
+    "genderCategory": "MEN",
+    "sizeGender": "MEN",
+    "topCategories": [
+      "men"
+    ],
+    "images": {
+      "chip": {
+        "57": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362007/chip/goods_57_362007_chip.jpg",
+        "69": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362007/chip/goods_69_362007_chip.jpg",
+        "06": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362007/chip/goods_06_362007_chip.jpg",
+        "09": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362007/chip/goods_09_362007_chip.jpg"
+      },
+      "main": {
+        "57": {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362007/item/goods_57_362007_3x4.jpg",
+          "model": [],
+          "productCombinations": [],
+          "showProductsInImageLink": false
+        },
+        "69": {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362007/item/goods_69_362007_3x4.jpg",
+          "model": [],
+          "productCombinations": [],
+          "showProductsInImageLink": false
+        },
+        "06": {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362007/item/goods_06_362007_3x4.jpg",
+          "model": [],
+          "productCombinations": [],
+          "showProductsInImageLink": false
+        },
+        "09": {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362007/item/goods_09_362007_3x4.jpg",
+          "model": [],
+          "productCombinations": [],
+          "showProductsInImageLink": false
+        }
+      },
+      "sub": [
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362007/sub/goods_362007_sub51_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362007/sub/goods_362007_sub52_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362007/sub/goods_362007_sub53_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362007/sub/goods_362007_sub54_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362007/sub/goods_362007_sub81_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362007/sub/goods_362007_sub82_3x4.jpg",
+          "showProductsInImageLink": false
+        }
+      ]
+    },
+    "l1Ids": [
+      "362007"
+    ],
+    "longDescription": "- 編み柄でリーフのデザインを表現。<br>- さらっとしたはき心地でオールシーズン快適。<br>- 汗をかいても素早く吸収し乾燥する吸汗速乾機能付きなので、蒸れにくく快適に着用できます。<br>- 伸縮性のあるストレッチ素材なので、動きやすく、最適なフィット感を実現します。<br>- においの元になる雑菌の増殖を抑制し、嫌なにおいを抑える抗菌防臭機能付きです。<br><br>【機能と素材について】<br>- この商品はリサイクル素材を使用。リサイクル素材の使用混率は素材・お手入れを参照。",
+    "name": "ドライボクサーパンツ(リーフ)",
+    "priceGroup": "00",
+    "productId": "E362007-000",
+    "productLifeCycleData": {
+      "isDiscontinuedProduct": false
+    },
+    "productType": "unknown",
+    "plds": [
+      {
+        "code": "GPT000",
+        "displayCode": "000",
+        "name": "-",
+        "display": {
+          "showFlag": false,
+          "chipType": 0
+        }
+      }
+    ],
+    "rating": {},
+    "representative": {
+      "color": {
+        "code": "GCL06",
+        "displayCode": "06",
+        "name": "GRAY",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "GRAY"
+      },
+      "communicationCode": "362007-06-003-000",
+      "l2Id": "10132926",
+      "pld": {
+        "code": "GPT000",
+        "displayCode": "000",
+        "name": "-",
+        "display": {
+          "showFlag": false,
+          "chipType": 0
+        }
+      },
+      "sales": true,
+      "salesType": "NORMAL",
+      "searchInStoresAvailable": true,
+      "size": {
+        "code": "GML003",
+        "displayCode": "003",
+        "name": "S",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      "flags": {
+        "priceFlags": [
+          {
+            "id": 35,
+            "code": "appmemberLimited",
+            "name": "アプリ会員まとめ買い",
+            "type": "price_flag",
+            "effectiveTime": {
+              "start": 1790701298,
+              "end": 1924966800
+            },
+            "detail": "",
+            "flagColor": "discount",
+            "nameWording": {
+              "flagWithTime": "text_membership_exclusive_multibuy_logged_in_app",
+              "substitutions": {
+                "flagName": "アプリ会員特別価格"
+              }
+            }
+          }
+        ],
+        "productFlags": [
+          {
+            "id": 22,
+            "code": "salesStart",
+            "name": "新作",
+            "type": "product_flag",
+            "effectiveTime": {
+              "start": 1796587200,
+              "end": 1797796800
+            },
+            "detail": "",
+            "flagColor": "normal"
+          },
+          {
+            "id": 17,
+            "code": "extraLargeStoreOnly",
+            "name": "リサイクル素材",
+            "type": "product_flag",
+            "effectiveTime": {},
+            "detail": "",
+            "flagColor": "normal"
+          }
+        ]
+      }
+    },
+    "prices": {
+      "base": {
+        "currency": {
+          "code": "JPY",
+          "symbol": "¥"
+        },
+        "value": 490
+      },
+      "promo": null,
+      "isDualPrice": false,
+      "taxPolicy": "INCLUSIVE"
+    },
+    "taxPolicy": "INCLUSIVE",
+    "shortDescription": "",
+    "sizeChartUrl": "",
+    "sizeInformation": "",
+    "sizes": [
+      {
+        "code": "GML003",
+        "displayCode": "003",
+        "name": "S",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      {
+        "code": "GML004",
+        "displayCode": "004",
+        "name": "M",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      {
+        "code": "GML005",
+        "displayCode": "005",
+        "name": "L",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      {
+        "code": "GML006",
+        "displayCode": "006",
+        "name": "XL",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      {
+        "code": "GML007",
+        "displayCode": "007",
+        "name": "XXL",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      {
+        "code": "GML008",
+        "displayCode": "008",
+        "name": "3XL",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      }
+    ],
+    "washingInformation": "洗濯機",
+    "promoInfo": {
+      "promoId": "1233893",
+      "promoConditionText": "3点1290円、4点目以降1点につき430円",
+      "promotionText": "",
+      "promoType": 1002
+    },
+    "writeReviewAvailable": true,
+    "nextModelProducts": [],
+    "tags": [],
+    "countriesOfOrigin": [
+      {
+        "lid": "text_country_cn",
+        "code": "CN"
+      },
+      {
+        "lid": "text_country_kh",
+        "code": "KH"
+      }
+    ],
+    "productTypeKr": "",
+    "isBestSeller": false
+  }
+}

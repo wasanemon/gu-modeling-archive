@@ -1,0 +1,332 @@
+{
+  "status": "ok",
+  "result": {
+    "breadcrumbs": {
+      "gender": {
+        "id": "2257",
+        "level": 1,
+        "name": "MEN",
+        "locale": "MEN"
+      },
+      "class": {
+        "id": "36380",
+        "level": 2,
+        "name": "pants",
+        "locale": "パンツ"
+      },
+      "category": {
+        "id": "36497",
+        "level": 3,
+        "name": "jeans",
+        "locale": "デニム・ジーンズ"
+      },
+      "subcategory": {
+        "id": "36869",
+        "level": 4,
+        "name": "straight",
+        "locale": "ストレートジーンズ"
+      }
+    },
+    "careInstruction": "この商品は汗や雨等で湿った状態、または摩擦によって、他の物に色移りすることがありますのでご注意下さい。淡色のもの(ソファー、靴、バッグ、車のシートなど)との組み合わせはお避け下さい。色落ちすることがありますので、他の物(特に白、淡色)とのお洗濯はお避け下さい。生成り・淡色には蛍光増白剤の入っていない洗剤をご使用下さい。長時間の水への浸漬はお避け下さい。洗濯後は速やかに形を整えて陰干しをして下さい。水洗い後の乾燥機のご使用はお避け下さい。 生地の特性上、若干縮むことがあります。 長時間日光や照明にさらされると色の褪せる場合があります。 ご使用の際はご注意下さい。また、長く保管される場合は日陰に保管して下さい。",
+    "colors": [
+      {
+        "code": "GCL69",
+        "displayCode": "69",
+        "name": "NAVY",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BLUE"
+      }
+    ],
+    "composition": "綿100%(リサイクル綿繊維を20%使用)",
+    "designDetail": "",
+    "freeInformation": "<br><br>【注意事項】<br>※補正対象商品：股下補正後、デザインやイメージが異なる場合がございます。予めご了承ください。",
+    "genderName": "men",
+    "genderCategory": "MEN",
+    "sizeGender": "MEN",
+    "topCategories": [
+      "men"
+    ],
+    "images": {
+      "chip": {
+        "69": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362958/chip/goods_69_362958_chip.jpg"
+      },
+      "main": {
+        "69": {
+          "image": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362958/item/jpgoods_69_362958_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1639",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "187"
+                },
+                "us": {
+                  "height": "73.6"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362958",
+                  "sampleCode": "327H001F",
+                  "colorCode": "69",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362099",
+                  "sampleCode": "317H001A",
+                  "colorCode": "37",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361862",
+                  "sampleCode": "337H014I",
+                  "colorCode": "61",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361889",
+                  "sampleCode": "347N001A",
+                  "colorCode": "00",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "360732",
+                  "sampleCode": "376F072A",
+                  "colorCode": "54",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "360788",
+                  "sampleCode": "366F014A",
+                  "colorCode": "09",
+                  "sizeCode": "GSH280"
+                },
+                {
+                  "itemId": "362105",
+                  "sampleCode": "367H088A",
+                  "colorCode": "09",
+                  "sizeCode": "NCL999"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        }
+      },
+      "sub": [
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362958/sub/jpgoods_362958_sub18_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362958/sub/jpgoods_362958_sub19_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362958/sub/goods_362958_sub51_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362958/sub/goods_362958_sub52_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362958/sub/goods_362958_sub81_3x4.jpg",
+          "showProductsInImageLink": false
+        }
+      ]
+    },
+    "l1Ids": [
+      "362958"
+    ],
+    "longDescription": "- スタイリングの汎用性が高いレギュラーフィット。<br>- ほどよい肉感でシーズン問わず着用できる、本格的なデニム素材。<br>- 適度なウォッシュ感で幅広いスタイリングに合わせやすい。<br>- ジャストサイズでオーセンティックなスタイリングを楽しむのはもちろん、ワンサイズアップして少しワイドに着用するのもおすすめ。",
+    "name": "ストレートジーンズ(ステイカラー)(丈長め)",
+    "priceGroup": "00",
+    "productId": "E362958-000",
+    "productLifeCycleData": {
+      "isDiscontinuedProduct": false
+    },
+    "productType": "unknown",
+    "plds": [
+      {
+        "code": "GPT000",
+        "displayCode": "000",
+        "name": "-",
+        "display": {
+          "showFlag": false,
+          "chipType": 0
+        }
+      }
+    ],
+    "rating": {},
+    "representative": {
+      "color": {
+        "code": "GCL69",
+        "displayCode": "69",
+        "name": "NAVY",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BLUE"
+      },
+      "communicationCode": "362958-69-002-000",
+      "l2Id": "09898073",
+      "pld": {
+        "code": "GPT000",
+        "displayCode": "000",
+        "name": "-",
+        "display": {
+          "showFlag": false,
+          "chipType": 0
+        }
+      },
+      "sales": true,
+      "salesType": "NORMAL",
+      "searchInStoresAvailable": false,
+      "size": {
+        "code": "GML002",
+        "displayCode": "002",
+        "name": "XS",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      "flags": {
+        "priceFlags": [],
+        "productFlags": [
+          {
+            "id": 22,
+            "code": "salesStart",
+            "name": "新作",
+            "type": "product_flag",
+            "effectiveTime": {
+              "start": 1796587200,
+              "end": 1797796800
+            },
+            "detail": "",
+            "flagColor": "normal"
+          },
+          {
+            "id": 24,
+            "code": "onlineOnly",
+            "name": "オンライン商品",
+            "type": "product_flag",
+            "effectiveTime": {
+              "start": 1786910400
+            },
+            "detail": "",
+            "flagColor": "normal"
+          }
+        ]
+      }
+    },
+    "prices": {
+      "base": {
+        "currency": {
+          "code": "JPY",
+          "symbol": "¥"
+        },
+        "value": 2990
+      },
+      "promo": null,
+      "isDualPrice": false,
+      "taxPolicy": "INCLUSIVE"
+    },
+    "taxPolicy": "INCLUSIVE",
+    "shortDescription": "",
+    "sizeChartUrl": "",
+    "sizeInformation": "",
+    "sizes": [
+      {
+        "code": "GML002",
+        "displayCode": "002",
+        "name": "XS",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      {
+        "code": "GML003",
+        "displayCode": "003",
+        "name": "S",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      {
+        "code": "GML004",
+        "displayCode": "004",
+        "name": "M",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      {
+        "code": "GML005",
+        "displayCode": "005",
+        "name": "L",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      {
+        "code": "GML006",
+        "displayCode": "006",
+        "name": "XL",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      {
+        "code": "GML007",
+        "displayCode": "007",
+        "name": "XXL",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      {
+        "code": "GML008",
+        "displayCode": "008",
+        "name": "3XL",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      }
+    ],
+    "washingInformation": "洗濯機",
+    "alterationId": 45,
+    "writeReviewAvailable": true,
+    "nextModelProducts": [],
+    "tags": [],
+    "countriesOfOrigin": [
+      {
+        "lid": "text_country_kh",
+        "code": "KH"
+      }
+    ],
+    "productTypeKr": "",
+    "isBestSeller": false
+  }
+}

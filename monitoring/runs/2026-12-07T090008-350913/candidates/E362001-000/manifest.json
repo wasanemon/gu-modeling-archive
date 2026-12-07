@@ -1,0 +1,68 @@
+{
+  "product_key": "E362001-000",
+  "name": "アンクルソックス(ライン)",
+  "url": "https://www.gu-global.com/jp/ja/products/E362001-000/00?colorDisplayCode=65",
+  "checked_at": "2026-12-07T09:06:08+09:00",
+  "photos": [
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362001/item/goods_15_362001_3x4.jpg",
+      "file": "001.jpg",
+      "sha256": "1fa933b4ffdf6c8972870d19d639d616b89b5da19acf18739dfc2f7b99abd422"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362001/item/goods_62_362001_3x4.jpg",
+      "file": "002.jpg",
+      "sha256": "47c327c915917b4ea2fbb6a949021c34b554f24c97b803ba01e14fc02b583667"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362001/item/goods_65_362001_3x4.jpg",
+      "file": "003.jpg",
+      "sha256": "b78aa2f1e59b24c8238b34b9381d607a5e1ec9e2e4f4e5dde6662f06160b2c8b"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362001/item/goods_76_362001_3x4.jpg",
+      "file": "004.jpg",
+      "sha256": "889761f41b5e66e70e0c2864f2a1b6c4a0ca6193a61ec4c7915c82bef2474ed3"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362001/item/goods_89_362001_3x4.jpg",
+      "file": "005.jpg",
+      "sha256": "dad432247cfb552a6a1e3735d172085c2a97022ea07c1929a220969d5944307d"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362001/sub/goods_362001_sub31_3x4.jpg",
+      "file": "006.jpg",
+      "sha256": "e30d10982a4b723d37930051c81bca8e67c07bc21ffa69d2d36fceff82c8eaea"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362001/sub/goods_362001_sub51_3x4.jpg",
+      "file": "007.jpg",
+      "sha256": "1fa933b4ffdf6c8972870d19d639d616b89b5da19acf18739dfc2f7b99abd422"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362001/sub/goods_362001_sub52_3x4.jpg",
+      "file": "008.jpg",
+      "sha256": "47c327c915917b4ea2fbb6a949021c34b554f24c97b803ba01e14fc02b583667"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362001/sub/goods_362001_sub53_3x4.jpg",
+      "file": "009.jpg",
+      "sha256": "b78aa2f1e59b24c8238b34b9381d607a5e1ec9e2e4f4e5dde6662f06160b2c8b"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362001/sub/goods_362001_sub54_3x4.jpg",
+      "file": "010.jpg",
+      "sha256": "889761f41b5e66e70e0c2864f2a1b6c4a0ca6193a61ec4c7915c82bef2474ed3"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362001/sub/goods_362001_sub55_3x4.jpg",
+      "file": "011.jpg",
+      "sha256": "dad432247cfb552a6a1e3735d172085c2a97022ea07c1929a220969d5944307d"
+    }
+  ],
+  "source_html": "saved",
+  "known_product_id": false,
+  "same_name_product_ids": [],
+  "reused_image_product_ids": [],
+  "person_identification": "未確認（顔から本人判定は行わない）"
+}

@@ -1,0 +1,287 @@
+{
+  "status": "ok",
+  "result": {
+    "breadcrumbs": {
+      "gender": {
+        "id": "2257",
+        "level": 1,
+        "name": "MEN",
+        "locale": "MEN"
+      },
+      "class": {
+        "id": "156101",
+        "level": 2,
+        "name": "all-item",
+        "locale": "すべてのアイテム"
+      },
+      "category": {
+        "id": "156122",
+        "level": 3,
+        "name": "shoes",
+        "locale": "シューズ"
+      },
+      "subcategory": {
+        "id": "156259",
+        "level": 4,
+        "name": "sneakers",
+        "locale": "スニーカー"
+      }
+    },
+    "careInstruction": "この商品は樹脂加工品です。素材の特性上、時間の経過と共に劣化が生じます。また空気中の湿度や紫外線、熱や汚れ等により、劣化が促進される場合がありますのでご注意下さい。風通しの良い所で十分乾燥を行った後、着用・保管して下さい。 汗や雨等で湿った状態、または摩擦によって、他の物に色移りすることがありますのでご注意下さい。少しの汚れを落とす場合、乾いた布に中性洗剤を用いて軽く拭き取ってください。火のそばに置くと、酸化又は変形することがあります。油を引いてある場所でのご使用は避けて下さい。 滑りやすい場所でのご使用はスリップ、転倒の原因ともなりますので十分ご注意下さい。 合成皮革（銀面タイプ）は、溶剤（例：アルコール成分の入った液体、消毒水、香水、消臭剤など）が付着した場合に、白化する可能性がありますので、付着しないようにご注意ください。防水スプレーなどを使用する場合は、必ず目立たない場所で試してから使用してください。",
+    "colors": [
+      {
+        "code": "GCL01",
+        "displayCode": "01",
+        "name": "OFF WHITE",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "WHITE"
+      },
+      {
+        "code": "GCL09",
+        "displayCode": "09",
+        "name": "BLACK",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BLACK"
+      }
+    ],
+    "composition": "甲材:合成皮革,底材:合成底",
+    "designDetail": "",
+    "freeInformation": "<br><br>【注意事項】<br>※29サイズは、オンラインストアのみでの販売となります。​",
+    "genderName": "men",
+    "genderCategory": "MEN",
+    "sizeGender": "MEN",
+    "topCategories": [
+      "men"
+    ],
+    "images": {
+      "chip": {
+        "01": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362284/chip/goods_01_362284_chip.jpg",
+        "09": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362284/chip/goods_09_362284_chip.jpg"
+      },
+      "features": [
+        {
+          "imageUrl": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362284/feature/jpgoods_362284_feature1.jpg",
+          "text": "ホキシングテープを幅広く取ったことによる、丸みのあるやわらかなシルエットが特徴。ハトメの多いデザインで、カジュアルからきれいめまでさまざまなスタイリングに合わせやすい。"
+        },
+        {
+          "imageUrl": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362284/feature/jpgoods_362284_feature2.jpg",
+          "text": "はき口は足当たりがよいデザイン。"
+        },
+        {
+          "imageUrl": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362284/feature/jpgoods_362284_feature3.jpg",
+          "text": "材料と硬度を見直し、適度な反発力があるオリジナル設計のインソールで快適なはき心地。"
+        }
+      ],
+      "main": {
+        "01": {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362284/item/goods_01_362284_3x4.jpg",
+          "model": [],
+          "productCombinations": [],
+          "showProductsInImageLink": false
+        },
+        "09": {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362284/item/goods_09_362284_3x4.jpg",
+          "model": [],
+          "productCombinations": [],
+          "showProductsInImageLink": false
+        }
+      },
+      "sub": [
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362284/sub/goods_362284_sub31_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362284/sub/goods_362284_sub32_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362284/sub/goods_362284_sub33_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362284/sub/goods_362284_sub51_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362284/sub/goods_362284_sub52_3x4.jpg",
+          "showProductsInImageLink": false
+        }
+      ]
+    },
+    "l1Ids": [
+      "362284"
+    ],
+    "longDescription": "- 足なりにそったワイド設計で、つま先部分に自然なゆとりを生み、快適なはき心地を実現。<br>- 高級感のある素材で、やわらかくしなやかな質感が特徴。<br>- アウトソールは屈曲性があり、歩きやすい。<br>- ユニセックスに対応。",
+    "name": "フェイクレザースニーカー",
+    "priceGroup": "00",
+    "productId": "E362284-000",
+    "productLifeCycleData": {
+      "isDiscontinuedProduct": false
+    },
+    "productType": "unknown",
+    "plds": [
+      {
+        "code": "GPT000",
+        "displayCode": "000",
+        "name": "-",
+        "display": {
+          "showFlag": false,
+          "chipType": 0
+        }
+      }
+    ],
+    "rating": {},
+    "representative": {
+      "color": {
+        "code": "GCL01",
+        "displayCode": "01",
+        "name": "OFF WHITE",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "WHITE"
+      },
+      "communicationCode": "362284-01-250-000",
+      "l2Id": "10174235",
+      "pld": {
+        "code": "GPT000",
+        "displayCode": "000",
+        "name": "-",
+        "display": {
+          "showFlag": false,
+          "chipType": 0
+        }
+      },
+      "sales": true,
+      "salesType": "NORMAL",
+      "searchInStoresAvailable": true,
+      "size": {
+        "code": "GSH250",
+        "displayCode": "250",
+        "name": "25.0cm",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      "flags": {
+        "priceFlags": [],
+        "productFlags": [
+          {
+            "id": 22,
+            "code": "salesStart",
+            "name": "新作",
+            "type": "product_flag",
+            "effectiveTime": {
+              "start": 1796587200,
+              "end": 1797796800
+            },
+            "detail": "",
+            "flagColor": "normal"
+          }
+        ]
+      }
+    },
+    "prices": {
+      "base": {
+        "currency": {
+          "code": "JPY",
+          "symbol": "¥"
+        },
+        "value": 2990
+      },
+      "promo": null,
+      "isDualPrice": false,
+      "taxPolicy": "INCLUSIVE"
+    },
+    "taxPolicy": "INCLUSIVE",
+    "shortDescription": "",
+    "sizeChartUrl": "",
+    "sizeInformation": "",
+    "sizes": [
+      {
+        "code": "GSH230",
+        "displayCode": "230",
+        "name": "23.0cm",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      {
+        "code": "GSH240",
+        "displayCode": "240",
+        "name": "24.0cm",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      {
+        "code": "GSH250",
+        "displayCode": "250",
+        "name": "25.0cm",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      {
+        "code": "GSH260",
+        "displayCode": "260",
+        "name": "26.0cm",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      {
+        "code": "GSH270",
+        "displayCode": "270",
+        "name": "27.0cm",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      {
+        "code": "GSH280",
+        "displayCode": "280",
+        "name": "28.0cm",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      {
+        "code": "GSH290",
+        "displayCode": "290",
+        "name": "29.0cm",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      }
+    ],
+    "washingInformation": "-",
+    "writeReviewAvailable": true,
+    "nextModelProducts": [],
+    "tags": [],
+    "countriesOfOrigin": [
+      {
+        "lid": "text_country_cn",
+        "code": "CN"
+      }
+    ],
+    "productTypeKr": "",
+    "isBestSeller": false
+  }
+}

@@ -1,0 +1,317 @@
+{
+  "status": "ok",
+  "result": {
+    "breadcrumbs": {
+      "gender": {
+        "id": "2257",
+        "level": 1,
+        "name": "MEN",
+        "locale": "MEN"
+      },
+      "class": {
+        "id": "36382",
+        "level": 2,
+        "name": "underwear",
+        "locale": "インナー・下着"
+      },
+      "category": {
+        "id": "36509",
+        "level": 3,
+        "name": "socks",
+        "locale": "ソックス・靴下"
+      },
+      "subcategory": {
+        "id": "36920",
+        "level": 4,
+        "name": "anklesocks",
+        "locale": "ハーフソックス・アンクルソックス"
+      }
+    },
+    "careInstruction": "濃色は色落ちする可能性がありますので、他の物(特に白、淡色)とのお洗濯はお避け下さい。水洗い後の乾燥機の使用は避け、口ゴムを上にして陰干ししてください。",
+    "colors": [
+      {
+        "code": "GCL65",
+        "displayCode": "65",
+        "name": "BLUE",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BLUE"
+      },
+      {
+        "code": "GCL15",
+        "displayCode": "15",
+        "name": "RED",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "RED"
+      },
+      {
+        "code": "GCL62",
+        "displayCode": "62",
+        "name": "BLUE",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BLUE"
+      },
+      {
+        "code": "GCL76",
+        "displayCode": "76",
+        "name": "PURPLE",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "PURPLE"
+      },
+      {
+        "code": "GCL89",
+        "displayCode": "89",
+        "name": "BLACK",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "OTHER"
+      }
+    ],
+    "composition": "ポリエステル74%(リサイクルポリエステル繊維を35%使用)・綿25%・ポリウレタン1%",
+    "designDetail": "",
+    "freeInformation": "<br><br>【注意事項】<br>※27-29サイズは、オンラインストアのみでの販売となります。​",
+    "genderName": "men",
+    "genderCategory": "MEN",
+    "sizeGender": "MEN",
+    "topCategories": [
+      "men"
+    ],
+    "images": {
+      "chip": {
+        "15": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362001/chip/goods_15_362001_chip.jpg",
+        "62": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362001/chip/goods_62_362001_chip.jpg",
+        "65": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362001/chip/goods_65_362001_chip.jpg",
+        "76": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362001/chip/goods_76_362001_chip.jpg",
+        "89": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362001/chip/goods_89_362001_chip.jpg"
+      },
+      "main": {
+        "15": {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362001/item/goods_15_362001_3x4.jpg",
+          "model": [],
+          "productCombinations": [],
+          "showProductsInImageLink": false
+        },
+        "62": {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362001/item/goods_62_362001_3x4.jpg",
+          "model": [],
+          "productCombinations": [],
+          "showProductsInImageLink": false
+        },
+        "65": {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362001/item/goods_65_362001_3x4.jpg",
+          "model": [],
+          "productCombinations": [],
+          "showProductsInImageLink": false
+        },
+        "76": {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362001/item/goods_76_362001_3x4.jpg",
+          "model": [],
+          "productCombinations": [],
+          "showProductsInImageLink": false
+        },
+        "89": {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362001/item/goods_89_362001_3x4.jpg",
+          "model": [],
+          "productCombinations": [],
+          "showProductsInImageLink": false
+        }
+      },
+      "sub": [
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362001/sub/goods_362001_sub31_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362001/sub/goods_362001_sub51_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362001/sub/goods_362001_sub52_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362001/sub/goods_362001_sub53_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362001/sub/goods_362001_sub54_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362001/sub/goods_362001_sub55_3x4.jpg",
+          "showProductsInImageLink": false
+        }
+      ]
+    },
+    "l1Ids": [
+      "362001"
+    ],
+    "longDescription": "- カジュアルな着こなしにぴったりなアンクル丈。<br>- 配色ラインが着こなしのアクセントに。<br>- つま先とかかとには補強入り。<br>- においの元を吸着し中和して消臭するデオドラント機能付きです。<br><br>【機能と素材について】<br>- この商品はリサイクル素材を使用。リサイクル素材の使用混率は素材・お手入れを参照。",
+    "name": "アンクルソックス(ライン)",
+    "priceGroup": "00",
+    "productId": "E362001-000",
+    "productLifeCycleData": {
+      "isDiscontinuedProduct": false
+    },
+    "productType": "unknown",
+    "plds": [
+      {
+        "code": "GPT000",
+        "displayCode": "000",
+        "name": "-",
+        "display": {
+          "showFlag": false,
+          "chipType": 0
+        }
+      }
+    ],
+    "rating": {},
+    "representative": {
+      "color": {
+        "code": "GCL65",
+        "displayCode": "65",
+        "name": "BLUE",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BLUE"
+      },
+      "communicationCode": "362001-65-025-000",
+      "l2Id": "09905992",
+      "pld": {
+        "code": "GPT000",
+        "displayCode": "000",
+        "name": "-",
+        "display": {
+          "showFlag": false,
+          "chipType": 0
+        }
+      },
+      "sales": true,
+      "salesType": "NORMAL",
+      "searchInStoresAvailable": true,
+      "size": {
+        "code": "MCM025",
+        "displayCode": "025",
+        "name": "25-27cm",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      "flags": {
+        "priceFlags": [
+          {
+            "id": 35,
+            "code": "appmemberLimited",
+            "name": "アプリ会員まとめ買い",
+            "type": "price_flag",
+            "effectiveTime": {
+              "start": 1787072464,
+              "end": 1924966800
+            },
+            "detail": "",
+            "flagColor": "discount",
+            "nameWording": {
+              "flagWithTime": "text_membership_exclusive_multibuy_logged_in_app",
+              "substitutions": {
+                "flagName": "アプリ会員特別価格"
+              }
+            }
+          }
+        ],
+        "productFlags": [
+          {
+            "id": 22,
+            "code": "salesStart",
+            "name": "新作",
+            "type": "product_flag",
+            "effectiveTime": {
+              "start": 1796587200,
+              "end": 1797192000
+            },
+            "detail": "",
+            "flagColor": "normal"
+          },
+          {
+            "id": 17,
+            "code": "extraLargeStoreOnly",
+            "name": "リサイクル素材",
+            "type": "product_flag",
+            "effectiveTime": {},
+            "detail": "",
+            "flagColor": "normal"
+          }
+        ]
+      }
+    },
+    "prices": {
+      "base": {
+        "currency": {
+          "code": "JPY",
+          "symbol": "¥"
+        },
+        "value": 290
+      },
+      "promo": null,
+      "isDualPrice": false,
+      "taxPolicy": "INCLUSIVE"
+    },
+    "taxPolicy": "INCLUSIVE",
+    "shortDescription": "",
+    "sizeChartUrl": "",
+    "sizeInformation": "",
+    "sizes": [
+      {
+        "code": "MCM025",
+        "displayCode": "025",
+        "name": "25-27cm",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      {
+        "code": "MCM027",
+        "displayCode": "027",
+        "name": "27-29cm",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      }
+    ],
+    "washingInformation": "洗濯機",
+    "promoInfo": {
+      "promoId": "1234594",
+      "promoConditionText": "290円のソックス4点で990円/5点以上で1点につき247円",
+      "promotionText": "",
+      "promoType": 1002
+    },
+    "writeReviewAvailable": true,
+    "nextModelProducts": [],
+    "tags": [],
+    "countriesOfOrigin": [
+      {
+        "lid": "text_country_vn",
+        "code": "VN"
+      }
+    ],
+    "productTypeKr": "",
+    "isBestSeller": false
+  }
+}

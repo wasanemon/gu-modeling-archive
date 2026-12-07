@@ -1,0 +1,68 @@
+{
+  "product_key": "E363518-000",
+  "name": "オックスフォードボクシーシャツ(ストライプ)",
+  "url": "https://www.gu-global.com/jp/ja/products/E363518-000/00?colorDisplayCode=11",
+  "checked_at": "2026-12-07T09:03:15+09:00",
+  "photos": [
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363518/item/jpgoods_11_363518_3x4.jpg",
+      "file": "001.jpg",
+      "sha256": "aeabce6111a541135512ab829f2bb50b342d200631bd0045acc1aedad8e0f8db"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363518/item/jpgoods_63_363518_3x4.jpg",
+      "file": "002.jpg",
+      "sha256": "d6aab4f5499e8dd22c387e354e03840135ebe97704524231cd8fcce36c69f3f0"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363518/sub/jpgoods_363518_sub3_3x4.jpg",
+      "file": "003.jpg",
+      "sha256": "ce93e43034a2c55b5c0659573b0ac6a69977041ae82f16282fd315d7835dc0b4"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363518/sub/jpgoods_363518_sub10_3x4.jpg",
+      "file": "004.jpg",
+      "sha256": "0cb17bbcd2a0be214625e13991031b7890b3d006d90bff7f199efc7e3a924652"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363518/sub/jpgoods_363518_sub18_3x4.jpg",
+      "file": "005.jpg",
+      "sha256": "aefc2fe5ef4445572ba4e0e8ab5a49dbec8656eae8117f8a5dbcab9fe7e77677"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363518/sub/jpgoods_363518_sub19_3x4.jpg",
+      "file": "006.jpg",
+      "sha256": "27c89a715352b6b91eaffa7634b48ca3dc5c861f5391319998ed7267336d4b35"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363518/sub/goods_363518_sub51_3x4.jpg",
+      "file": "007.jpg",
+      "sha256": "ad5a3406249b307871640c4e5f916194945e86cb2490dceddb8484b1a16a4175"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363518/sub/goods_363518_sub52_3x4.jpg",
+      "file": "008.jpg",
+      "sha256": "4da6ee5e1e17aed925f6df2407297c3d4ff0d64652ed5f9b1ea0e289c824b85b"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363518/sub/goods_363518_sub53_3x4.jpg",
+      "file": "009.jpg",
+      "sha256": "7296122d14a32a75c787ee86730696cdf1cf6450d45267eeef1b95629d7bb63c"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363518/sub/goods_363518_sub81_3x4.jpg",
+      "file": "010.jpg",
+      "sha256": "65a948b4368b7bab7da20ceff9fa9e98974dae6d0b482b645ca10fae8b40531b"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363518/sub/goods_363518_sub82_3x4.jpg",
+      "file": "011.jpg",
+      "sha256": "f7ccb36bf952c24fd771f66850846bb3a2eee4065b146dd32be8e979b4466187"
+    }
+  ],
+  "source_html": "saved",
+  "known_product_id": false,
+  "same_name_product_ids": [],
+  "reused_image_product_ids": [],
+  "person_identification": "未確認（顔から本人判定は行わない）"
+}

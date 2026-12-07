@@ -1,0 +1,266 @@
+{
+  "status": "ok",
+  "result": {
+    "breadcrumbs": {
+      "gender": {
+        "id": "2257",
+        "level": 1,
+        "name": "MEN",
+        "locale": "MEN"
+      },
+      "class": {
+        "id": "36384",
+        "level": 2,
+        "name": "goods",
+        "locale": "グッズ"
+      },
+      "category": {
+        "id": "36520",
+        "level": 3,
+        "name": "bag",
+        "locale": "バッグ・ポーチ"
+      },
+      "subcategory": {
+        "id": "36943",
+        "level": 4,
+        "name": "backpack",
+        "locale": "バッグ・ポーチ"
+      }
+    },
+    "careInstruction": "この商品は汗や雨等で湿った状態、または摩擦によって、他の物に色移りすることがありますのでご注意下さい。 この製品は性質上、引っ掛かりやすいので、着脱時やアクセサリー等には十分お気をつけ下さい。 この商品はお洗濯をお避け下さい。 汚れた場合は、まず柔らかい布で軽く拭いてください。落ちにくい汚れについては、水で薄めた中性洗剤を布に含ませ、やさしく拭き取った後、水拭きおよび乾拭きを行ってください。ご使用前に目立たない箇所でお試しください。",
+    "colors": [
+      {
+        "code": "GCL02",
+        "displayCode": "02",
+        "name": "LIGHT GRAY",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "GRAY"
+      },
+      {
+        "code": "GCL09",
+        "displayCode": "09",
+        "name": "BLACK",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BLACK"
+      },
+      {
+        "code": "GCL69",
+        "displayCode": "69",
+        "name": "NAVY",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BLUE"
+      }
+    ],
+    "composition": "表地:ナイロン100%,裏地:ポリエステル100%,メッシュ部分:ポリエステル100%,ショルダー部分:ナイロン100%,付属部分:ポリプロピレン100%,ストラップ部分:ポリエステル100%",
+    "designDetail": "",
+    "freeInformation": "<br><br>【注意事項】<br>※本商品の詳細については販売日までに追加・修正される可能性がございます、今後の掲載情報にご注意ください。",
+    "genderName": "men",
+    "genderCategory": "MEN",
+    "sizeGender": "MEN",
+    "topCategories": [
+      "men"
+    ],
+    "images": {
+      "chip": {
+        "69": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362291/chip/goods_69_362291_chip.jpg",
+        "02": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362291/chip/goods_02_362291_chip.jpg",
+        "09": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362291/chip/goods_09_362291_chip.jpg"
+      },
+      "main": {
+        "69": {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362291/item/goods_69_362291_3x4.jpg",
+          "model": [],
+          "productCombinations": [],
+          "showProductsInImageLink": false
+        },
+        "02": {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362291/item/goods_02_362291_3x4.jpg",
+          "model": [],
+          "productCombinations": [],
+          "showProductsInImageLink": false
+        },
+        "09": {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362291/item/goods_09_362291_3x4.jpg",
+          "model": [],
+          "productCombinations": [],
+          "showProductsInImageLink": false
+        }
+      },
+      "sub": [
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362291/sub/jpgoods_362291_sub3_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362291/sub/jpgoods_362291_sub10_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "video": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362291/subvideo/goods_362291_sub29_video_3x4.mp4",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362291/sub/goods_362291_sub31_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362291/sub/goods_362291_sub32_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362291/sub/goods_362291_sub33_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362291/sub/goods_362291_sub34_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362291/sub/goods_362291_sub35_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362291/sub/goods_362291_sub51_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362291/sub/goods_362291_sub52_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362291/sub/goods_362291_sub53_3x4.jpg",
+          "showProductsInImageLink": false
+        }
+      ]
+    },
+    "l1Ids": [
+      "362291"
+    ],
+    "longDescription": "- 軽やかでコンパクトながら、適度な容量を備えたデザイン。<br>- 緩やかなカーブラインと楕円型の底マチによる、立体的でスポーティなシルエット。<br>- 通勤やデイリー使い、一泊旅行にも活躍。<br>- 外側はファスナーポケット、内側に小分けポケット付き。<br>- A4相当のクリアファイルとA4型相当のノートパソコンが入るサイズ感。<br>- クッション入りのショルダーパッド付きで、長さ調整しやすい。<br>- ユニセックスに対応。",
+    "name": "ドローストリングメッシュコンビネーションバックパック",
+    "priceGroup": "00",
+    "productId": "E362291-000",
+    "productLifeCycleData": {
+      "isDiscontinuedProduct": false
+    },
+    "productType": "unknown",
+    "plds": [
+      {
+        "code": "GPT000",
+        "displayCode": "000",
+        "name": "-",
+        "display": {
+          "showFlag": false,
+          "chipType": 0
+        }
+      }
+    ],
+    "rating": {},
+    "representative": {
+      "color": {
+        "code": "GCL02",
+        "displayCode": "02",
+        "name": "LIGHT GRAY",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "GRAY"
+      },
+      "communicationCode": "362291-02-999-000",
+      "l2Id": "10153469",
+      "pld": {
+        "code": "GPT000",
+        "displayCode": "000",
+        "name": "-",
+        "display": {
+          "showFlag": false,
+          "chipType": 0
+        }
+      },
+      "sales": false,
+      "salesType": "",
+      "searchInStoresAvailable": false,
+      "size": {
+        "code": "NCL999",
+        "displayCode": "999",
+        "name": "ONE SIZE",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      "flags": {
+        "priceFlags": [],
+        "productFlags": [
+          {
+            "id": 29,
+            "code": "comingSoon",
+            "name": "1月上旬販売予定",
+            "type": "product_flag",
+            "effectiveTime": {
+              "start": 1799006400,
+              "end": 1799006400
+            },
+            "detail": "",
+            "flagColor": "normal",
+            "nameWording": {
+              "flagWithTime": "text_csoon_early",
+              "substitutions": {
+                "month": "1月"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "prices": {
+      "base": {
+        "currency": {
+          "code": "JPY",
+          "symbol": "¥"
+        },
+        "value": 2990
+      },
+      "promo": null,
+      "isDualPrice": false,
+      "taxPolicy": "INCLUSIVE"
+    },
+    "taxPolicy": "INCLUSIVE",
+    "shortDescription": "",
+    "sizeChartUrl": "",
+    "sizeInformation": "縦42×横(底)23cm,マチ:14cm,持ち手(立ち上がり):6cm,重量目安:200g",
+    "sizes": [
+      {
+        "code": "NCL999",
+        "displayCode": "999",
+        "name": "ONE SIZE",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      }
+    ],
+    "washingInformation": "家庭での洗濯禁止",
+    "writeReviewAvailable": false,
+    "nextModelProducts": [],
+    "tags": [],
+    "countriesOfOrigin": [
+      {
+        "lid": "text_country_kh",
+        "code": "KH"
+      }
+    ],
+    "productTypeKr": "",
+    "isBestSeller": false
+  }
+}

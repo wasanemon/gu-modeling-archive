@@ -1,0 +1,58 @@
+{
+  "product_key": "E362263-000",
+  "name": "ハイアンクルソックス(ストライプメッシュ)",
+  "url": "https://www.gu-global.com/jp/ja/products/E362263-000/00?colorDisplayCode=00",
+  "checked_at": "2026-12-07T09:04:45+09:00",
+  "photos": [
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362263/item/goods_12_362263_3x4.jpg",
+      "file": "001.jpg",
+      "sha256": "ba4e34c0b0c986fc59296ce96a4a0b4111ecad50db19d8f05c0ab43c0ed32d64"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362263/item/goods_36_362263_3x4.jpg",
+      "file": "002.jpg",
+      "sha256": "d6ed01a2dd052704da2791b70f53bafff2157d1be0ccf553b014245b5f4b8afa"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362263/item/goods_00_362263_3x4.jpg",
+      "file": "003.jpg",
+      "sha256": "0ce7df04eaa038e213bd158d9c2452c8e618ac5d4e3527094077029e987bfff7"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362263/item/goods_09_362263_3x4.jpg",
+      "file": "004.jpg",
+      "sha256": "de035110b491f923b896b17d72390361a9e4e6074e4cf2a0e8cd43ae09ae60bd"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362263/sub/goods_362263_sub31_3x4.jpg",
+      "file": "005.jpg",
+      "sha256": "03657f3c51ab96f366986cd8a351a9768ba91cf9c18c1031961fe8a978e43372"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362263/sub/goods_362263_sub51_3x4.jpg",
+      "file": "006.jpg",
+      "sha256": "0ce7df04eaa038e213bd158d9c2452c8e618ac5d4e3527094077029e987bfff7"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362263/sub/goods_362263_sub52_3x4.jpg",
+      "file": "007.jpg",
+      "sha256": "de035110b491f923b896b17d72390361a9e4e6074e4cf2a0e8cd43ae09ae60bd"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362263/sub/goods_362263_sub53_3x4.jpg",
+      "file": "008.jpg",
+      "sha256": "ba4e34c0b0c986fc59296ce96a4a0b4111ecad50db19d8f05c0ab43c0ed32d64"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362263/sub/goods_362263_sub54_3x4.jpg",
+      "file": "009.jpg",
+      "sha256": "d6ed01a2dd052704da2791b70f53bafff2157d1be0ccf553b014245b5f4b8afa"
+    }
+  ],
+  "source_html": "saved",
+  "known_product_id": false,
+  "same_name_product_ids": [],
+  "reused_image_product_ids": [],
+  "person_identification": "未確認（顔から本人判定は行わない）"
+}

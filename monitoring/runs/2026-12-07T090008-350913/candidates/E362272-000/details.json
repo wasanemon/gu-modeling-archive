@@ -1,0 +1,565 @@
+{
+  "status": "ok",
+  "result": {
+    "breadcrumbs": {
+      "gender": {
+        "id": "2257",
+        "level": 1,
+        "name": "MEN",
+        "locale": "MEN"
+      },
+      "class": {
+        "id": "36378",
+        "level": 2,
+        "name": "outer",
+        "locale": "アウター"
+      },
+      "category": {
+        "id": "36469",
+        "level": 3,
+        "name": "jacket",
+        "locale": "ジャケット"
+      },
+      "subcategory": {
+        "id": "36806",
+        "level": 4,
+        "name": "jacket",
+        "locale": "テーラードジャケット"
+      }
+    },
+    "careInstruction": "この商品は汗や雨等で湿った状態、または摩擦によって、他の物に色移りすることがありますのでご注意下さい。濃色は色落ちする可能性がありますので、他の物(特に白、淡色)とのお洗濯はお避け下さい。生成り・淡色には蛍光増白剤の入っていない洗剤をご使用下さい。長時間の水への浸漬はお避け下さい。洗濯後は速やかに形を整えて陰干しをして下さい。水洗い後の乾燥機のご使用はお避け下さい。 クリーニングネットを使用して下さい。 柔軟剤の使用は、生地の吸汗速乾機能を低下させる恐れがありますので、お避け下さい。 アイロン掛けの際は、あて布をご使用下さい。 この製品は性質上、引っ掛かりやすいので、着脱時やアクセサリー等には十分お気をつけ下さい。 長時間日光や照明にさらされると色の褪せる場合があります。 ご使用の際はご注意下さい。また、長く保管される場合は日陰に保管して下さい。",
+    "colors": [
+      {
+        "code": "GCL08",
+        "displayCode": "08",
+        "name": "DARK GRAY",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "GRAY"
+      },
+      {
+        "code": "GCL09",
+        "displayCode": "09",
+        "name": "BLACK",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BLACK"
+      },
+      {
+        "code": "GCL37",
+        "displayCode": "37",
+        "name": "BROWN",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BROWN"
+      },
+      {
+        "code": "GCL69",
+        "displayCode": "69",
+        "name": "NAVY",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BLUE"
+      }
+    ],
+    "composition": "本体:ポリエステル100%(リサイクルポリエステル繊維を40%使用),メッシュ部分:ポリエステル100%",
+    "designDetail": "",
+    "freeInformation": "<br><br>【注意事項】<br>※XS・XXL・3XLサイズは、オンラインストアのみでの販売となります。​<br>※本商品の詳細については販売日までに追加・修正される可能性がございます、今後の掲載情報にご注意ください。",
+    "genderName": "men",
+    "genderCategory": "MEN",
+    "sizeGender": "MEN",
+    "topCategories": [
+      "men"
+    ],
+    "images": {
+      "chip": {
+        "37": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362272/chip/goods_37_362272_chip.jpg",
+        "69": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362272/chip/goods_69_362272_chip.jpg",
+        "08": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362272/chip/goods_08_362272_chip.jpg",
+        "09": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362272/chip/goods_09_362272_chip.jpg"
+      },
+      "main": {
+        "37": {
+          "image": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362272/item/jpgoods_37_362272_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1394",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "181"
+                },
+                "us": {
+                  "height": "71.3"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362272",
+                  "sampleCode": "317H035B",
+                  "colorCode": "37",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362414",
+                  "sampleCode": "357H028A",
+                  "colorCode": "30",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362251",
+                  "sampleCode": "327H095A",
+                  "colorCode": "09",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362033",
+                  "sampleCode": "377N010B",
+                  "colorCode": "00",
+                  "sizeCode": "GML005"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "69": {
+          "image": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362272/item/jpgoods_69_362272_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1663",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "183"
+                },
+                "us": {
+                  "height": "72"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362272",
+                  "sampleCode": "317H035B",
+                  "colorCode": "69",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361861",
+                  "sampleCode": "337H018A",
+                  "colorCode": "61",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362066",
+                  "sampleCode": "327H024A",
+                  "colorCode": "69",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361001",
+                  "sampleCode": "266F147A",
+                  "colorCode": "85",
+                  "sizeCode": "NCL999"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "08": {
+          "image": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362272/item/jpgoods_08_362272_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1653",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "184"
+                },
+                "us": {
+                  "height": "72.4"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362272",
+                  "sampleCode": "317H035B",
+                  "colorCode": "08",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362409",
+                  "sampleCode": "357N023A",
+                  "colorCode": "69",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362066",
+                  "sampleCode": "327H024A",
+                  "colorCode": "08",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362284",
+                  "sampleCode": "367H003A",
+                  "colorCode": "09",
+                  "sizeCode": "GSH280"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "09": {
+          "image": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362272/item/jpgoods_09_362272_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1662",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "185"
+                },
+                "us": {
+                  "height": "72.8"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362272",
+                  "sampleCode": "317H035B",
+                  "colorCode": "09",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362409",
+                  "sampleCode": "357N023A",
+                  "colorCode": "09",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362066",
+                  "sampleCode": "327H024A",
+                  "colorCode": "09",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362033",
+                  "sampleCode": "377N010B",
+                  "colorCode": "10",
+                  "sizeCode": "GML005"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        }
+      },
+      "sub": [
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362272/sub/jpgoods_362272_sub10_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1653",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "184"
+                },
+                "us": {
+                  "height": "72.4"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362272",
+                  "sampleCode": "317H035B",
+                  "colorCode": "08",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362409",
+                  "sampleCode": "357N023A",
+                  "colorCode": "69",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362066",
+                  "sampleCode": "327H024A",
+                  "colorCode": "08",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362284",
+                  "sampleCode": "367H003A",
+                  "colorCode": "09",
+                  "sizeCode": "GSH280"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "colorCode": "08",
+          "showProductsInImageLink": true
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362272/sub/jpgoods_362272_sub18_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362272/sub/jpgoods_362272_sub19_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362272/sub/goods_362272_sub51_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362272/sub/goods_362272_sub52_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362272/sub/goods_362272_sub53_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362272/sub/goods_362272_sub54_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362272/sub/goods_362272_sub55_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362272/sub/goods_362272_sub81_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362272/sub/goods_362272_sub82_3x4.jpg",
+          "showProductsInImageLink": false
+        }
+      ]
+    },
+    "l1Ids": [
+      "362272"
+    ],
+    "longDescription": "- ゆったりとしたフィットで、ビジネスからカジュアルまで幅広いシーンで着用可能。<br>- 軽やかで清涼感のある一枚仕立て。<br>- 汗をかいても素早く吸収し乾燥する吸汗速乾機能付きなので、蒸れにくく快適に着用できます。<br>- ご家庭の洗濯機でそのまま洗えるマシンウォッシャブル機能付きです。<br><br>【機能と素材について】<br>- この商品はリサイクル素材を使用。リサイクル素材の使用混率は素材・お手入れを参照。",
+    "name": "ドライウォッシャブルテーラードジャケット",
+    "priceGroup": "00",
+    "productId": "E362272-000",
+    "productLifeCycleData": {
+      "isDiscontinuedProduct": false
+    },
+    "productType": "unknown",
+    "plds": [
+      {
+        "code": "GPT000",
+        "displayCode": "000",
+        "name": "-",
+        "display": {
+          "showFlag": false,
+          "chipType": 0
+        }
+      }
+    ],
+    "rating": {},
+    "representative": {
+      "color": {
+        "code": "GCL08",
+        "displayCode": "08",
+        "name": "DARK GRAY",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "GRAY"
+      },
+      "communicationCode": "362272-08-002-000",
+      "l2Id": "10128866",
+      "pld": {
+        "code": "GPT000",
+        "displayCode": "000",
+        "name": "-",
+        "display": {
+          "showFlag": false,
+          "chipType": 0
+        }
+      },
+      "sales": false,
+      "salesType": "",
+      "searchInStoresAvailable": false,
+      "size": {
+        "code": "GML002",
+        "displayCode": "002",
+        "name": "XS",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      "flags": {
+        "priceFlags": [],
+        "productFlags": [
+          {
+            "id": 29,
+            "code": "comingSoon",
+            "name": "1月上旬販売予定",
+            "type": "product_flag",
+            "effectiveTime": {
+              "start": 1799006400,
+              "end": 1799006400
+            },
+            "detail": "",
+            "flagColor": "normal",
+            "nameWording": {
+              "flagWithTime": "text_csoon_early",
+              "substitutions": {
+                "month": "1月"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "prices": {
+      "base": {
+        "currency": {
+          "code": "JPY",
+          "symbol": "¥"
+        },
+        "value": 4990
+      },
+      "promo": null,
+      "isDualPrice": false,
+      "taxPolicy": "INCLUSIVE"
+    },
+    "taxPolicy": "INCLUSIVE",
+    "shortDescription": "",
+    "sizeChartUrl": "",
+    "sizeInformation": "",
+    "sizes": [
+      {
+        "code": "GML002",
+        "displayCode": "002",
+        "name": "XS",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      {
+        "code": "GML003",
+        "displayCode": "003",
+        "name": "S",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      {
+        "code": "GML004",
+        "displayCode": "004",
+        "name": "M",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      {
+        "code": "GML005",
+        "displayCode": "005",
+        "name": "L",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      {
+        "code": "GML006",
+        "displayCode": "006",
+        "name": "XL",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      {
+        "code": "GML007",
+        "displayCode": "007",
+        "name": "XXL",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      {
+        "code": "GML008",
+        "displayCode": "008",
+        "name": "3XL",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      }
+    ],
+    "washingInformation": "洗濯機",
+    "writeReviewAvailable": false,
+    "nextModelProducts": [],
+    "tags": [],
+    "countriesOfOrigin": [
+      {
+        "lid": "text_country_vn",
+        "code": "VN"
+      }
+    ],
+    "productTypeKr": "",
+    "isBestSeller": false
+  }
+}
