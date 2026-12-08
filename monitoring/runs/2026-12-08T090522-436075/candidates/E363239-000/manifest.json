@@ -1,0 +1,63 @@
+{
+  "product_key": "E363239-000",
+  "name": "スーパーバギースラックス(ストライプ)",
+  "url": "https://www.gu-global.com/jp/ja/products/E363239-000/00?colorDisplayCode=69",
+  "checked_at": "2026-12-08T09:08:23+09:00",
+  "photos": [
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363239/item/jpgoods_69_363239_3x4.jpg",
+      "file": "001.jpg",
+      "sha256": "252cea3b8678c97a281131de1125033ec87c091871c7f3ce4a78342ca8ec33e0"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363239/item/jpgoods_06_363239_3x4.jpg",
+      "file": "002.jpg",
+      "sha256": "eb09e33116ba30741c9391a89c0b646381b2469f27ce7a038f96129d7e8bddf4"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363239/sub/jpgoods_363239_sub18_3x4.jpg",
+      "file": "003.jpg",
+      "sha256": "6267a180eeac15f98777df8336f87765731d5aeb2f2933bf661534f6add09730"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363239/sub/jpgoods_363239_sub19_3x4.jpg",
+      "file": "004.jpg",
+      "sha256": "cd759711d0eef6b7203a53c44cd6ea4dbfa35d0fdda70b7960f3a6de2af0bb8f"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363239/sub/goods_363239_sub31_3x4.jpg",
+      "file": "005.jpg",
+      "sha256": "2d5a0ce6f90c53d97558713d0bcd9b19614b09a252ad11674786f8a07922b564"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363239/sub/goods_363239_sub51_3x4.jpg",
+      "file": "006.jpg",
+      "sha256": "23e3cf7379d6028c6df79563c82c308c8ef26a9c11801f70a63f2390a4c2b902"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363239/sub/goods_363239_sub52_3x4.jpg",
+      "file": "007.jpg",
+      "sha256": "9f473f7ad5e344724cd3ded6bac930907ee979b06d6f8db730faf3cda17a8181"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363239/sub/goods_363239_sub53_3x4.jpg",
+      "file": "008.jpg",
+      "sha256": "fd8a31ee6985b8d7916113e04dbaa1246c3a944f544cbdadeb6e81add959b627"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363239/sub/goods_363239_sub81_3x4.jpg",
+      "file": "009.jpg",
+      "sha256": "c73b96906663ada07f29851ef44cbaf26f86436be038e44c21b59939574742f6"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363239/sub/goods_363239_sub82_3x4.jpg",
+      "file": "010.jpg",
+      "sha256": "3956dcc17c55a3b9fb4ccfb347995a9c9114758eef9c7b64f6fa79fe4722aadd"
+    }
+  ],
+  "source_html": "saved",
+  "known_product_id": false,
+  "same_name_product_ids": [],
+  "reused_image_product_ids": [],
+  "person_identification": "未確認（顔から本人判定は行わない）"
+}

@@ -1,0 +1,53 @@
+{
+  "product_key": "E361916-000",
+  "name": "グラフィックT Kazuto Sasaki",
+  "url": "https://www.gu-global.com/jp/ja/products/E361916-000/00?colorDisplayCode=00",
+  "checked_at": "2026-12-08T09:06:23+09:00",
+  "photos": [
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361916/item/jpgoods_15_361916_3x4.jpg",
+      "file": "001.jpg",
+      "sha256": "81efa9ec979f70c00e7ca2067fbe4a34c64666994cc57b737ca817ea7bb81670"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361916/item/jpgoods_00_361916_3x4.jpg",
+      "file": "002.jpg",
+      "sha256": "9d89c8dedc8eb2439f007dc2a02f2642c3914858773d6f0a19dda4e78f75be01"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361916/sub/jpgoods_361916_sub10_3x4.jpg",
+      "file": "003.jpg",
+      "sha256": "9f7ce4a6af56cf4a0d3fe8cedd62843c06904220fc44f06ff63ea44df39eee3b"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361916/sub/jpgoods_361916_sub18_3x4.jpg",
+      "file": "004.jpg",
+      "sha256": "5d94283820b648e38ad231f127ff92655b112c49391ca4100182904a9b0381d3"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361916/sub/jpgoods_361916_sub19_3x4.jpg",
+      "file": "005.jpg",
+      "sha256": "1e97ffde6334ada8d8d0ccbd1cf0c9783dd49f2f3d35972befc4a8a1d533a1ae"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361916/sub/goods_361916_sub31_3x4.jpg",
+      "file": "006.jpg",
+      "sha256": "ad51835ded0a59a0f703a8235879fc6eccf71ab278c151de38e3195c71ca75b5"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361916/sub/goods_361916_sub51_3x4.jpg",
+      "file": "007.jpg",
+      "sha256": "9c8872fc80cf916ccc9098fcd783bc5f94c44d3e40375500f4055254e50b12cd"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361916/sub/goods_361916_sub81_3x4.jpg",
+      "file": "008.jpg",
+      "sha256": "9e88e3decd43adfd09e5866c4aaaa3693bc7fa3f4e4a8223166a57fa8987531f"
+    }
+  ],
+  "source_html": "saved",
+  "known_product_id": false,
+  "same_name_product_ids": [],
+  "reused_image_product_ids": [],
+  "person_identification": "未確認（顔から本人判定は行わない）"
+}

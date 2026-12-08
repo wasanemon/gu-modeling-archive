@@ -1,0 +1,53 @@
+{
+  "product_key": "E363666-000",
+  "name": "グラフィックT Honda 2",
+  "url": "https://www.gu-global.com/jp/ja/products/E363666-000/00?colorDisplayCode=15",
+  "checked_at": "2026-12-08T09:09:04+09:00",
+  "photos": [
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363666/item/jpgoods_15_363666_3x4.jpg",
+      "file": "001.jpg",
+      "sha256": "32a47d088f75a6d514afbef56ca1a300692084f29b80a833946bb1ec74a7da4e"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363666/sub/jpgoods_363666_sub3_3x4.jpg",
+      "file": "002.jpg",
+      "sha256": "ab1f67f3e76e1aa7f422a113fb353ccba3b98eb36097404212dfd37d8015b75d"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363666/sub/jpgoods_363666_sub10_3x4.jpg",
+      "file": "003.jpg",
+      "sha256": "24751f2467aa521645bb24c673c6d22a514e91b2e7bd667a6f08743b300eb11b"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363666/sub/jpgoods_363666_sub18_3x4.jpg",
+      "file": "004.jpg",
+      "sha256": "5393496000884310d5e13dfe4ce625b28cc086f2600075afdccd93c196d52bfa"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363666/sub/jpgoods_363666_sub19_3x4.jpg",
+      "file": "005.jpg",
+      "sha256": "cc8aa9fdc856f0d36c48fd009f0d4ac2f5aa7e109edc4ca44ca58bd98396698f"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363666/sub/goods_363666_sub31_3x4.jpg",
+      "file": "006.jpg",
+      "sha256": "7f43800122312c3c3870e33e860ea11bc3f1c8c723e389ba80c4df2b4b3c7f4b"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363666/sub/goods_363666_sub51_3x4.jpg",
+      "file": "007.jpg",
+      "sha256": "8740eece131d50120520aef49555e1e0fe26c2f5a42d9ca33dde8e61b8c5ec61"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363666/sub/goods_363666_sub81_3x4.jpg",
+      "file": "008.jpg",
+      "sha256": "2f788a16bbb5815551ef8ee59a1c3b509f6cd8298faf37fe5a5733ff3918ef37"
+    }
+  ],
+  "source_html": "saved",
+  "known_product_id": false,
+  "same_name_product_ids": [],
+  "reused_image_product_ids": [],
+  "person_identification": "未確認（顔から本人判定は行わない）"
+}

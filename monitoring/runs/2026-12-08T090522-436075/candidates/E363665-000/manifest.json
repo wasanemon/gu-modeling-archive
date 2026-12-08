@@ -1,0 +1,53 @@
+{
+  "product_key": "E363665-000",
+  "name": "メッシュT(長袖) Honda 2",
+  "url": "https://www.gu-global.com/jp/ja/products/E363665-000/00?colorDisplayCode=69",
+  "checked_at": "2026-12-08T09:08:50+09:00",
+  "photos": [
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363665/item/jpgoods_69_363665_3x4.jpg",
+      "file": "001.jpg",
+      "sha256": "1f44d01f70f9bbe1bd8bc701239f0fa25bad388b48656fdf12bef17fda273752"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363665/sub/jpgoods_363665_sub3_3x4.jpg",
+      "file": "002.jpg",
+      "sha256": "865f85f62ba6cc73925143c08b223c730f198bcf902ecf50b671e1eb2c75cc07"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363665/sub/jpgoods_363665_sub10_3x4.jpg",
+      "file": "003.jpg",
+      "sha256": "9b1e95f1c3acf2915985c62e06ad6f9dd89837ea88aa49ae290a0bb7a40326a4"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363665/sub/jpgoods_363665_sub18_3x4.jpg",
+      "file": "004.jpg",
+      "sha256": "3cef3438ee2b26141eda514f31897d4d7a19d2719017463933a48b11cb4f15b2"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363665/sub/jpgoods_363665_sub19_3x4.jpg",
+      "file": "005.jpg",
+      "sha256": "6f1a4c136ef3caeca95c2f1f5e03cf146c8c28eb90017e6723d97d3d1c400dbc"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363665/sub/goods_363665_sub31_3x4.jpg",
+      "file": "006.jpg",
+      "sha256": "80e1c820d5f9b0c828da1929908944b55a2b66613d16a1f82cd6b2d0cad6d605"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363665/sub/goods_363665_sub51_3x4.jpg",
+      "file": "007.jpg",
+      "sha256": "c721334d14f9290e088902919262ce38275b5d24f5889145b016d49c09c83a0f"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363665/sub/goods_363665_sub81_3x4.jpg",
+      "file": "008.jpg",
+      "sha256": "26df0ada94f585d4d77baeac30c6a6d6aadaad8100d652c2b2622b8100b5b915"
+    }
+  ],
+  "source_html": "saved",
+  "known_product_id": false,
+  "same_name_product_ids": [],
+  "reused_image_product_ids": [],
+  "person_identification": "未確認（顔から本人判定は行わない）"
+}

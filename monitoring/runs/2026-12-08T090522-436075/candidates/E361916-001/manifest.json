@@ -1,0 +1,58 @@
+{
+  "product_key": "E361916-001",
+  "name": "グラフィックT Kazuto Sasaki",
+  "url": "https://www.gu-global.com/jp/ja/products/E361916-001/00?colorDisplayCode=15",
+  "checked_at": "2026-12-08T09:06:07+09:00",
+  "photos": [
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361916001/item/jpgoods_15_361916001_3x4.jpg",
+      "file": "001.jpg",
+      "sha256": "81efa9ec979f70c00e7ca2067fbe4a34c64666994cc57b737ca817ea7bb81670"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361916001/sub/jpgoods_361916001_sub10_3x4.jpg",
+      "file": "002.jpg",
+      "sha256": "c9e844dedd52e4d1b83ec7acef60f7355b6e109f23a6577408ed9b9145046653"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361916001/sub/jpgoods_361916001_sub18_3x4.jpg",
+      "file": "003.jpg",
+      "sha256": "31572bc1021edb84e0ec026acbd8a0b230b22704f4d16dddb85ff041b7deffb4"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361916001/sub/jpgoods_361916001_sub19_3x4.jpg",
+      "file": "004.jpg",
+      "sha256": "29397dbdc72d2f86122b85e1ac5ec80eccf167f1b000a115fbc8a5894528f761"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361916001/sub/goods_361916001_sub31_3x4.jpg",
+      "file": "005.jpg",
+      "sha256": "a3c03640301243bec25f8861b3111ffe45383eedae082cbb815585c35998dc63"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361916001/sub/goods_361916001_sub32_3x4.jpg",
+      "file": "006.jpg",
+      "sha256": "cd8e8f06f937c172ac3cf7a7eadec2e256cf14c6730e66e903940145f6e4edda"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361916001/sub/goods_361916001_sub51_3x4.jpg",
+      "file": "007.jpg",
+      "sha256": "07900521d6f6d2b38c54d70dead90484bdfb693cef4b09f33e659429d59e2c42"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361916001/sub/goods_361916001_sub52_3x4.jpg",
+      "file": "008.jpg",
+      "sha256": "bb8c52a87167d8757a9024b23b6aff57c399014a8e73a386f26bdb92d8a5c0ab"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361916001/sub/goods_361916001_sub81_3x4.jpg",
+      "file": "009.jpg",
+      "sha256": "e68ffb491bd098536ed96a013d82440da29532d8c4d3fa5416a94dcf04fbf014"
+    }
+  ],
+  "source_html": "saved",
+  "known_product_id": false,
+  "same_name_product_ids": [],
+  "reused_image_product_ids": [],
+  "person_identification": "未確認（顔から本人判定は行わない）"
+}

@@ -1,0 +1,58 @@
+{
+  "product_key": "E362231-000",
+  "name": "メッシュT(長袖) Honda 1",
+  "url": "https://www.gu-global.com/jp/ja/products/E362231-000/00?colorDisplayCode=01",
+  "checked_at": "2026-12-08T09:07:24+09:00",
+  "photos": [
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362231/item/jpgoods_01_362231_3x4.jpg",
+      "file": "001.jpg",
+      "sha256": "f89e4991e5ac488a3705fb99c5b27c582f2322978c1ac121596d6d80c012831a"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362231/sub/jpgoods_362231_sub3_3x4.jpg",
+      "file": "002.jpg",
+      "sha256": "c6d3f9b4fce0e8d93b627c0ac63c438aa002b6cb085c044e05c7772da0f5a2b9"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362231/sub/jpgoods_362231_sub10_3x4.jpg",
+      "file": "003.jpg",
+      "sha256": "c814d71f05b5ecd4b7d9ae03eb8910691faf6ca1abd0f6a1773e6a7a3e5193e2"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362231/sub/jpgoods_362231_sub18_3x4.jpg",
+      "file": "004.jpg",
+      "sha256": "bb09b6d83a0b108fc84aeb4bd385378e5e45c71c31b5d98c9663c3f72dcdce16"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362231/sub/jpgoods_362231_sub19_3x4.jpg",
+      "file": "005.jpg",
+      "sha256": "89d3005e44fca5b32749642fd2e1761f29a34eac277c3836f56adcac960562bb"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362231/sub/goods_362231_sub31_3x4.jpg",
+      "file": "006.jpg",
+      "sha256": "3d822d183746d702c7d0a05f6dc742ab69139768529d7a75a162942f741e2444"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362231/sub/goods_362231_sub32_3x4.jpg",
+      "file": "007.jpg",
+      "sha256": "264da4dc5a2dafd3e850f835080c5cdd18e982b5ffb762bd8765ca5facd3a765"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362231/sub/goods_362231_sub51_3x4.jpg",
+      "file": "008.jpg",
+      "sha256": "5a1fe736078de40bd75d2d8007b2f0870109b3df1c31b7896f0a9449027350e8"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362231/sub/goods_362231_sub81_3x4.jpg",
+      "file": "009.jpg",
+      "sha256": "878054dd19d315638e1d430464bf00e025190f714d06691c4ced8d8ed06844a1"
+    }
+  ],
+  "source_html": "saved",
+  "known_product_id": false,
+  "same_name_product_ids": [],
+  "reused_image_product_ids": [],
+  "person_identification": "未確認（顔から本人判定は行わない）"
+}

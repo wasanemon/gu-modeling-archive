@@ -1,0 +1,518 @@
+{
+  "status": "ok",
+  "result": {
+    "breadcrumbs": {
+      "gender": {
+        "id": "2257",
+        "level": 1,
+        "name": "MEN",
+        "locale": "MEN"
+      },
+      "class": {
+        "id": "125256",
+        "level": 2,
+        "name": "sweat",
+        "locale": "スウェット"
+      },
+      "category": {
+        "id": "140005",
+        "level": 3,
+        "name": "parka",
+        "locale": "パーカ"
+      },
+      "subcategory": {
+        "id": "140006",
+        "level": 4,
+        "name": "parka",
+        "locale": "パーカ"
+      }
+    },
+    "careInstruction": "この商品は汗や雨等で湿った状態、または摩擦によって、他の物に色移りすることがありますのでご注意下さい。淡色のもの(ソファー、靴、バッグ、車のシートなど)との組み合わせはお避け下さい。色落ちすることがありますので、他の物(特に白、淡色)とのお洗濯はお避け下さい。生成り・淡色には蛍光増白剤の入っていない洗剤をご使用下さい。長時間の水への浸漬はお避け下さい。洗濯後は速やかに形を整えて陰干しをして下さい。水洗い後の乾燥機のご使用はお避け下さい。 クリーニングネットを使用して下さい。 アイロン掛けの際は、あて布をご使用下さい。 プリント部分へのアイロン掛けはお避け下さい。 素材の特性上、他の衣料に毛羽が付着する場合があります。毛羽が付着した際は、衣料用ブラシで毛羽を取り除いて下さい。 この商品は素材の特性上、ピリング（毛玉）の発生しやすい商品です。ご了承下さい。",
+    "colors": [
+      {
+        "code": "GCL15",
+        "displayCode": "15",
+        "name": "RED",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "RED"
+      },
+      {
+        "code": "GCL09",
+        "displayCode": "09",
+        "name": "BLACK",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BLACK"
+      }
+    ],
+    "composition": "本体:綿79%・ポリエステル21%(リサイクルポリエステル繊維を100%使用),リブ部分:綿96%・ポリウレタン4%",
+    "designDetail": "- 透け感: なし<br>- トップスフィット: ややゆったり<br>- 裏地: なし<br>- ポケット: あり",
+    "freeInformation": "<br><br>【注意事項】<br>※XS・XXL・3XLサイズは、オンラインストアのみでの販売となります。​",
+    "genderName": "unisex",
+    "genderCategory": "UNISEX",
+    "sizeGender": "MEN",
+    "topCategories": [
+      "men",
+      "women"
+    ],
+    "images": {
+      "chip": {
+        "15": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360461/chip/goods_15_360461_chip.jpg",
+        "09": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360461/chip/goods_09_360461_chip.jpg"
+      },
+      "main": {
+        "15": {
+          "image": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/360461/item/jpgoods_15_360461_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1662",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "185"
+                },
+                "us": {
+                  "height": "72.8"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "360461",
+                  "sampleCode": "346F076B",
+                  "colorCode": "15",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361888",
+                  "sampleCode": "347N002A",
+                  "colorCode": "10",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362053",
+                  "sampleCode": "327H007O",
+                  "colorCode": "08",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362263",
+                  "sampleCode": "377H081A",
+                  "colorCode": "36",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "361086",
+                  "sampleCode": "366F004A",
+                  "colorCode": "06",
+                  "sizeCode": "GSH280"
+                },
+                {
+                  "itemId": "362295",
+                  "sampleCode": "367H045A",
+                  "colorCode": "12",
+                  "sizeCode": "NCL999"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "09": {
+          "image": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/360461/item/jpgoods_09_360461_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1663",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "183"
+                },
+                "us": {
+                  "height": "72"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "360461",
+                  "sampleCode": "346F076B",
+                  "colorCode": "09",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361524",
+                  "sampleCode": "346F010A",
+                  "colorCode": "47",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361573",
+                  "sampleCode": "346F046A",
+                  "colorCode": "08",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362117",
+                  "sampleCode": "327H096B",
+                  "colorCode": "08",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361982",
+                  "sampleCode": "377H053A",
+                  "colorCode": "09",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "362100",
+                  "sampleCode": "367H004A",
+                  "colorCode": "09",
+                  "sizeCode": "GSH280"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        }
+      },
+      "sub": [
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/360461/sub/jpgoods_360461_sub10_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1663",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "183"
+                },
+                "us": {
+                  "height": "72"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "360461",
+                  "sampleCode": "346F076B",
+                  "colorCode": "09",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361524",
+                  "sampleCode": "346F010A",
+                  "colorCode": "47",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361573",
+                  "sampleCode": "346F046A",
+                  "colorCode": "08",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362117",
+                  "sampleCode": "327H096B",
+                  "colorCode": "08",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361982",
+                  "sampleCode": "377H053A",
+                  "colorCode": "09",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "362100",
+                  "sampleCode": "367H004A",
+                  "colorCode": "09",
+                  "sizeCode": "GSH280"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "colorCode": "09",
+          "showProductsInImageLink": true
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/360461/sub/jpgoods_360461_sub18_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/360461/sub/jpgoods_360461_sub19_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360461/sub/goods_360461_sub31_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360461/sub/goods_360461_sub32_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360461/sub/goods_360461_sub33_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360461/sub/goods_360461_sub51_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360461/sub/goods_360461_sub52_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360461/sub/goods_360461_sub53_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360461/sub/goods_360461_sub81_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360461/sub/goods_360461_sub82_3x4.jpg",
+          "showProductsInImageLink": false
+        }
+      ]
+    },
+    "l1Ids": [
+      "360461"
+    ],
+    "longDescription": "数々の名車を生み出してきた「Honda」とのコラボレーション。​<br><br>レーシングに関連したチェッカーグラフィックとHondaのロゴを組み合わせたデザイン。​<br><br>裏起毛のため、やわらかくあたたかい快適な着心地。​<br><br>ややワイドな身幅のリラックスフィットが特徴。<br><br>Official Licensed Product​​<br><br>【機能と素材について】<br>- 熱を外に逃がしにくい保温機能付きなので、寒い時期も温かく着用できます。",
+    "name": "ヘビーウェイトスウェットフルジップパーカ Honda",
+    "priceGroup": "00",
+    "productId": "E360461-000",
+    "productLifeCycleData": {
+      "isDiscontinuedProduct": false
+    },
+    "productType": "unknown",
+    "plds": [
+      {
+        "code": "GPT000",
+        "displayCode": "000",
+        "name": "-",
+        "display": {
+          "showFlag": false,
+          "chipType": 0
+        }
+      }
+    ],
+    "rating": {},
+    "representative": {
+      "color": {
+        "code": "GCL15",
+        "displayCode": "15",
+        "name": "RED",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "RED"
+      },
+      "communicationCode": "360461-15-002-000",
+      "l2Id": "10171904",
+      "pld": {
+        "code": "GPT000",
+        "displayCode": "000",
+        "name": "-",
+        "display": {
+          "showFlag": false,
+          "chipType": 0
+        }
+      },
+      "sales": false,
+      "salesType": "",
+      "searchInStoresAvailable": false,
+      "size": {
+        "code": "GML002",
+        "displayCode": "002",
+        "name": "XS",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      "flags": {
+        "priceFlags": [],
+        "productFlags": [
+          {
+            "id": 136,
+            "code": "unisex",
+            "name": "ユニセックス",
+            "type": "product_flag",
+            "effectiveTime": {},
+            "detail": "",
+            "flagColor": "normal"
+          },
+          {
+            "id": 29,
+            "code": "comingSoon",
+            "name": "1月上旬販売予定",
+            "type": "product_flag",
+            "effectiveTime": {
+              "start": 1799006400,
+              "end": 1799006400
+            },
+            "detail": "",
+            "flagColor": "normal",
+            "nameWording": {
+              "flagWithTime": "text_csoon_early",
+              "substitutions": {
+                "month": "1月"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "prices": {
+      "base": {
+        "currency": {
+          "code": "JPY",
+          "symbol": "¥"
+        },
+        "value": 3990
+      },
+      "promo": null,
+      "isDualPrice": false,
+      "taxPolicy": "INCLUSIVE"
+    },
+    "taxPolicy": "INCLUSIVE",
+    "shortDescription": "",
+    "sizeChartUrl": "",
+    "sizeInformation": "",
+    "sizes": [
+      {
+        "code": "GML002",
+        "displayCode": "002",
+        "name": "XS",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      {
+        "code": "GML003",
+        "displayCode": "003",
+        "name": "S",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      {
+        "code": "GML004",
+        "displayCode": "004",
+        "name": "M",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      {
+        "code": "GML005",
+        "displayCode": "005",
+        "name": "L",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      {
+        "code": "GML006",
+        "displayCode": "006",
+        "name": "XL",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      {
+        "code": "GML007",
+        "displayCode": "007",
+        "name": "XXL",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      {
+        "code": "GML008",
+        "displayCode": "008",
+        "name": "3XL",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      }
+    ],
+    "washingInformation": "洗濯機",
+    "writeReviewAvailable": false,
+    "nextModelProducts": [],
+    "tags": [
+      {
+        "display": false,
+        "group": "material",
+        "groupName": "素材",
+        "tag": "sweatshirt",
+        "tagName": "スウェット"
+      },
+      {
+        "display": true,
+        "group": "top-fit",
+        "groupName": "フィット",
+        "tag": "relaxed",
+        "tagName": "ややゆったり"
+      },
+      {
+        "display": false,
+        "group": "sleeve-length",
+        "groupName": "袖丈",
+        "tag": "long",
+        "tagName": "長袖"
+      },
+      {
+        "display": false,
+        "group": "pattern",
+        "groupName": "柄",
+        "tag": "yes",
+        "tagName": "あり"
+      }
+    ],
+    "countriesOfOrigin": [
+      {
+        "lid": "text_country_my",
+        "code": "MY"
+      }
+    ],
+    "productTypeKr": "",
+    "isBestSeller": false
+  }
+}

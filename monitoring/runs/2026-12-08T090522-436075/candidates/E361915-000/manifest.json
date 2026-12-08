@@ -1,0 +1,53 @@
+{
+  "product_key": "E361915-000",
+  "name": "グラフィックT Yu Osawa",
+  "url": "https://www.gu-global.com/jp/ja/products/E361915-000/00?colorDisplayCode=00",
+  "checked_at": "2026-12-08T09:06:55+09:00",
+  "photos": [
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361915/item/jpgoods_00_361915_3x4.jpg",
+      "file": "001.jpg",
+      "sha256": "46613b518a60bd7ae02b14747e6d0332933082195e48435c15cc3cec1904d348"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361915/item/jpgoods_08_361915_3x4.jpg",
+      "file": "002.jpg",
+      "sha256": "ba324dee6a1d7f3de2ac6e901678060a85e462274f33675f240a59dee07b4f0c"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361915/sub/jpgoods_361915_sub10_3x4.jpg",
+      "file": "003.jpg",
+      "sha256": "678ab2a53d1fef7cefb78ca4aa91ba502739deceace8c65043de56adc90becc6"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361915/sub/jpgoods_361915_sub18_3x4.jpg",
+      "file": "004.jpg",
+      "sha256": "491dbe90ee1ef2a81cd318c88957b1340525eb857e238bc62228d3dd09d05cd5"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361915/sub/jpgoods_361915_sub19_3x4.jpg",
+      "file": "005.jpg",
+      "sha256": "429380999847564f626d93aa0f74e7e8e8945f191c9034adcfa438b141edd8e8"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361915/sub/goods_361915_sub31_3x4.jpg",
+      "file": "006.jpg",
+      "sha256": "04c1d5530c1077125079b7e4b14e34b0b15efae19b782b488fa0da8a3c4e4ee4"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361915/sub/goods_361915_sub51_3x4.jpg",
+      "file": "007.jpg",
+      "sha256": "e4ca40ece624c7f800d0cde9a73128b0fa76b8d24e2b92e4811d827433f898d9"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361915/sub/goods_361915_sub81_3x4.jpg",
+      "file": "008.jpg",
+      "sha256": "399f3e190679996cba7764cdeff554455d7a2648cd76cfe62b2ab747f4d4a567"
+    }
+  ],
+  "source_html": "saved",
+  "known_product_id": false,
+  "same_name_product_ids": [],
+  "reused_image_product_ids": [],
+  "person_identification": "未確認（顔から本人判定は行わない）"
+}
