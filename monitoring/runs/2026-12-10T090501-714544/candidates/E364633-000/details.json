@@ -1,0 +1,242 @@
+{
+  "status": "ok",
+  "result": {
+    "breadcrumbs": {
+      "gender": {
+        "id": "2257",
+        "level": 1,
+        "name": "MEN",
+        "locale": "MEN"
+      },
+      "class": {
+        "id": "36380",
+        "level": 2,
+        "name": "pants",
+        "locale": "パンツ"
+      },
+      "category": {
+        "id": "36497",
+        "level": 3,
+        "name": "jeans",
+        "locale": "デニム・ジーンズ"
+      },
+      "subcategory": {
+        "id": "36869",
+        "level": 4,
+        "name": "straight",
+        "locale": "ストレートジーンズ"
+      }
+    },
+    "careInstruction": "この商品は汗や雨等で湿った状態、または摩擦によって、他の物に色移りすることがありますのでご注意下さい。淡色のもの(ソファー、靴、バッグ、車のシートなど)との組み合わせはお避け下さい。色落ちすることがありますので、他の物(特に白、淡色)とのお洗濯はお避け下さい。生成り・淡色には蛍光増白剤の入っていない洗剤をご使用下さい。長時間の水への浸漬はお避け下さい。洗濯後は速やかに形を整えて陰干しをして下さい。水洗い後の乾燥機のご使用はお避け下さい。 生地の特性上、若干縮むことがあります。 長時間日光や照明にさらされると色の褪せる場合があります。 ご使用の際はご注意下さい。また、長く保管される場合は日陰に保管して下さい。",
+    "colors": [
+      {
+        "code": "GCL66",
+        "displayCode": "66",
+        "name": "BLUE",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BLUE"
+      }
+    ],
+    "composition": "綿100%(リサイクル綿繊維を10%使用)",
+    "designDetail": "",
+    "freeInformation": "<br><br>【注意事項】<br>※補正対象商品：股下補正後、デザインやイメージが異なる場合がございます。予めご了承ください。",
+    "genderName": "men",
+    "genderCategory": "MEN",
+    "sizeGender": "MEN",
+    "topCategories": [
+      "men"
+    ],
+    "images": {
+      "chip": {
+        "66": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/364633/chip/goods_66_364633_chip.jpg"
+      },
+      "main": {
+        "66": {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/364633/item/goods_66_364633_3x4.jpg",
+          "model": [],
+          "productCombinations": [],
+          "showProductsInImageLink": false
+        }
+      },
+      "sub": [
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/364633/sub/goods_364633_sub51_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/364633/sub/goods_364633_sub52_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/364633/sub/goods_364633_sub81_3x4.jpg",
+          "showProductsInImageLink": false
+        }
+      ]
+    },
+    "l1Ids": [
+      "364633"
+    ],
+    "longDescription": "- スタイリングの汎用性が高いレギュラーフィット。<br>- ジャストサイズでオーセンティックなスタイリングを楽しむのはもちろん、ワンサイズアップして少しワイドに着用するのもおすすめ。",
+    "name": "ストレートジーンズ+OS(米国仕様)",
+    "priceGroup": "00",
+    "productId": "E364633-000",
+    "productLifeCycleData": {
+      "isDiscontinuedProduct": false
+    },
+    "productType": "unknown",
+    "plds": [
+      {
+        "code": "GPT000",
+        "displayCode": "000",
+        "name": "-",
+        "display": {
+          "showFlag": false,
+          "chipType": 0
+        }
+      }
+    ],
+    "rating": {},
+    "representative": {
+      "color": {
+        "code": "GCL66",
+        "displayCode": "66",
+        "name": "BLUE",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BLUE"
+      },
+      "communicationCode": "364633-66-002-000",
+      "l2Id": "10302724",
+      "pld": {
+        "code": "GPT000",
+        "displayCode": "000",
+        "name": "-",
+        "display": {
+          "showFlag": false,
+          "chipType": 0
+        }
+      },
+      "sales": true,
+      "salesType": "NORMAL",
+      "searchInStoresAvailable": false,
+      "size": {
+        "code": "GML002",
+        "displayCode": "002",
+        "name": "XS",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      "flags": {
+        "priceFlags": [],
+        "productFlags": [
+          {
+            "id": 22,
+            "code": "salesStart",
+            "name": "新作",
+            "type": "product_flag",
+            "effectiveTime": {
+              "start": 1796846400,
+              "end": 1798056000
+            },
+            "detail": "",
+            "flagColor": "normal"
+          },
+          {
+            "id": 24,
+            "code": "onlineOnly",
+            "name": "オンライン商品",
+            "type": "product_flag",
+            "effectiveTime": {
+              "start": 1792958400
+            },
+            "detail": "",
+            "flagColor": "normal"
+          }
+        ]
+      }
+    },
+    "prices": {
+      "base": {
+        "currency": {
+          "code": "JPY",
+          "symbol": "¥"
+        },
+        "value": 2990
+      },
+      "promo": null,
+      "isDualPrice": false,
+      "taxPolicy": "INCLUSIVE"
+    },
+    "taxPolicy": "INCLUSIVE",
+    "shortDescription": "",
+    "sizeChartUrl": "",
+    "sizeInformation": "",
+    "sizes": [
+      {
+        "code": "GML002",
+        "displayCode": "002",
+        "name": "XS",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      {
+        "code": "GML003",
+        "displayCode": "003",
+        "name": "S",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      {
+        "code": "GML004",
+        "displayCode": "004",
+        "name": "M",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      {
+        "code": "GML005",
+        "displayCode": "005",
+        "name": "L",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      {
+        "code": "GML006",
+        "displayCode": "006",
+        "name": "XL",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      }
+    ],
+    "washingInformation": "洗濯機",
+    "alterationId": 18,
+    "writeReviewAvailable": true,
+    "nextModelProducts": [],
+    "tags": [],
+    "countriesOfOrigin": [
+      {
+        "lid": "text_country_bd",
+        "code": "BD"
+      }
+    ],
+    "productTypeKr": "",
+    "isBestSeller": false
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "product_key": "E364634-000",
+  "name": "スリムジーンズ+OS(米国仕様)",
+  "url": "https://www.gu-global.com/jp/ja/products/E364634-000/00?colorDisplayCode=07",
+  "checked_at": "2026-12-10T09:05:29+09:00",
+  "photos": [
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/364634/item/goods_67_364634_3x4.jpg",
+      "file": "001.jpg",
+      "sha256": "b889947a9c09cc74604ce2bcf42045fbe42ee1384088a3c9e5d367a7b80749d9"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/364634/item/goods_07_364634_3x4.jpg",
+      "file": "002.jpg",
+      "sha256": "f16664b441b4d1c36a6828af446025b74315315102002e51e1ab5f408c59e72e"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/364634/item/goods_09_364634_3x4.jpg",
+      "file": "003.jpg",
+      "sha256": "576725280b231c13482d5c0357d9e085f2a82305ac974bffc409388b3f421aab"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/364634/sub/goods_364634_sub51_3x4.jpg",
+      "file": "004.jpg",
+      "sha256": "b889947a9c09cc74604ce2bcf42045fbe42ee1384088a3c9e5d367a7b80749d9"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/364634/sub/goods_364634_sub52_3x4.jpg",
+      "file": "005.jpg",
+      "sha256": "65b89004ad4e4017dd62791596c8d848f3eb4725a5929f1a22dce332be5d29e6"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/364634/sub/goods_364634_sub53_3x4.jpg",
+      "file": "006.jpg",
+      "sha256": "f16664b441b4d1c36a6828af446025b74315315102002e51e1ab5f408c59e72e"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/364634/sub/goods_364634_sub54_3x4.jpg",
+      "file": "007.jpg",
+      "sha256": "576725280b231c13482d5c0357d9e085f2a82305ac974bffc409388b3f421aab"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/364634/sub/goods_364634_sub81_3x4.jpg",
+      "file": "008.jpg",
+      "sha256": "0532a513762c201205a8f4d531d2640caa839a39c7299bc9cdc2a794ccb0679c"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/364634/sub/goods_364634_sub82_3x4.jpg",
+      "file": "009.jpg",
+      "sha256": "a73a43956f54ac3d5ed78c1347390aa9ede8bfbf593775340456831d6a54ee23"
+    }
+  ],
+  "source_html": "saved",
+  "known_product_id": false,
+  "same_name_product_ids": [],
+  "reused_image_product_ids": [],
+  "person_identification": "未確認（顔から本人判定は行わない）"
+}

@@ -1,0 +1,33 @@
+{
+  "product_key": "E364633-000",
+  "name": "ストレートジーンズ+OS(米国仕様)",
+  "url": "https://www.gu-global.com/jp/ja/products/E364633-000/00?colorDisplayCode=66",
+  "checked_at": "2026-12-10T09:05:32+09:00",
+  "photos": [
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/364633/item/goods_66_364633_3x4.jpg",
+      "file": "001.jpg",
+      "sha256": "f73c1b122d09518a056f1e4093487003bae579aeb82ff6c3cbb5dc6e40d17856"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/364633/sub/goods_364633_sub51_3x4.jpg",
+      "file": "002.jpg",
+      "sha256": "f73c1b122d09518a056f1e4093487003bae579aeb82ff6c3cbb5dc6e40d17856"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/364633/sub/goods_364633_sub52_3x4.jpg",
+      "file": "003.jpg",
+      "sha256": "57d644dc5c5b2da2ca54fb55a3d9acc9aebd0ea3da69b1a86329cb7fd5d60b31"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/364633/sub/goods_364633_sub81_3x4.jpg",
+      "file": "004.jpg",
+      "sha256": "3f97124ed1d16746a5df417250d49cb7726bd0c1dbc2e05a4e2a8b111b4788ea"
+    }
+  ],
+  "source_html": "saved",
+  "known_product_id": false,
+  "same_name_product_ids": [],
+  "reused_image_product_ids": [],
+  "person_identification": "未確認（顔から本人判定は行わない）"
+}

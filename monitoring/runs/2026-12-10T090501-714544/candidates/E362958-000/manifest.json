@@ -1,0 +1,43 @@
+{
+  "product_key": "E362958-000",
+  "name": "ストレートジーンズ(丈長め)",
+  "url": "https://www.gu-global.com/jp/ja/products/E362958-000/00?colorDisplayCode=69",
+  "checked_at": "2026-12-10T09:05:59+09:00",
+  "photos": [
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362958/item/jpgoods_69_362958_3x4.jpg",
+      "file": "001.jpg",
+      "sha256": "9a4e5d17265cce4e7fc5b0a8ed860ff1e091a709c5b65c8fe56bbfe2874c6a2d"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362958/sub/jpgoods_362958_sub18_3x4.jpg",
+      "file": "002.jpg",
+      "sha256": "93ffd9f05d57a4ad75df79f8460f062d7b31cd45e24b83a6cc23916f5903a524"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362958/sub/jpgoods_362958_sub19_3x4.jpg",
+      "file": "003.jpg",
+      "sha256": "bbbba5f28dbe65ae70e2a886a0f4de4186a8ae693e569014653577e4d5eebf66"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362958/sub/goods_362958_sub51_3x4.jpg",
+      "file": "004.jpg",
+      "sha256": "5ab78a58753e388915be26340738560e3c59d67bca0c9c38ac505af71dd83d00"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362958/sub/goods_362958_sub52_3x4.jpg",
+      "file": "005.jpg",
+      "sha256": "95e404fb17e29ce8bca3bc8e4998f79a17aadd52701b1db8835f9074486bcec2"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362958/sub/goods_362958_sub81_3x4.jpg",
+      "file": "006.jpg",
+      "sha256": "40330d2f47063313f56f44dbd7e24638e9b8335880c1dcd2a614914d3478cc93"
+    }
+  ],
+  "source_html": "saved",
+  "known_product_id": false,
+  "same_name_product_ids": [],
+  "reused_image_product_ids": [],
+  "person_identification": "未確認（顔から本人判定は行わない）"
+}
