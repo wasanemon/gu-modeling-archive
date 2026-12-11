@@ -1,0 +1,56 @@
+{
+  "started_at": "2026-12-12T08:56:11+09:00",
+  "source_url": "https://www.gu-global.com/jp/ja/men/all-item?sort=1",
+  "api_url": "https://www.gu-global.com/jp/api/commerce/v5/ja/products?path=2257&sort=1&offset=0&limit=100",
+  "run_path": "/Users/hitodekai/Desktop/photo/monitoring/runs/2026-12-12T085611-785121",
+  "baseline_updated": true,
+  "previous_status": "success",
+  "status": "success",
+  "item_count": 100,
+  "image_hash_count": 100,
+  "total_listed": 493,
+  "diff": {
+    "initial_baseline": false,
+    "entered": [],
+    "left_window": [],
+    "changed": [
+      {
+        "product_key": "E362412-000",
+        "fields": [
+          "image_url",
+          "image_sha256"
+        ],
+        "before": {
+          "image_url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362412/item/jpgoods_05_362412_3x4.jpg?width=300",
+          "image_sha256": "2a067a1add5e2c1ba5ac3a445102e575b17310cc95fcfc508c550c12259f3982"
+        },
+        "after": {
+          "image_url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362412/item/jpgoods_09_362412_3x4.jpg?width=300",
+          "image_sha256": "1e1353f909eae51d8a2918858730ad7ec540d1fedf91a7c9bb5589dfca3530a3"
+        }
+      },
+      {
+        "product_key": "E362414-000",
+        "fields": [
+          "image_url",
+          "image_sha256"
+        ],
+        "before": {
+          "image_url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362414/item/jpgoods_08_362414_3x4.jpg?width=300",
+          "image_sha256": "2a63723f5dad17e00c85d9edc21e397a7a75111d1fa699771225167dbb152eed"
+        },
+        "after": {
+          "image_url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362414/item/jpgoods_30_362414_3x4.jpg?width=300",
+          "image_sha256": "f37b97c40149c5a368efaae289b46bb4d97f19e5d772ba644c30e44d9f2aaa69"
+        }
+      }
+    ],
+    "reordered": [],
+    "meaningful": true
+  },
+  "candidate_count": 2,
+  "candidate_errors": {},
+  "meaningful": true,
+  "gallery": "/Users/hitodekai/Desktop/photo/monitoring/runs/2026-12-12T085611-785121/index.html",
+  "completed_at": "2026-12-12T08:56:49+09:00"
+}

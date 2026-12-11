@@ -1,0 +1,56 @@
+{
+  "started_at": "2026-12-11T09:03:19+09:00",
+  "source_url": "https://www.gu-global.com/jp/ja/men/all-item?sort=1",
+  "api_url": "https://www.gu-global.com/jp/api/commerce/v5/ja/products?path=2257&sort=1&offset=0&limit=100",
+  "run_path": "/Users/hitodekai/Desktop/photo/monitoring/runs/2026-12-11T090319-679598",
+  "baseline_updated": true,
+  "previous_status": "success",
+  "status": "success",
+  "item_count": 100,
+  "image_hash_count": 100,
+  "total_listed": 493,
+  "diff": {
+    "initial_baseline": false,
+    "entered": [],
+    "left_window": [],
+    "changed": [],
+    "reordered": [
+      {
+        "product_key": "E362490-000",
+        "before": 12,
+        "after": 7
+      },
+      {
+        "product_key": "E363667-000",
+        "before": 7,
+        "after": 8
+      },
+      {
+        "product_key": "E363666-000",
+        "before": 8,
+        "after": 9
+      },
+      {
+        "product_key": "E363665-000",
+        "before": 9,
+        "after": 10
+      },
+      {
+        "product_key": "E362975-000",
+        "before": 10,
+        "after": 11
+      },
+      {
+        "product_key": "E362639-000",
+        "before": 11,
+        "after": 12
+      }
+    ],
+    "meaningful": true
+  },
+  "candidate_count": 0,
+  "candidate_errors": {},
+  "meaningful": true,
+  "gallery": "/Users/hitodekai/Desktop/photo/monitoring/runs/2026-12-11T090319-679598/index.html",
+  "completed_at": "2026-12-11T09:03:29+09:00"
+}

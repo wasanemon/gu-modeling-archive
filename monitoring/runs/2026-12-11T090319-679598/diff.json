@@ -1,0 +1,39 @@
+{
+  "initial_baseline": false,
+  "entered": [],
+  "left_window": [],
+  "changed": [],
+  "reordered": [
+    {
+      "product_key": "E362490-000",
+      "before": 12,
+      "after": 7
+    },
+    {
+      "product_key": "E363667-000",
+      "before": 7,
+      "after": 8
+    },
+    {
+      "product_key": "E363666-000",
+      "before": 8,
+      "after": 9
+    },
+    {
+      "product_key": "E363665-000",
+      "before": 9,
+      "after": 10
+    },
+    {
+      "product_key": "E362975-000",
+      "before": 10,
+      "after": 11
+    },
+    {
+      "product_key": "E362639-000",
+      "before": 11,
+      "after": 12
+    }
+  ],
+  "meaningful": true
+}
