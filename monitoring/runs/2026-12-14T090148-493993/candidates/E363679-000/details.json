@@ -1,0 +1,255 @@
+{
+  "status": "ok",
+  "result": {
+    "breadcrumbs": {
+      "gender": {
+        "id": "2257",
+        "level": 1,
+        "name": "MEN",
+        "locale": "MEN"
+      },
+      "class": {
+        "id": "156101",
+        "level": 2,
+        "name": "all-item",
+        "locale": "すべてのアイテム"
+      },
+      "category": {
+        "id": "156123",
+        "level": 3,
+        "name": "goods",
+        "locale": "グッズ"
+      },
+      "subcategory": {
+        "id": "156263",
+        "level": 4,
+        "name": "bag",
+        "locale": "バッグ・ポーチ"
+      }
+    },
+    "careInstruction": "この商品は汗や雨等で湿った状態、または摩擦によって、他の物に色移りすることがありますのでご注意下さい。 この商品にはポリウレタン樹脂を使用しています。素材の特性上、時間の経過により劣化が発生することがありますので、ご了承下さい。風通しの良い所で十分乾燥を行った後、着用・保管して下さい。 この商品はお洗濯をお避け下さい。 合成皮革（銀面タイプ）は、溶剤（例：アルコール成分の入った液体、消毒水、香水、消臭剤など）が付着した場合に、白化する可能性がありますので、付着しないようにご注意ください。 汚れた場合は、まず柔らかい布で軽く拭いてください。落ちにくい汚れについては、水で薄めた中性洗剤を布に含ませ、やさしく拭き取った後、水拭きおよび乾拭きを行ってください。ご使用前に目立たない箇所でお試しください。",
+    "colors": [
+      {
+        "code": "GCL09",
+        "displayCode": "09",
+        "name": "BLACK",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BLACK"
+      },
+      {
+        "code": "GCL32",
+        "displayCode": "32",
+        "name": "BEIGE",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BEIGE"
+      }
+    ],
+    "composition": "表地:合成皮革,裏地:ポリエステル100%,ショルダー部分:ポリエステル100%",
+    "designDetail": "",
+    "freeInformation": "<br><br>【注意事項】<br>※本商品の詳細については販売日までに追加・修正される可能性がございます、今後の掲載情報にご注意ください。",
+    "genderName": "unisex",
+    "genderCategory": "UNISEX",
+    "sizeGender": "MEN",
+    "topCategories": [
+      "men",
+      "women"
+    ],
+    "images": {
+      "chip": {
+        "32": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363679/chip/goods_32_363679_chip.jpg",
+        "09": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363679/chip/goods_09_363679_chip.jpg"
+      },
+      "main": {
+        "32": {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363679/item/goods_32_363679_3x4.jpg",
+          "model": [],
+          "productCombinations": [],
+          "showProductsInImageLink": false
+        },
+        "09": {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363679/item/goods_09_363679_3x4.jpg",
+          "model": [],
+          "productCombinations": [],
+          "showProductsInImageLink": false
+        }
+      },
+      "sub": [
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363679/sub/jpgoods_363679_sub3_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363679/sub/jpgoods_363679_sub10_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363679/sub/goods_363679_sub31_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363679/sub/goods_363679_sub32_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363679/sub/goods_363679_sub33_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363679/sub/goods_363679_sub34_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363679/sub/goods_363679_sub35_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363679/sub/goods_363679_sub36_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363679/sub/goods_363679_sub51_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363679/sub/goods_363679_sub52_3x4.jpg",
+          "showProductsInImageLink": false
+        }
+      ]
+    },
+    "l1Ids": [
+      "363679"
+    ],
+    "longDescription": "",
+    "name": "フェイクレザーコクーンバッグ",
+    "priceGroup": "00",
+    "productId": "E363679-000",
+    "productLifeCycleData": {
+      "isDiscontinuedProduct": false
+    },
+    "productType": "unknown",
+    "plds": [
+      {
+        "code": "GPT000",
+        "displayCode": "000",
+        "name": "-",
+        "display": {
+          "showFlag": false,
+          "chipType": 0
+        }
+      }
+    ],
+    "rating": {},
+    "representative": {
+      "color": {
+        "code": "GCL09",
+        "displayCode": "09",
+        "name": "BLACK",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BLACK"
+      },
+      "communicationCode": "363679-09-999-000",
+      "l2Id": "10235768",
+      "pld": {
+        "code": "GPT000",
+        "displayCode": "000",
+        "name": "-",
+        "display": {
+          "showFlag": false,
+          "chipType": 0
+        }
+      },
+      "sales": false,
+      "salesType": "",
+      "searchInStoresAvailable": false,
+      "size": {
+        "code": "NCL999",
+        "displayCode": "999",
+        "name": "ONE SIZE",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      "flags": {
+        "priceFlags": [],
+        "productFlags": [
+          {
+            "id": 136,
+            "code": "unisex",
+            "name": "ユニセックス",
+            "type": "product_flag",
+            "effectiveTime": {},
+            "detail": "",
+            "flagColor": "normal"
+          },
+          {
+            "id": 29,
+            "code": "comingSoon",
+            "name": "2月上旬販売予定",
+            "type": "product_flag",
+            "effectiveTime": {
+              "start": 1801425600,
+              "end": 1801425600
+            },
+            "detail": "",
+            "flagColor": "normal",
+            "nameWording": {
+              "flagWithTime": "text_csoon_early",
+              "substitutions": {
+                "month": "2月"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "prices": {
+      "base": {
+        "currency": {
+          "code": "JPY",
+          "symbol": "¥"
+        },
+        "value": 2990
+      },
+      "promo": null,
+      "isDualPrice": false,
+      "taxPolicy": "INCLUSIVE"
+    },
+    "taxPolicy": "INCLUSIVE",
+    "shortDescription": "",
+    "sizeChartUrl": "",
+    "sizeInformation": "縦(中央)31×横(底)37cm,マチ:14.5cm,ショルダーの長さ:42～160cm,重量目安:480g",
+    "sizes": [
+      {
+        "code": "NCL999",
+        "displayCode": "999",
+        "name": "ONE SIZE",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      }
+    ],
+    "washingInformation": "家庭での洗濯禁止",
+    "writeReviewAvailable": false,
+    "nextModelProducts": [],
+    "tags": [],
+    "countriesOfOrigin": [
+      {
+        "lid": "text_country_kh",
+        "code": "KH"
+      }
+    ],
+    "productTypeKr": "",
+    "isBestSeller": false
+  }
+}

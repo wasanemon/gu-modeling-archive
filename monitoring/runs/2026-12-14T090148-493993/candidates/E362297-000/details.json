@@ -1,0 +1,239 @@
+{
+  "status": "ok",
+  "result": {
+    "breadcrumbs": {
+      "gender": {
+        "id": "2257",
+        "level": 1,
+        "name": "MEN",
+        "locale": "MEN"
+      },
+      "class": {
+        "id": "36384",
+        "level": 2,
+        "name": "goods",
+        "locale": "グッズ"
+      },
+      "category": {
+        "id": "36517",
+        "level": 3,
+        "name": "cap",
+        "locale": "キャップ・ハット・帽子"
+      },
+      "subcategory": {
+        "id": "36933",
+        "level": 4,
+        "name": "cap",
+        "locale": "帽子・キャップ・ハット"
+      }
+    },
+    "careInstruction": "この商品は汗や雨等で湿った状態、または摩擦によって、他の物に色移りすることがありますのでご注意下さい。濃色は色落ちする可能性がありますので、他の物(特に白、淡色)とのお洗濯はお避け下さい。生成り・淡色には蛍光増白剤の入っていない洗剤をご使用下さい。長時間の水への浸漬はお避け下さい。洗濯後は速やかに形を整えて陰干しをして下さい。水洗い後の乾燥機のご使用はお避け下さい。 この製品は性質上、引っ掛かりやすいので、着脱時やアクセサリー等には十分お気をつけ下さい。",
+    "colors": [
+      {
+        "code": "GCL36",
+        "displayCode": "36",
+        "name": "BROWN",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BROWN"
+      },
+      {
+        "code": "GCL67",
+        "displayCode": "67",
+        "name": "BLUE",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BLUE"
+      }
+    ],
+    "composition": "表地:ナイロン100%,裏地:ポリエステル100%",
+    "designDetail": "",
+    "freeInformation": "<br><br>【注意事項】<br>※本商品の詳細については販売日までに追加・修正される可能性がございます、今後の掲載情報にご注意ください。",
+    "genderName": "unisex",
+    "genderCategory": "UNISEX",
+    "sizeGender": "MEN",
+    "topCategories": [
+      "men",
+      "women"
+    ],
+    "images": {
+      "chip": {
+        "36": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362297/chip/goods_36_362297_chip.jpg",
+        "67": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362297/chip/goods_67_362297_chip.jpg"
+      },
+      "main": {
+        "36": {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362297/item/goods_36_362297_3x4.jpg",
+          "model": [],
+          "productCombinations": [],
+          "showProductsInImageLink": false
+        },
+        "67": {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362297/item/goods_67_362297_3x4.jpg",
+          "model": [],
+          "productCombinations": [],
+          "showProductsInImageLink": false
+        }
+      },
+      "sub": [
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362297/sub/jpgoods_362297_sub3_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362297/sub/jpgoods_362297_sub10_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362297/sub/goods_362297_sub31_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362297/sub/goods_362297_sub32_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362297/sub/goods_362297_sub51_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362297/sub/goods_362297_sub52_3x4.jpg",
+          "showProductsInImageLink": false
+        }
+      ]
+    },
+    "l1Ids": [
+      "362297"
+    ],
+    "longDescription": "- 六パネルで丸みを帯びたクラウンが特徴。<br>- フロントだけでなく、後ろ姿もきれいなシルエット。<br>- ステッチ色を効かせて、カジュアルな要素をプラス。<br>- スタイリングのアクセントとして活躍。<br>- 通気性がよいメッシュ裏地。<br>- アジャスターによるサイズ調節が可能。<br>- 軽量で耐久性のあるナイロン素材なので、乾きやすくお手入れしやすい。<br>- 紫外線を90％以上カットするUVカット機能付きです。",
+    "name": "UVカットナイロンハット",
+    "priceGroup": "00",
+    "productId": "E362297-000",
+    "productLifeCycleData": {
+      "isDiscontinuedProduct": false
+    },
+    "productType": "unknown",
+    "plds": [
+      {
+        "code": "GPT000",
+        "displayCode": "000",
+        "name": "-",
+        "display": {
+          "showFlag": false,
+          "chipType": 0
+        }
+      }
+    ],
+    "rating": {},
+    "representative": {
+      "color": {
+        "code": "GCL36",
+        "displayCode": "36",
+        "name": "BROWN",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BROWN"
+      },
+      "communicationCode": "362297-36-999-000",
+      "l2Id": "10154474",
+      "pld": {
+        "code": "GPT000",
+        "displayCode": "000",
+        "name": "-",
+        "display": {
+          "showFlag": false,
+          "chipType": 0
+        }
+      },
+      "sales": false,
+      "salesType": "",
+      "searchInStoresAvailable": false,
+      "size": {
+        "code": "NCL999",
+        "displayCode": "999",
+        "name": "ONE SIZE",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      "flags": {
+        "priceFlags": [],
+        "productFlags": [
+          {
+            "id": 136,
+            "code": "unisex",
+            "name": "ユニセックス",
+            "type": "product_flag",
+            "effectiveTime": {},
+            "detail": "",
+            "flagColor": "normal"
+          },
+          {
+            "id": 29,
+            "code": "comingSoon",
+            "name": "1月中旬販売予定",
+            "type": "product_flag",
+            "effectiveTime": {
+              "start": 1799697600,
+              "end": 1799697600
+            },
+            "detail": "",
+            "flagColor": "normal",
+            "nameWording": {
+              "flagWithTime": "text_csoon_mid",
+              "substitutions": {
+                "month": "1月"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "prices": {
+      "base": {
+        "currency": {
+          "code": "JPY",
+          "symbol": "¥"
+        },
+        "value": 1990
+      },
+      "promo": null,
+      "isDualPrice": false,
+      "taxPolicy": "INCLUSIVE"
+    },
+    "taxPolicy": "INCLUSIVE",
+    "shortDescription": "",
+    "sizeChartUrl": "",
+    "sizeInformation": "対応サイズ:55～58cm,つば部分:7cm",
+    "sizes": [
+      {
+        "code": "NCL999",
+        "displayCode": "999",
+        "name": "ONE SIZE",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      }
+    ],
+    "washingInformation": "手洗い",
+    "writeReviewAvailable": false,
+    "nextModelProducts": [],
+    "tags": [],
+    "countriesOfOrigin": [
+      {
+        "lid": "text_country_cn",
+        "code": "CN"
+      }
+    ],
+    "productTypeKr": "",
+    "isBestSeller": false
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "product_key": "E363612-000",
+  "name": "ドライボクシーテーラードジャケット",
+  "url": "https://www.gu-global.com/jp/ja/products/E363612-000/00?colorDisplayCode=09",
+  "checked_at": "2026-12-14T09:02:37+09:00",
+  "photos": [
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363612/item/jpgoods_69_363612_3x4.jpg",
+      "file": "001.jpg",
+      "sha256": "855bb61050a90f7cb1d38c92cb960d39ac4e777ec8afaef51727e64a6cfb4b57"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363612/item/jpgoods_09_363612_3x4.jpg",
+      "file": "002.jpg",
+      "sha256": "655732cbff1be172beddaae191d95cdcd1f4e2d71dbd8e1d8d551bd18112a6e9"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363612/sub/jpgoods_363612_sub10_3x4.jpg",
+      "file": "003.jpg",
+      "sha256": "199cd257ec520a265f5aabd1d1cf71dbf2c808ee094cb9fb49fba75bceb06d92"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363612/sub/jpgoods_363612_sub18_3x4.jpg",
+      "file": "004.jpg",
+      "sha256": "2730d0cfb2e4bafbb6cd023dcc4748a56a06f886b1e3d9f18175a38d84057985"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363612/sub/jpgoods_363612_sub19_3x4.jpg",
+      "file": "005.jpg",
+      "sha256": "dfe9659f612d0a366374952ae2d383ce0706adfddc662135a911b87628f5d231"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363612/sub/goods_363612_sub51_3x4.jpg",
+      "file": "006.jpg",
+      "sha256": "c1d5227b84baf9e3825dfdc640b9e47a6deb26d1fae8cc18542130a2e0c88904"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363612/sub/goods_363612_sub52_3x4.jpg",
+      "file": "007.jpg",
+      "sha256": "aca1b77b257c9f8112eb455dfd0e4d934e1e991503d6df7f823e37b2856ee682"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363612/sub/goods_363612_sub53_3x4.jpg",
+      "file": "008.jpg",
+      "sha256": "cef8affd4a78091ca78da9067294ef0259226fe51e45c232c27cd9345723b91d"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363612/sub/goods_363612_sub81_3x4.jpg",
+      "file": "009.jpg",
+      "sha256": "b2c94150621e7998e44cebe4408ee4f40a8531518e8bfc37e1a4e4f3e1e6683a"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363612/sub/goods_363612_sub82_3x4.jpg",
+      "file": "010.jpg",
+      "sha256": "726c6cb82f6de70fd0275a0c1db60f86dcef22ff6967b4e243e85e94deb31c6c"
+    }
+  ],
+  "source_html": "saved",
+  "known_product_id": false,
+  "same_name_product_ids": [],
+  "reused_image_product_ids": [],
+  "person_identification": "未確認（顔から本人判定は行わない）"
+}
