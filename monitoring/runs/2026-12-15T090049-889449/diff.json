@@ -1,0 +1,36 @@
+{
+  "initial_baseline": false,
+  "entered": [],
+  "left_window": [],
+  "changed": [
+    {
+      "product_key": "E362820-000",
+      "fields": [
+        "image_url",
+        "image_sha256"
+      ],
+      "before": {
+        "image_url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362820/item/jpgoods_00_362820_3x4.jpg?width=300",
+        "image_sha256": "cd764eac3c3cd98446e148f250c8dfc65cf351bb45715991914811b625e3ae4c"
+      },
+      "after": {
+        "image_url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362820/item/jpgoods_55_362820_3x4.jpg?width=300",
+        "image_sha256": "c7c9400de564644a7b3f63735d11a43819d1a2526a8b44471ee8cd81170dc881"
+      }
+    },
+    {
+      "product_key": "E363174-000",
+      "fields": [
+        "image_sha256"
+      ],
+      "before": {
+        "image_sha256": "b7fe03e5940fc0a63f4c89022b50389cd1ade75b03cff26e59c4e72b1112e647"
+      },
+      "after": {
+        "image_sha256": "9bddaf9ae97a889244883ffc13c342a49cdae2e94f3ff8faaf91c02e9fcdc539"
+      }
+    }
+  ],
+  "reordered": [],
+  "meaningful": true
+}

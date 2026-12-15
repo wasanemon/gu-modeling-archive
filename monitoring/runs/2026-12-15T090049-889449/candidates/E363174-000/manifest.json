@@ -1,0 +1,62 @@
+{
+  "product_key": "E363174-000",
+  "name": "ファインゲージニットボーダースキッパーポロシャツ",
+  "url": "https://www.gu-global.com/jp/ja/products/E363174-000/00?colorDisplayCode=65",
+  "checked_at": "2026-12-15T09:01:16+09:00",
+  "photos": [
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363174/item/jpgoods_54_363174_3x4.jpg",
+      "file": "001.jpg",
+      "sha256": "db76655eb6a78afec5e27e13c7bd32303b86d484a1026bc902fe41085a8e0efd"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363174/item/jpgoods_65_363174_3x4.jpg",
+      "file": "002.jpg",
+      "sha256": "7e8f091ee4fd0255caabd2af60b06cf45165c1e229030692bb5a402ce53a27a4"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363174/sub/jpgoods_363174_sub10_3x4.jpg",
+      "file": "003.jpg",
+      "sha256": "7131cdc92db2af3fbf28ab7efffc642478c3299d95c74c5597e7a1a8c0d83fef"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363174/sub/jpgoods_363174_sub18_3x4.jpg",
+      "file": "004.jpg",
+      "sha256": "86ecbcc9acec27584bbaacb64b91e717fb1e99dadcdfdc7569003ff22fda0545"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363174/sub/jpgoods_363174_sub19_3x4.jpg",
+      "file": "005.jpg",
+      "sha256": "3511433d0ee40ba309773a134ccc7e9bcfcbdbbc13fa8b2137e515e1508de6a0"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363174/sub/goods_363174_sub51_3x4.jpg",
+      "file": "006.jpg",
+      "sha256": "349989179f956aa68056b5f742cb314e187d37ac605aeed90779255403acad87"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363174/sub/goods_363174_sub52_3x4.jpg",
+      "file": "007.jpg",
+      "sha256": "1b1a1a04513ce14553d8442729912a75045d9ca503f1180247092907cdc941c3"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363174/sub/goods_363174_sub81_3x4.jpg",
+      "file": "008.jpg",
+      "sha256": "707b321805d8eccd197e60e94b29bec7c0272f72de3c8bca011b22f2727bd161"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363174/sub/goods_363174_sub82_3x4.jpg",
+      "file": "009.jpg",
+      "sha256": "74cb448fc983b7a5e7a9d805cd03bd9a35d29e7cd4cd53ddd24b7180bbffda06"
+    }
+  ],
+  "source_html": "saved",
+  "known_product_id": true,
+  "same_name_product_ids": [
+    "363174"
+  ],
+  "reused_image_product_ids": [
+    "363174"
+  ],
+  "person_identification": "未確認（顔から本人判定は行わない）"
+}
