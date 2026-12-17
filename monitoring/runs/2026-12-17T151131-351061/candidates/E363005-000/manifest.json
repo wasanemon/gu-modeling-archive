@@ -1,0 +1,67 @@
+{
+  "product_key": "E363005-000",
+  "name": "ドライマルチボーダーT(長袖)",
+  "url": "https://www.gu-global.com/jp/ja/products/E363005-000/00?colorDisplayCode=69",
+  "checked_at": "2026-12-17T15:12:37+09:00",
+  "photos": [
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363005/item/jpgoods_62_363005_3x4.jpg",
+      "file": "001.jpg",
+      "sha256": "e12efbd641a6478d63be58c4c8cacd14cb77b6cdec2a0dd49827805605fe1439"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363005/item/jpgoods_69_363005_3x4.jpg",
+      "file": "002.jpg",
+      "sha256": "5043af2b7c4f2ce180b3420c6ad2f41bb061677aa88fc9ed3e761833fb0075d9"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363005/sub/jpgoods_363005_sub3_3x4.jpg",
+      "file": "003.jpg",
+      "sha256": "3b921f835622f2b2b42f64c4bc148cf89334b89a7335fe4a2be5ddb2caa0a058"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363005/sub/jpgoods_363005_sub10_3x4.jpg",
+      "file": "004.jpg",
+      "sha256": "50a1da353349ee1e1b505d5bf2611eb8a024ceaad496b0ca3f00a589e7135b3b"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363005/sub/jpgoods_363005_sub18_3x4.jpg",
+      "file": "005.jpg",
+      "sha256": "9e4edb7f09e1c41ba26c170a1d14ae9a0d9adefeaf6fe996b828666034dbd1d1"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363005/sub/jpgoods_363005_sub19_3x4.jpg",
+      "file": "006.jpg",
+      "sha256": "9a267955d6d784588b6871e5978f1233b7e549b1e64579f46c4472825c2cfe55"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363005/sub/goods_363005_sub51_3x4.jpg",
+      "file": "007.jpg",
+      "sha256": "b2c06773ab197d0945cd18f6ab007aa74ed347a9ca4b88d8910ff3f0b475abf0"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363005/sub/goods_363005_sub52_3x4.jpg",
+      "file": "008.jpg",
+      "sha256": "7d312aed47b4dd8208f6d9409305bafbba15f09639f6de53f44154939692c2eb"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363005/sub/goods_363005_sub81_3x4.jpg",
+      "file": "009.jpg",
+      "sha256": "ef556a6323485281dffc86f2f9c97050c8878d46127a1337ed3ce8f70ee41cc8"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363005/sub/goods_363005_sub82_3x4.jpg",
+      "file": "010.jpg",
+      "sha256": "a388068eea244751c79a2c9799914cdad0f662b306ef0d592a7752253c399fca"
+    }
+  ],
+  "source_html": "saved",
+  "known_product_id": true,
+  "same_name_product_ids": [
+    "363005"
+  ],
+  "reused_image_product_ids": [
+    "363005"
+  ],
+  "person_identification": "未確認（顔から本人判定は行わない）"
+}

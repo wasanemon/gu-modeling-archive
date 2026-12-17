@@ -1,0 +1,344 @@
+{
+  "saved": {
+    "E362295-000": {
+      "product_key": "E362295-000",
+      "name": "UVカットウォッシュドツイルキャップ",
+      "url": "https://www.gu-global.com/jp/ja/products/E362295-000/00?colorDisplayCode=12",
+      "checked_at": "2026-12-17T15:12:05+09:00",
+      "photos": [
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362295/item/goods_12_362295_3x4.jpg",
+          "file": "001.jpg",
+          "sha256": "d67b7d8648d4e52a7b428beff94009edfaea29b144dd059dddd4d7271ca2a31e"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362295/item/goods_32_362295_3x4.jpg",
+          "file": "002.jpg",
+          "sha256": "649cc736ee4b4ae624054c08c5a93ebe2c1a82df68d917903b5262d5849498db"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362295/item/goods_65_362295_3x4.jpg",
+          "file": "003.jpg",
+          "sha256": "4f057061b93e1abccd085b2f116f43513765a0692326cdd8b8c15213887f48f8"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362295/item/goods_06_362295_3x4.jpg",
+          "file": "004.jpg",
+          "sha256": "23c7e7ab34897df5ba5a83c18f0722adccdf2847da7e36b29e0b5145251c1d32"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362295/item/goods_09_362295_3x4.jpg",
+          "file": "005.jpg",
+          "sha256": "a90a41481f99ec6b1c201bbb9d9b1dc1cfd2fd59899db3b5ad01b1d734eaa1a1"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362295/sub/jpgoods_362295_sub3_3x4.jpg",
+          "file": "006.jpg",
+          "sha256": "674165d77800853a304bab5600ef6ae60e51aca8dd78ee7c93ce1f95a02a58ef"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362295/sub/jpgoods_362295_sub10_3x4.jpg",
+          "file": "007.jpg",
+          "sha256": "94237624476b690b51d781a35aeaa288a410f8a98cba8b254da9ecf4390662cd"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362295/sub/goods_362295_sub31_3x4.jpg",
+          "file": "008.jpg",
+          "sha256": "e0d6e2846500db86b13967369b3cb7a9515a1e2d666d6fa3f5be4919183298a5"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362295/sub/goods_362295_sub32_3x4.jpg",
+          "file": "009.jpg",
+          "sha256": "0efadcea401eb359d5f0352f60c6abcd98f09b7dd9a74d4557e6723abc11f289"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362295/sub/goods_362295_sub33_3x4.jpg",
+          "file": "010.jpg",
+          "sha256": "5282e7a9052168a2b47ed3d4b8dffdbc485f74280526b3be9bbe5bf503e61d29"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362295/sub/goods_362295_sub34_3x4.jpg",
+          "file": "011.jpg",
+          "sha256": "16c18c755aaea2bc8a72f2d32d7d72595936e822d94f02f4f3653ee6c9fb89b9"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362295/sub/goods_362295_sub51_3x4.jpg",
+          "file": "012.jpg",
+          "sha256": "23c7e7ab34897df5ba5a83c18f0722adccdf2847da7e36b29e0b5145251c1d32"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362295/sub/goods_362295_sub52_3x4.jpg",
+          "file": "013.jpg",
+          "sha256": "a90a41481f99ec6b1c201bbb9d9b1dc1cfd2fd59899db3b5ad01b1d734eaa1a1"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362295/sub/goods_362295_sub53_3x4.jpg",
+          "file": "014.jpg",
+          "sha256": "d67b7d8648d4e52a7b428beff94009edfaea29b144dd059dddd4d7271ca2a31e"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362295/sub/goods_362295_sub54_3x4.jpg",
+          "file": "015.jpg",
+          "sha256": "649cc736ee4b4ae624054c08c5a93ebe2c1a82df68d917903b5262d5849498db"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362295/sub/goods_362295_sub55_3x4.jpg",
+          "file": "016.jpg",
+          "sha256": "4f057061b93e1abccd085b2f116f43513765a0692326cdd8b8c15213887f48f8"
+        }
+      ],
+      "source_html": "saved",
+      "known_product_id": false,
+      "same_name_product_ids": [],
+      "reused_image_product_ids": [],
+      "person_identification": "未確認（顔から本人判定は行わない）"
+    },
+    "E362297-000": {
+      "product_key": "E362297-000",
+      "name": "UVカットナイロンハット",
+      "url": "https://www.gu-global.com/jp/ja/products/E362297-000/00?colorDisplayCode=67",
+      "checked_at": "2026-12-17T15:12:14+09:00",
+      "photos": [
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362297/item/goods_36_362297_3x4.jpg",
+          "file": "001.jpg",
+          "sha256": "20587b25795dbd1aedc0df2b8c2d73b1bc3174f07b1fe6c114f342ec0731746a"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362297/item/goods_67_362297_3x4.jpg",
+          "file": "002.jpg",
+          "sha256": "63032fc05792e3f8d083407f259cb33f46306b1ca308a5da5b6cc5303196a496"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362297/sub/jpgoods_362297_sub3_3x4.jpg",
+          "file": "003.jpg",
+          "sha256": "60503c290c4de8c8bb5b8b152053562aa03fb46780fd21ddf2fb63ad8223ae20"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362297/sub/jpgoods_362297_sub10_3x4.jpg",
+          "file": "004.jpg",
+          "sha256": "3f75ebfabb5db299126193224eca8ff2dfbdbc7d591ad64c368741decd0029a7"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362297/sub/goods_362297_sub31_3x4.jpg",
+          "file": "005.jpg",
+          "sha256": "6a91a9e9562bbcc00d82f65d6379dd0eb2059ccb48c140185f73a6f297c84f0f"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362297/sub/goods_362297_sub32_3x4.jpg",
+          "file": "006.jpg",
+          "sha256": "f1132d08de685390820273edb2f62e275b6abb2ecd1f15966a7c474b08b7c579"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362297/sub/goods_362297_sub51_3x4.jpg",
+          "file": "007.jpg",
+          "sha256": "20587b25795dbd1aedc0df2b8c2d73b1bc3174f07b1fe6c114f342ec0731746a"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362297/sub/goods_362297_sub52_3x4.jpg",
+          "file": "008.jpg",
+          "sha256": "63032fc05792e3f8d083407f259cb33f46306b1ca308a5da5b6cc5303196a496"
+        }
+      ],
+      "source_html": "saved",
+      "known_product_id": false,
+      "same_name_product_ids": [],
+      "reused_image_product_ids": [],
+      "person_identification": "未確認（顔から本人判定は行わない）"
+    },
+    "E362892-000": {
+      "product_key": "E362892-000",
+      "name": "ナイロンメッシュコンビネーションキャップ",
+      "url": "https://www.gu-global.com/jp/ja/products/E362892-000/00?colorDisplayCode=54",
+      "checked_at": "2026-12-17T15:12:25+09:00",
+      "photos": [
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362892/item/goods_54_362892_3x4.jpg",
+          "file": "001.jpg",
+          "sha256": "6bddc22558a6c2c567beccd72190f3582ac3416d0bcfb0fc2cd675040187f41f"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362892/item/goods_69_362892_3x4.jpg",
+          "file": "002.jpg",
+          "sha256": "921ddb0548477fef756a4954d93e432f68e33b398338e16c567bdb05d7f662c8"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362892/item/goods_01_362892_3x4.jpg",
+          "file": "003.jpg",
+          "sha256": "120467d60f40a4d609bd75651cb973650624ae31b18f53d2825397c0e73de30c"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362892/item/goods_09_362892_3x4.jpg",
+          "file": "004.jpg",
+          "sha256": "74688d7c868cb65036a8e19b0edd4f9093e9e2f2b5df47169d939f888b89ef34"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362892/sub/jpgoods_362892_sub10_3x4.jpg",
+          "file": "005.jpg",
+          "sha256": "96088d2f66bb1d5527e8d4f93975031e9062c6dfee57a82956d9dcfbb63b185a"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362892/sub/goods_362892_sub31_3x4.jpg",
+          "file": "006.jpg",
+          "sha256": "7a8c076ae67a0df1a4f32846f452742c2f079c1cd166ae4e2734f7411d2e0092"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362892/sub/goods_362892_sub32_3x4.jpg",
+          "file": "007.jpg",
+          "sha256": "b3f6c6b8fb07174628eaac412478d6078c3fba30c0371bd10ece14ca43e2d0dd"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362892/sub/goods_362892_sub33_3x4.jpg",
+          "file": "008.jpg",
+          "sha256": "b1333c5f81f67053bdd94f5aeb15610e1f389b5d50f1a1df8f0eb58e17fef45e"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362892/sub/goods_362892_sub34_3x4.jpg",
+          "file": "009.jpg",
+          "sha256": "a743626c2395ad63663dd6f038af8783b02e7b86b27365639a46b929c5257ba4"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362892/sub/goods_362892_sub51_3x4.jpg",
+          "file": "010.jpg",
+          "sha256": "120467d60f40a4d609bd75651cb973650624ae31b18f53d2825397c0e73de30c"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362892/sub/goods_362892_sub52_3x4.jpg",
+          "file": "011.jpg",
+          "sha256": "74688d7c868cb65036a8e19b0edd4f9093e9e2f2b5df47169d939f888b89ef34"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362892/sub/goods_362892_sub53_3x4.jpg",
+          "file": "012.jpg",
+          "sha256": "6bddc22558a6c2c567beccd72190f3582ac3416d0bcfb0fc2cd675040187f41f"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362892/sub/goods_362892_sub54_3x4.jpg",
+          "file": "013.jpg",
+          "sha256": "921ddb0548477fef756a4954d93e432f68e33b398338e16c567bdb05d7f662c8"
+        }
+      ],
+      "source_html": "saved",
+      "known_product_id": false,
+      "same_name_product_ids": [],
+      "reused_image_product_ids": [],
+      "person_identification": "未確認（顔から本人判定は行わない）"
+    },
+    "E363005-000": {
+      "product_key": "E363005-000",
+      "name": "ドライマルチボーダーT(長袖)",
+      "url": "https://www.gu-global.com/jp/ja/products/E363005-000/00?colorDisplayCode=69",
+      "checked_at": "2026-12-17T15:12:37+09:00",
+      "photos": [
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363005/item/jpgoods_62_363005_3x4.jpg",
+          "file": "001.jpg",
+          "sha256": "e12efbd641a6478d63be58c4c8cacd14cb77b6cdec2a0dd49827805605fe1439"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363005/item/jpgoods_69_363005_3x4.jpg",
+          "file": "002.jpg",
+          "sha256": "5043af2b7c4f2ce180b3420c6ad2f41bb061677aa88fc9ed3e761833fb0075d9"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363005/sub/jpgoods_363005_sub3_3x4.jpg",
+          "file": "003.jpg",
+          "sha256": "3b921f835622f2b2b42f64c4bc148cf89334b89a7335fe4a2be5ddb2caa0a058"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363005/sub/jpgoods_363005_sub10_3x4.jpg",
+          "file": "004.jpg",
+          "sha256": "50a1da353349ee1e1b505d5bf2611eb8a024ceaad496b0ca3f00a589e7135b3b"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363005/sub/jpgoods_363005_sub18_3x4.jpg",
+          "file": "005.jpg",
+          "sha256": "9e4edb7f09e1c41ba26c170a1d14ae9a0d9adefeaf6fe996b828666034dbd1d1"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363005/sub/jpgoods_363005_sub19_3x4.jpg",
+          "file": "006.jpg",
+          "sha256": "9a267955d6d784588b6871e5978f1233b7e549b1e64579f46c4472825c2cfe55"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363005/sub/goods_363005_sub51_3x4.jpg",
+          "file": "007.jpg",
+          "sha256": "b2c06773ab197d0945cd18f6ab007aa74ed347a9ca4b88d8910ff3f0b475abf0"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363005/sub/goods_363005_sub52_3x4.jpg",
+          "file": "008.jpg",
+          "sha256": "7d312aed47b4dd8208f6d9409305bafbba15f09639f6de53f44154939692c2eb"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363005/sub/goods_363005_sub81_3x4.jpg",
+          "file": "009.jpg",
+          "sha256": "ef556a6323485281dffc86f2f9c97050c8878d46127a1337ed3ce8f70ee41cc8"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363005/sub/goods_363005_sub82_3x4.jpg",
+          "file": "010.jpg",
+          "sha256": "a388068eea244751c79a2c9799914cdad0f662b306ef0d592a7752253c399fca"
+        }
+      ],
+      "source_html": "saved",
+      "known_product_id": true,
+      "same_name_product_ids": [
+        "363005"
+      ],
+      "reused_image_product_ids": [
+        "363005"
+      ],
+      "person_identification": "未確認（顔から本人判定は行わない）"
+    },
+    "E363452-000": {
+      "product_key": "E363452-000",
+      "name": "UVカットチェックハット",
+      "url": "https://www.gu-global.com/jp/ja/products/E363452-000/00?colorDisplayCode=34",
+      "checked_at": "2026-12-17T15:12:45+09:00",
+      "photos": [
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363452/item/goods_34_363452_3x4.jpg",
+          "file": "001.jpg",
+          "sha256": "27094159af85185cdc903f18974a5e63df7f69547988983bed88abb69d1dd3a6"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363452/item/goods_07_363452_3x4.jpg",
+          "file": "002.jpg",
+          "sha256": "1ab82e34ec0f2f7189e641a17aa9282b5e38fdcf790dec2dc0ac6657588dcdf9"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363452/sub/jpgoods_363452_sub10_3x4.jpg",
+          "file": "003.jpg",
+          "sha256": "a302f8725329622b8c9abcb11325240feb37b921d914cbe22a89ec990085d1bf"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363452/sub/goods_363452_sub31_3x4.jpg",
+          "file": "004.jpg",
+          "sha256": "d03affc722e5b6e1ed531239298e8ebfb35e15c268a4fdc3b749ea128a914b77"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363452/sub/goods_363452_sub32_3x4.jpg",
+          "file": "005.jpg",
+          "sha256": "71871adfe4a026fa487440dc024b83fbc950bd9d8c2348508cb9f4f00d618812"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363452/sub/goods_363452_sub51_3x4.jpg",
+          "file": "006.jpg",
+          "sha256": "1ab82e34ec0f2f7189e641a17aa9282b5e38fdcf790dec2dc0ac6657588dcdf9"
+        },
+        {
+          "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363452/sub/goods_363452_sub52_3x4.jpg",
+          "file": "007.jpg",
+          "sha256": "27094159af85185cdc903f18974a5e63df7f69547988983bed88abb69d1dd3a6"
+        }
+      ],
+      "source_html": "saved",
+      "known_product_id": false,
+      "same_name_product_ids": [],
+      "reused_image_product_ids": [],
+      "person_identification": "未確認（顔から本人判定は行わない）"
+    }
+  },
+  "errors": {}
+}

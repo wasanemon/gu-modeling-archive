@@ -1,53 +1,137 @@
 {
-  "started_at": "2026-12-15T09:00:49+09:00",
+  "started_at": "2026-12-17T15:11:31+09:00",
   "source_url": "https://www.gu-global.com/jp/ja/men/all-item?sort=1",
   "api_url": "https://www.gu-global.com/jp/api/commerce/v5/ja/products?path=2257&sort=1&offset=0&limit=100",
-  "run_path": "/Users/hitodekai/Desktop/photo/monitoring/runs/2026-12-15T090049-889449",
+  "run_path": "/Users/hitodekai/Desktop/photo/monitoring/runs/2026-12-17T151131-351061",
   "baseline_updated": true,
   "previous_status": "success",
   "status": "success",
   "item_count": 100,
   "image_hash_count": 100,
-  "total_listed": 506,
+  "total_listed": 504,
   "diff": {
     "initial_baseline": false,
     "entered": [],
     "left_window": [],
     "changed": [
       {
-        "product_key": "E362820-000",
+        "product_key": "E362295-000",
         "fields": [
           "image_url",
           "image_sha256"
         ],
         "before": {
-          "image_url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362820/item/jpgoods_00_362820_3x4.jpg?width=300",
-          "image_sha256": "cd764eac3c3cd98446e148f250c8dfc65cf351bb45715991914811b625e3ae4c"
+          "image_url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362295/item/goods_06_362295_3x4.jpg?width=300",
+          "image_sha256": "9c2cb46ab1e854b6665219ba2f62d148729e49b656126cb9ac8383714e26096d"
         },
         "after": {
-          "image_url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362820/item/jpgoods_55_362820_3x4.jpg?width=300",
-          "image_sha256": "c7c9400de564644a7b3f63735d11a43819d1a2526a8b44471ee8cd81170dc881"
+          "image_url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362295/item/goods_12_362295_3x4.jpg?width=300",
+          "image_sha256": "d4e24ab4cc3a92eb3fc94429a9784980e66ce354a05967a27702c5806556d0b6"
         }
       },
       {
-        "product_key": "E363174-000",
+        "product_key": "E362297-000",
         "fields": [
+          "image_url",
           "image_sha256"
         ],
         "before": {
-          "image_sha256": "b7fe03e5940fc0a63f4c89022b50389cd1ade75b03cff26e59c4e72b1112e647"
+          "image_url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362297/item/goods_36_362297_3x4.jpg?width=300",
+          "image_sha256": "97db14fdb96665625ab7e1a204042db8e83d7117594c6f8168320ea55c2cd25c"
         },
         "after": {
-          "image_sha256": "9bddaf9ae97a889244883ffc13c342a49cdae2e94f3ff8faaf91c02e9fcdc539"
+          "image_url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362297/item/goods_67_362297_3x4.jpg?width=300",
+          "image_sha256": "ab3311e556a1aba9ad361e466cf50d84fd9e13d5d7eeee176b0d98110bab085d"
+        }
+      },
+      {
+        "product_key": "E362892-000",
+        "fields": [
+          "image_url",
+          "image_sha256"
+        ],
+        "before": {
+          "image_url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362892/item/goods_01_362892_3x4.jpg?width=300",
+          "image_sha256": "d10537e0a8809d3a545371081de796db817b8aa68b63c61004543d22e4785b07"
+        },
+        "after": {
+          "image_url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362892/item/goods_54_362892_3x4.jpg?width=300",
+          "image_sha256": "ad269ed2a5a15f3b9f5aecd2704112f9d7042c0c3afe90b17da60a9c2c16d61e"
+        }
+      },
+      {
+        "product_key": "E363005-000",
+        "fields": [
+          "image_url",
+          "image_sha256"
+        ],
+        "before": {
+          "image_url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363005/item/jpgoods_62_363005_3x4.jpg?width=300",
+          "image_sha256": "8d42b524edbbd27726260c96674292cd2597aab3e7487069c3c0041410adc7b1"
+        },
+        "after": {
+          "image_url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363005/item/jpgoods_69_363005_3x4.jpg?width=300",
+          "image_sha256": "5d8e575f5ca44ba5568a75f00b782d8228c8b17ca50e592dfdd5bc9e26ae2ef5"
+        }
+      },
+      {
+        "product_key": "E363452-000",
+        "fields": [
+          "image_url",
+          "image_sha256"
+        ],
+        "before": {
+          "image_url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363452/item/goods_07_363452_3x4.jpg?width=300",
+          "image_sha256": "f2238f97748fd8feb978da32c37488d89d4643655af6b03036099bc23abaf4a9"
+        },
+        "after": {
+          "image_url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363452/item/goods_34_363452_3x4.jpg?width=300",
+          "image_sha256": "3c0ad606c61a5bb8325b94e15c15bd93619620b896bcffcfeb26a54aeeaa7080"
         }
       }
     ],
-    "reordered": [],
+    "reordered": [
+      {
+        "product_key": "E362406-000",
+        "before": 18,
+        "after": 12
+      },
+      {
+        "product_key": "E362297-000",
+        "before": 12,
+        "after": 13
+      },
+      {
+        "product_key": "E363667-000",
+        "before": 13,
+        "after": 14
+      },
+      {
+        "product_key": "E363666-000",
+        "before": 14,
+        "after": 15
+      },
+      {
+        "product_key": "E363665-000",
+        "before": 15,
+        "after": 16
+      },
+      {
+        "product_key": "E362975-000",
+        "before": 16,
+        "after": 17
+      },
+      {
+        "product_key": "E362639-000",
+        "before": 17,
+        "after": 18
+      }
+    ],
     "meaningful": true
   },
-  "candidate_count": 2,
+  "candidate_count": 5,
   "candidate_errors": {},
   "meaningful": true,
-  "gallery": "/Users/hitodekai/Desktop/photo/monitoring/runs/2026-12-15T090049-889449/index.html",
-  "completed_at": "2026-12-15T09:01:16+09:00"
+  "gallery": "/Users/hitodekai/Desktop/photo/monitoring/runs/2026-12-17T151131-351061/index.html",
+  "completed_at": "2026-12-17T15:12:45+09:00"
 }

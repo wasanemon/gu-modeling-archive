@@ -1,0 +1,48 @@
+{
+  "product_key": "E363452-000",
+  "name": "UVカットチェックハット",
+  "url": "https://www.gu-global.com/jp/ja/products/E363452-000/00?colorDisplayCode=34",
+  "checked_at": "2026-12-17T15:12:45+09:00",
+  "photos": [
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363452/item/goods_34_363452_3x4.jpg",
+      "file": "001.jpg",
+      "sha256": "27094159af85185cdc903f18974a5e63df7f69547988983bed88abb69d1dd3a6"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363452/item/goods_07_363452_3x4.jpg",
+      "file": "002.jpg",
+      "sha256": "1ab82e34ec0f2f7189e641a17aa9282b5e38fdcf790dec2dc0ac6657588dcdf9"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363452/sub/jpgoods_363452_sub10_3x4.jpg",
+      "file": "003.jpg",
+      "sha256": "a302f8725329622b8c9abcb11325240feb37b921d914cbe22a89ec990085d1bf"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363452/sub/goods_363452_sub31_3x4.jpg",
+      "file": "004.jpg",
+      "sha256": "d03affc722e5b6e1ed531239298e8ebfb35e15c268a4fdc3b749ea128a914b77"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363452/sub/goods_363452_sub32_3x4.jpg",
+      "file": "005.jpg",
+      "sha256": "71871adfe4a026fa487440dc024b83fbc950bd9d8c2348508cb9f4f00d618812"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363452/sub/goods_363452_sub51_3x4.jpg",
+      "file": "006.jpg",
+      "sha256": "1ab82e34ec0f2f7189e641a17aa9282b5e38fdcf790dec2dc0ac6657588dcdf9"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363452/sub/goods_363452_sub52_3x4.jpg",
+      "file": "007.jpg",
+      "sha256": "27094159af85185cdc903f18974a5e63df7f69547988983bed88abb69d1dd3a6"
+    }
+  ],
+  "source_html": "saved",
+  "known_product_id": false,
+  "same_name_product_ids": [],
+  "reused_image_product_ids": [],
+  "person_identification": "未確認（顔から本人判定は行わない）"
+}
