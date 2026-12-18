@@ -1,4 +1,16 @@
-# GU 新作順監視
+# GU 日本版の全商品チェック
+
+2026年12月18日から、毎朝9時（日本時間）に WOMEN、MEN、KIDS・TEEN の一覧を最後まで確認します。商品番号と価格グループの組で重複を除き、各商品の全色と追加写真を調べます。特集や広告だけの掲載は範囲外です。
+
+1. `python3 gu_models.py --matched-only` で指定商品に共通するモデルID 1642 の画像と元情報を保存します。[写真一覧](model-1642/index.html) はローカルで開けます。撮影された人物を顔で照合する処理はありません。
+2. `python3 gu_models.py --review-only` でIDのない写真の縮小版を調べます。macOSのVisionを使用します。画像取得と判定が失敗した場合は件数を確認し、同じ日に再実行すると処理済みの分を再利用します。
+3. `python3 gu_shortlist.py` で .gu-cache/日付/ に未確認分の見本を作成します。左上から横10列、1始まりです。髪型で目視選択し、例えば100番まで確認して3番と29番を残す場合は `python3 gu_shortlist.py 100 3 29` を実行します。sub18の対になる後ろ姿は同じ商品のsub19を確認後、`python3 gu_shortlist.py --pairs 100 3 29` で保存できます。[候補一覧](model-1642/shortlist.html) は未確認の別人を含みます。Swift、curl、ImageMagickが必要です。
+4. `python3 gu_export.py` はID一致写真と同じ商品の候補をフォルダで分け、オフライン用ZIPを作ります。展開して index.html を開きます。
+
+当日分は .gu-cache に保存します。翌日には一覧から再取得します。model-1642/runs/日付/ にその日の記録、photos と shortlist に写真本体を保持します。取得失敗時は前回の正常な比較基準を維持します。縮小版の確認用キャッシュはGitHubにアップロードしません。
+
+## 旧方式の記録（MEN 新作順の先頭100件）
+
 
 対象: https://www.gu-global.com/jp/ja/men/all-item?sort=1
 

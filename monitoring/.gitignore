@@ -1,3 +1,9 @@
 __pycache__/
 .check.lock
 *.tmp
+.gu-cache/
+.model.lock
+model-1642/review/
+model-1642/review.html
+model-1642/review-baseline.json
+model-1642/runs/*/review*.json
