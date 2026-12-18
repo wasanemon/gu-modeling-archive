@@ -17,7 +17,7 @@ jobs:
     timeout-minutes: 30
     env:
       BRANCH: gu-actions-archive
-      ARCHIVE: ${{ runner.temp }}/gu-backup
+      ARCHIVE: ${{ github.workspace }}/gu-backup
     steps:
       - uses: actions/checkout@v4
         with:
