@@ -1,6 +1,6 @@
 # GU 掲載写真アーカイブ
 
-**[モデルID一致 21枚](#モデルid一致)**　·　**[未確認の候補 68枚](monitoring/model-1642/shortlist/README.md)**　·　[11月の写真 135枚](GU_商品写真/README.md)　·　[画面保存 26枚](GU_商品写真/スクリーンショット_2026-11-27/README.md)
+**[モデルID一致 21枚](#モデルid一致)**　·　**[顔・髪型の候補（未確認）](monitoring/model-1642/shortlist/README.md)**　·　[11月の写真 135枚](GU_商品写真/README.md)　·　[画面保存 26枚](GU_商品写真/スクリーンショット_2026-11-27/README.md)
 
 [毎朝のクラウド保存先](https://github.com/wasanemon/gu-modeling-archive/tree/gu-actions-archive/photos)　·　[実行履歴](https://github.com/wasanemon/gu-modeling-archive/actions/workflows/gu-backup.yml)　·　[全体をZIPで保存](https://github.com/wasanemon/gu-modeling-archive/archive/refs/heads/main.zip)
 
@@ -20,7 +20,7 @@
 | <a href="monitoring/model-1642/photos/2f59637a993cc6f8788adfc84a3cb2f781ca5b5a972ce54f77ccfa5da4fd16d5.jpg"><img src="monitoring/model-1642/photos/2f59637a993cc6f8788adfc84a3cb2f781ca5b5a972ce54f77ccfa5da4fd16d5.jpg" width="230" alt="361863 イージーケアブロードシャツ(チェック) 色 68"></a><br>**イージーケアブロードシャツ(チェック)**<br>[361863 · 色 68](https://www.gu-global.com/jp/ja/products/E361863-000/00?colorDisplayCode=68) · メイン | <a href="monitoring/model-1642/photos/cb2e2757214c847552127aede03337469a1e6715dfbaf0a9174c6d92fc0256d6.jpg"><img src="monitoring/model-1642/photos/cb2e2757214c847552127aede03337469a1e6715dfbaf0a9174c6d92fc0256d6.jpg" width="230" alt="361863 イージーケアブロードシャツ(チェック) 色 68"></a><br>**イージーケアブロードシャツ(チェック)**<br>[361863 · 色 68](https://www.gu-global.com/jp/ja/products/E361863-000/00?colorDisplayCode=68) · 追加 | <a href="monitoring/model-1642/photos/ca3faf6cd5d72a7d98615db009e266eaa4e99f8e528ea27f673fa3a8d55ee501.jpg"><img src="monitoring/model-1642/photos/ca3faf6cd5d72a7d98615db009e266eaa4e99f8e528ea27f673fa3a8d55ee501.jpg" width="230" alt="360697 イージーケアブロードシャツ(レギュラーフィット) 色 09"></a><br>**イージーケアブロードシャツ(レギュラーフィット)**<br>[360697 · 色 09](https://www.gu-global.com/jp/ja/products/E360697-000/00?colorDisplayCode=09) · メイン |
 | <a href="monitoring/model-1642/photos/4c18decd56f2c4810acb87c9d65206841d031bb488f577809ce7f31a8a90fd94.jpg"><img src="monitoring/model-1642/photos/4c18decd56f2c4810acb87c9d65206841d031bb488f577809ce7f31a8a90fd94.jpg" width="230" alt="361353 スリムジーンズ 色 07"></a><br>**スリムジーンズ**<br>[361353 · 色 07](https://www.gu-global.com/jp/ja/products/E361353-000/00?colorDisplayCode=07) · メイン | <a href="monitoring/model-1642/photos/e841304ef140418a641d58dc7b0e1706087f9785cce4b41fe640b02812fafb02.jpg"><img src="monitoring/model-1642/photos/e841304ef140418a641d58dc7b0e1706087f9785cce4b41fe640b02812fafb02.jpg" width="230" alt="361123 3Dバレルジーンズ 色 65"></a><br>**3Dバレルジーンズ**<br>[361123 · 色 65](https://www.gu-global.com/jp/ja/products/E361123-000/00?colorDisplayCode=65) · メイン | <a href="monitoring/model-1642/photos/8dd03a59e910a99f7c31c14c29b36706ff57cc112bc341e054a404a854cb3349.jpg"><img src="monitoring/model-1642/photos/8dd03a59e910a99f7c31c14c29b36706ff57cc112bc341e054a404a854cb3349.jpg" width="230" alt="361123 3Dバレルジーンズ 色 08"></a><br>**3Dバレルジーンズ**<br>[361123 · 色 08](https://www.gu-global.com/jp/ja/products/E361123-000/00?colorDisplayCode=08) · メイン |
 
-[同じ商品の未確認カットを見る →](monitoring/model-1642/shortlist/README.md)　·　[保存した写真のフォルダ](monitoring/model-1642/photos)
+[顔・髪型の候補を見る →](monitoring/model-1642/shortlist/README.md)　·　[保存した写真のフォルダ](monitoring/model-1642/photos)
 
 ## オフラインで見る
 

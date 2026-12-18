@@ -1,12 +1,12 @@
 {
-  "checked": "2026-12-18T09:18:18+09:00",
+  "checked": "2026-12-18T10:28:36+09:00",
   "categories": {
-    "WOMEN": 841,
-    "MEN": 502,
+    "WOMEN": 840,
+    "MEN": 501,
     "KIDS・TEEN": 182
   },
-  "listed": 1229,
-  "checked_details": 1229,
+  "listed": 1228,
+  "checked_details": 1228,
   "detail_errors": {},
   "image_errors": {},
   "complete": true,
@@ -14,10 +14,10 @@
   "pages": 18,
   "unique_photos": 21,
   "placements": 25,
-  "initial": true,
-  "run": "/Users/hitodekai/Desktop/photo/monitoring/model-1642/runs/2026-12-18",
+  "initial": false,
+  "run": "/Users/hitodekai/Desktop/photo/monitoring/model-1642/runs/2026-12-18/catalog-recheck",
   "changes": {
-    "added": 25,
+    "added": 0,
     "changed": 0,
     "absent": 0
   }

@@ -1,8 +1,9 @@
-"""Local face-presence triage for GU photos without model metadata."""
+"""Local face-presence triage for GU photos outside the target ID."""
 from pathlib import Path
 import hashlib, subprocess, time, json, re, sys
 from check_gu import ROOT, now, read_json, write_json, thumbnail
 
+TARGET='1642'
 CACHE=ROOT/'.gu-cache'
 def images(obj, path=()):
     if isinstance(obj,list):
@@ -30,7 +31,7 @@ def scan(work,watch=False):
             if f.stem in done:continue
             done.add(f.stem)
             for url,ids,path,color in images(read_json(f)['images']):
-                if not ids: maps.setdefault(url,[]).append([f.stem,path,color])
+                if TARGET not in ids: maps.setdefault(url,[]).append([f.stem,path,color])
         todo=[u for u in maps if u not in attempted and seen.get(u,{}).get('date')!=today]
         todo.sort(key=lambda u: ('/jp/' not in u, '/sub/' not in u))
         if not todo:

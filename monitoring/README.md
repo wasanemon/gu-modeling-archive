@@ -4,10 +4,29 @@
 
 2026年12月18日から、毎朝9時（日本時間）に WOMEN、MEN、KIDS・TEEN の一覧を最後まで確認します。商品番号と価格グループの組で重複を除き、各商品の全色と追加写真を調べます。特集や広告だけの掲載は範囲外です。
 
-1. `python3 gu_models.py --matched-only` で指定商品に共通するモデルID 1642 の画像と元情報を保存します。[写真一覧](model-1642/index.html) はローカルで開けます。撮影された人物を顔で照合する処理はありません。
-2. `python3 gu_models.py --review-only` でIDのない写真の縮小版を調べます。macOSのVisionを使用します。画像取得と判定が失敗した場合は件数を確認し、同じ日に再実行すると処理済みの分を再利用します。
-3. `python3 gu_shortlist.py` で .gu-cache/日付/ に未確認分の見本を作成します。左上から横10列、1始まりです。髪型で目視選択し、例えば100番まで確認して3番と29番を残す場合は `python3 gu_shortlist.py 100 3 29` を実行します。sub18の対になる後ろ姿は同じ商品のsub19を確認後、`python3 gu_shortlist.py --pairs 100 3 29` で保存できます。[候補一覧](model-1642/shortlist.html) は未確認の別人を含みます。Swift、curl、ImageMagickが必要です。
-4. `python3 gu_export.py` はID一致写真と同じ商品の候補をフォルダで分け、オフライン用ZIPを作ります。展開して index.html を開きます。
+## Mac での確認
+
+GUの商品データでモデルIDが1642の写真はそのまま保存します。それ以外は別のモデルIDが付いた写真も含めて調べます。顔の類似か髪型のどちらかで選ばれた写真を候補一覧に残します。同じ写真は一つにまとめます。
+
+1. `python3 gu_models.py --matched-only` で全商品とID一致分を取得します。
+2. `python3 gu_models.py --review-only` で残りの画像の縮小版を取得し、macOSのVisionで顔の有無を確認します。
+3. `.gu-cache/face-env/bin/python gu_match.py` で顔の候補を先に保存します。以前の髪型判定には依存しません。最初に指定された13枚を比較元にし、YuNetとVisionで顔を探し、候補画像を幅640pxで再確認します。SFaceのコサイン類似度が1枚でも0.363以上なら候補です。しきい値は[OpenCVの公開例](https://docs.opencv.org/4.x/d0/dd4/tutorial_dnn_face.html)の参考値です。帽子の影、小さい顔や横顔は見逃す場合があります。本人と確定する判定ではありません。保存後、原寸画像から再計算して比較元3枚以上で0.50以上なら「優先」と表示します。この再確認で写真を除外することはありません。
+4. 顔の照合に失敗しても `python3 gu_shortlist.py` を実行し、.gu-cache/日付/ の見本を目視で確認します。顔が検出されなかった定型の着用カット（sub18、sub19）も含みます。左上から横10列で1始まりです。100番まで確認して3番と29番が坊主やごく短い髪なら `python3 gu_shortlist.py 100 3 29` で保存します。選択がない場合も確認した末尾番号を渡します。選ばれなかった顔の候補が消えることはありません。
+5. [写真一覧](model-1642/index.html) と [未確認の候補](model-1642/shortlist.html) はオフラインで開けます。`python3 gu_export.py` はモデルID一致分と同じ商品の追加候補をZIPにまとめます。
+
+顔の比較用の数値はメモリ内だけで扱います。画像のハッシュと判定の有無はMac内で再利用します。顔の照合を外部サービスに依頼する処理はありません。選ばれた写真と該当理由は非公開リポジトリに保存します。GitHub Actionsの毎朝9時30分の独立した処理はGUのモデルIDのみを対象とします。
+
+### 顔の比較環境を再作成する場合
+
+monitoring フォルダで次を実行します。OpenCV Zooの配布ファイルは読み込み前にSHA-256で照合します。
+
+```sh
+python3.13 -m venv .gu-cache/face-env
+.gu-cache/face-env/bin/python -m pip install opencv-python-headless==4.12.0.88 numpy==2.2.6
+for model in face_detection_yunet/face_detection_yunet_2023mar.onnx face_recognition_sface/face_recognition_sface_2021dec.onnx; do
+  curl -fsSL "https://media.githubusercontent.com/media/opencv/opencv_zoo/main/models/$model" -o ".gu-cache/${model##*/}"
+done
+```
 
 当日分は .gu-cache に保存します。翌日には一覧から再取得します。model-1642/runs/日付/ にその日の記録、photos と shortlist に写真本体を保持します。取得失敗時は前回の正常な比較基準を維持します。縮小版の確認用キャッシュはGitHubにアップロードしません。
 

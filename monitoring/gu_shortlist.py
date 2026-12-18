@@ -1,8 +1,10 @@
-"""Prepare contact sheets and save selected hairstyle candidates, separate from ID hits."""
-from pathlib import Path
-import sys, hashlib, subprocess, json, shutil
-from gu_models import DEST, CACHE, entries, gallery
-from gu_review import images
+"""Keep the union of face and haircut candidates separate from GU ID matches."""
+import hashlib
+import subprocess
+import sys
+from concurrent.futures import ThreadPoolExecutor
+from html import escape
+from gu_models import DEST, CACHE, TARGET, entries, gallery, reason_label
 from check_gu import read_json, write_json, now, Fetcher, save_image
 
 def prepare(work):
@@ -10,11 +12,13 @@ def prepare(work):
     seen=read_json(CACHE/'screened.json',{})
     processed=read_json(DEST/'reviewed.json',{})
     existing={x['sha256'] for x in urls}
+    extra=set(read_json(work/'face-result.json',{}).get('detected',[]))
+    current={x['url'] for f in (work/'details').glob('*.json') for x in entries(read_json(f))
+             if TARGET not in x['models']}
     for u,x in seen.items():
-        # Include standard outfit fronts even if detection misses a head.
-        standalone_back='_sub19_' in u and u.replace('_sub19_', '_sub18_') not in seen
-        if not x['faces'] and '_sub18_' not in u and not standalone_back:continue
+        if u not in current:continue
         if x['date']!=work.name or x['sha256'] in existing or x['sha256'] in processed: continue
+        if not (x['faces'] or u in extra or '_sub18_' in u or '_sub19_' in u):continue
         urls.append(dict(url=u,**x));existing.add(x['sha256'])
     write_json(work/'faces.json',urls)
     for i in range(0,len(urls),100):
@@ -24,41 +28,92 @@ def prepare(work):
         subprocess.run(['magick','montage','-font','/System/Library/Fonts/Helvetica.ttc',*paths,'-tile','10x','-geometry','90x120+1+1',str(sheet)],check=True)
     print('Candidates',len(urls),'sheets',work)
 
-def select(work,selected,through,pairs=False):
-    urls=read_json(work/'faces.json',[])
-    assert 0<=through<=len(urls) and all(1<=n<=through for n in selected)
-    picked={urls[n-1]['url'] for n in selected}
-    if pairs:
-        # Only accept companion shots actually listed in the same product data.
-        picked={u.replace('_sub18_', '_sub19_') for u in picked if '_sub18_' in u}
-    fetch=Fetcher()
+def merge(rows, additions, reason):
+    existing={(x['url'],x['page'],x['slot'],x['sha256']):x for x in rows}
+    for item in additions:
+        k=(item['url'],item['page'],item['slot'],item['sha256'])
+        if k not in existing:
+            existing[k]=dict(item,reasons=[])
+        row=existing[k]
+        row['reasons']=sorted(set(row.get('reasons',['hair']))|{reason})
+    return list(existing.values())
+
+def render(rows):
+    tagged={x['product'] for x in read_json(DEST/'baseline.json')['photos']}
+    def order(x):
+        reasons=x.get('reasons',['hair'])
+        return (not x.get('priority',False),'face' not in reasons,bool(x['models']),'hair' not in reasons,x['product'] not in tagged,x['product'],x['url'])
+    rows.sort(key=order)
+    gallery(rows,'顔・髪型の確認候補','顔の類似または坊主・短髪で選んだ写真と関連カットです。「優先」は原寸写真を使った再確認で比較元の3枚以上と強い類似があった候補です。「GU別ID」は公式データに別のモデルIDがある写真です。本人かどうかは未確認です。',DEST/'shortlist.html')
+    write_json(DEST/'shortlist.json',rows)
+    cards={}
+    for row in rows:
+        cards.setdefault(row['sha256'],row)
+    md=['# 顔・髪型の確認候補','', '[掲載写真に戻る](../../../README.md)','',
+        f'保存済み {len(cards)} 枚。顔の類似または髪型で選んだ未確認の候補です。「優先」は比較元3枚以上と強く似た候補です。「GU別ID」は別のモデルIDが付いた写真です。関連カットも含みます。','',
+        '| 写真 | 写真 | 写真 |','| :---: | :---: | :---: |']
+    cells=[]
+    for x in cards.values():
+        src=x['sha256']+'.jpg'
+        label=reason_label(x)
+        name=escape(x['name']).replace('|','&#124;')
+        cells.append(f'<a href="{src}"><img src="{src}" width="230" alt="{name}"></a><br>**{label}**<br>{name}<br>[{x["product"][1:7]}]({x["page"]})')
+    for i in range(0,len(cells),3):
+        md.append('| '+' | '.join((cells[i:i+3]+['',''])[:3])+' |')
+    (DEST/'shortlist'/'README.md').write_text('\n'.join(md)+'\n')
+
+def save_candidates(work,picked,reason):
     folder=DEST/'shortlist';folder.mkdir(exist_ok=True)
     rows=read_json(DEST/'shortlist.json',[])
-    processed=read_json(DEST/'reviewed.json',{})
-    saved={}
+    data=[]
     for f in sorted((work/'details').glob('*.json')):
         for x in entries(read_json(f)):
-            url=x['url']
-            if url not in picked or x['models']:continue
-            if url not in saved:
-                tmp=work/'selected.jpg'
-                digest=save_image(fetch,url,tmp)
-                dest=folder/(digest+'.jpg')
-                tmp.replace(dest)
-                saved[url]=(digest,str(dest.relative_to(DEST)))
-            digest,filename=saved[url]
-            item=dict(x,sha256=digest,file=filename)
-            if item not in rows:rows.append(item)
-    if picked-set(saved):raise ValueError('Unresolved candidate URL')
-    tagged={x['product'] for x in read_json(DEST/'baseline.json')['photos']}
-    rows.sort(key=lambda x:(x['product'] not in tagged,x['product'],x['url']))
-    gallery(rows,'坊主・短髪の確認候補','モデルIDが一致した商品を先頭に表示。髪型や対になる着用カットを目安に選びました。別のモデルも含まれます。本人と確認した写真ではありません。',DEST/'shortlist.html')
-    write_json(DEST/'shortlist.json',rows)
+            if x['url'] in picked and TARGET not in x['models']:data.append(x)
+    if picked-{x['url'] for x in data}:raise ValueError('Unresolved candidate URL')
+    saved={}
+    fetch=Fetcher()
+    def download(u):
+        tmp=work/(hashlib.sha256(u.encode()).hexdigest()+'.selected.jpg')
+        digest=save_image(fetch,u,tmp)
+        dest=folder/(digest+'.jpg')
+        tmp.replace(dest)
+        return digest,str(dest.relative_to(DEST))
+    errors={}
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        futures={u:pool.submit(download,u) for u in sorted(picked)}
+        for u,task in futures.items():
+            try:
+                saved[u]=task.result()
+            except Exception as exc:
+                errors[u]=str(exc)
+    additions=[dict(x,sha256=saved[x['url']][0],file=saved[x['url']][1]) for x in data if x['url'] in saved]
+    result=merge(rows,additions,reason)
+    render(result)
+    write_json(work/(reason+'-errors.json'),errors)
+    if errors:
+        raise RuntimeError(f'{len(errors)} {reason} downloads failed. Retry before advancing review.')
+    print('Saved',reason,len(saved),'total unique',len(set(x['sha256'] for x in result)))
+
+def save_face_candidates(work,report):
+    if report['date']!=work.name:raise ValueError('Stale matches')
+    # A previous hair decision never vetoes a face result.
+    save_candidates(work,set(report['matches']),'face')
+
+def select(work,selected,through,pairs=False):
+    urls=read_json(work/'faces.json',[])
+    if not (0<=through<=len(urls) and all(1<=n<=through for n in selected)):
+        raise ValueError('Review sheet index out of range')
+    picked={urls[n-1]['url'] for n in selected}
+    if pairs:
+        picked={u.replace('_sub18_', '_sub19_') for u in picked if '_sub18_' in u}
+    save_candidates(work,picked,'pair' if pairs else 'hair')
+    if pairs:return
+    processed=read_json(DEST/'reviewed.json',{})
     for n,x in enumerate(urls[:through],1):
         if x['sha256'] not in processed:processed[x['sha256']]=dict(date=work.name,selected=n in selected)
         elif n in selected:processed[x['sha256']]['selected']=True
     write_json(DEST/'reviewed.json',processed)
-    print('Reviewed',through,'selected this time',len(saved),'total unique',len(set(x['sha256'] for x in rows)))
+    print('Reviewed',through)
 
 if __name__=='__main__':
     work=CACHE/now()[:10]

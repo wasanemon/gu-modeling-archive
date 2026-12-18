@@ -6,10 +6,9 @@ from html import escape as esc
 import sys, fcntl, hashlib, json, re, time, shutil
 from check_gu import ROOT, Fetcher, now, read_json, write_json, save_image
 from gu_catalog import collect
-from gu_review import images, scan, CACHE
+from gu_review import images, scan, CACHE, TARGET
 
 DEST=ROOT/'model-1642'
-TARGET='1642'
 
 def entries(d):
     for url,ids,path,color in images(d['images']):
@@ -27,6 +26,11 @@ def diff(old,rows):
                 changed=[x for k,x in after.items() if k in before and before[k]['sha256']!=x['sha256']],
                 absent=[x for k,x in before.items() if k not in after])
 
+def reason_label(x):
+    labels={'face':'顔の類似','hair':'髪型','pair':'関連カット'}
+    label='・'.join(labels[r] for r in x.get('reasons',['hair']))
+    return ('優先 · ' if x.get('priority') else '') + label + ('（GU別ID）' if x.get('models') and TARGET not in x['models'] else '')
+
 def gallery(rows, title, note, file):
     grouped=defaultdict(list)
     for x in rows:grouped[x['sha256']].append(x)
@@ -37,10 +41,40 @@ def gallery(rows, title, note, file):
         for m in places:
             label=m['product']+' / '+m['group']+' · '+(m['color'] or '共通')+' · '+m['slot']
             links.append(f'<a href="{esc(m["page"])}">{esc(label)}</a>')
-        cards.append(f'<article><a href="{src}"><img loading="lazy" src="{src}" alt="{name}"></a><h2>{name}</h2>'+ '<br>'.join(dict.fromkeys(links))+'</article>')
+        attr=''
+        if x['file'].startswith('shortlist/'):
+            reasons=sorted({r for m in places for r in m.get('reasons',['hair'])})
+            name=reason_label(dict(x,reasons=reasons))+'　'+name
+            attr=' data-tags="'+' '.join(reasons)+'" data-priority="'+str(int(bool(x.get('priority'))))+'"'
+        cards.append(f'<article{attr}><a href="{src}"><img loading="lazy" src="{src}" alt="{name}"></a><h2>{name}</h2>'+ '<br>'.join(dict.fromkeys(links))+'</article>')
     out='''<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <style>body{max-width:1450px;margin:4vw auto;padding:0 4vw;background:#faf9f6;color:#182321;font:15px/1.6 system-ui}h1{letter-spacing:-.02em;line-height:1.3}h2{font-size:16px;margin:.6em 0 .25em}section{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,255px),1fr));gap:32px 18px}img{width:100%;aspect-ratio:3/4;object-fit:contain;background:#efefed}a{color:#285450;font-size:13px}header{margin-bottom:32px}small{letter-spacing:.15em}</style>'''
-    out+=f'<title>{esc(title)}</title><header><small>GU JAPAN　 /　 {now()[:10]}</small><h1>{esc(title)}</h1><b>{len(grouped)}枚　·　{len(set(x["product"] for x in rows))}商品番号</b><p>{esc(note)}</p><a href="index.html">モデルID一致</a>　<a href="shortlist.html">坊主・短髪の候補</a></header><section>'+''.join(cards)+'</section></html>'
+    out+=f'<title>{esc(title)}</title><header><small>GU JAPAN　 /　 {now()[:10]}</small><h1>{esc(title)}</h1><b>{len(grouped)}枚　·　{len(set(x["product"] for x in rows))}商品番号</b><p>{esc(note)}</p><a href="index.html">モデルID一致</a>　<a href="shortlist.html">顔・髪型の候補</a></header><section>'+''.join(cards)+'</section></html>'
+    if file == DEST/'shortlist.html':
+        filters='''<style>button{font:inherit;cursor:pointer;background:white;color:#285450;padding:.4em .8em;border:1px solid #285450;border-radius:6px;margin:4px}button[aria-pressed=true]{background:#285450;color:white}</style>
+        <nav aria-label="候補の絞り込み"><button data-show="all" aria-pressed="true">すべて</button>
+        <button data-show="priority">優先</button><button data-show="face">顔のみ</button><button data-show="hair">髪型のみ</button>
+        <button data-show="both">両方</button><span id="count" aria-live="polite"></span></nav>
+        <script>
+        document.addEventListener('DOMContentLoaded',()=>{
+          const buttons=document.querySelectorAll('button[data-show]');
+          const photos=document.querySelectorAll('article[data-tags]');
+          for(const button of buttons)button.onclick=()=>{
+            for(const b of buttons)b.setAttribute('aria-pressed',String(b===button));
+            let n=0;
+            for(const card of photos){
+              const tags=card.dataset.tags.split(' ');
+              const kind=tags.includes('face')?(tags.includes('hair')?'both':'face'):'hair';
+              card.hidden=button.dataset.show==='priority' ? card.dataset.priority!=='1' : button.dataset.show!=='all' && kind!==button.dataset.show;
+              if(!card.hidden)n++;
+            }
+            document.getElementById('count').textContent=n+'枚';
+          };
+        });
+        </script>'''
+        out=out.replace('</header>',filters+'</header>')
+    if not (DEST/'shortlist.json').exists() and file == DEST/'index.html':
+        out=out.replace('<a href="shortlist.html">顔・髪型の候補</a>', '')
     tmp=file.with_suffix('.tmp');tmp.write_text(out);tmp.replace(file)
 
 def archive(work,counts,keys,errors,run):
@@ -93,7 +127,7 @@ def review(work,run):
     if not catalog or read_json(work/'errors.json')!={} or any(not (work/'details'/(k+'.json')).exists() for k in catalog):
         raise ValueError('Finish the catalog scan before screening previews')
     report=scan(work)
-    if not report['total']:raise ValueError('No untagged images found, check schema')
+    if not report['total']:raise ValueError('No candidate images found, check schema')
     rows=[]
     previews=DEST/'review';previews.mkdir(exist_ok=True)
     for u,info in report['candidates'].items():
@@ -104,7 +138,7 @@ def review(work,run):
             for x in entries(d):
                 if x['url']==u and list(x['slot'].split('/'))==list(path):
                     rows.append(dict(x,file='review/'+target.name,sha256=info['sha256']))
-    gallery(rows,'モデルIDなし・確認候補','顔が写っている可能性のある縮小画像です。髪型や本人の確認はしていません。',DEST/'review.html')
+    gallery(rows,'モデルID一致分以外の確認候補','顔が写っている可能性のある縮小画像です。髪型や本人の確認はしていません。',DEST/'review.html')
     old=read_json(DEST/'review-baseline.json',[])
     write_json(run/'review.json',rows);write_json(run/'review-diff.json',diff(old,rows))
     if report['checked']==report['total']:write_json(DEST/'review-baseline.json',rows)
