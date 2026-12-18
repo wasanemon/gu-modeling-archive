@@ -180,6 +180,18 @@
     "file": "shortlist/7d24db68009255b061b0a927131ab83d09c609196810960b31a04f76f42a1af8.jpg"
   },
   {
+    "product": "E358967-000",
+    "group": "00",
+    "name": "コットンカラーラウンジセット(半袖&ショートパンツ)",
+    "page": "https://www.gu-global.com/jp/ja/products/E358967-000/00",
+    "color": null,
+    "slot": "sub/1",
+    "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/358967/sub/goods_358967_sub18_3x4.jpg",
+    "models": [],
+    "sha256": "461de4ce3cc4535a2b0ee314075e43b572b6d10ac259a6271cbbbc0f0dbf4b67",
+    "file": "shortlist/461de4ce3cc4535a2b0ee314075e43b572b6d10ac259a6271cbbbc0f0dbf4b67.jpg"
+  },
+  {
     "product": "E358970-000",
     "group": "00",
     "name": "コットンブレンドイージーハーフパンツ",
@@ -204,6 +216,18 @@
     "file": "shortlist/5204ebdd5e533870a26212d34df94c02f2496990e8d248ce3e45a5be508b777c.jpg"
   },
   {
+    "product": "E359242-000",
+    "group": "00",
+    "name": "ドライカーゴバギーショーツ",
+    "page": "https://www.gu-global.com/jp/ja/products/E359242-000/00",
+    "color": null,
+    "slot": "sub/1",
+    "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/359242/sub/goods_359242_sub18_3x4.jpg",
+    "models": [],
+    "sha256": "a9993057ec4d1e5bbd8c59d7c837c6b297895403468ce5206699b99ae3add4c0",
+    "file": "shortlist/a9993057ec4d1e5bbd8c59d7c837c6b297895403468ce5206699b99ae3add4c0.jpg"
+  },
+  {
     "product": "E359694-000",
     "group": "00",
     "name": "レザーナローベルト",
@@ -226,6 +250,30 @@
     "models": [],
     "sha256": "5dc6b7347f62bcb78cc25a15095085e3348d129e9e676fa550ac9ad64654065a",
     "file": "shortlist/5dc6b7347f62bcb78cc25a15095085e3348d129e9e676fa550ac9ad64654065a.jpg"
+  },
+  {
+    "product": "E360153-000",
+    "group": "00",
+    "name": "ライトデニムバレルレッグイージーパンツ(丈長め75.5～79.5cm)",
+    "page": "https://www.gu-global.com/jp/ja/products/E360153-000/00",
+    "color": null,
+    "slot": "sub/0",
+    "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360153/sub/goods_360153_sub18_3x4.jpg",
+    "models": [],
+    "sha256": "dd3dcb2d4338a637197520f285db50f154ad7abc1bec93070f300fc8a1651677",
+    "file": "shortlist/dd3dcb2d4338a637197520f285db50f154ad7abc1bec93070f300fc8a1651677.jpg"
+  },
+  {
+    "product": "E360154-000",
+    "group": "00",
+    "name": "ドライタックアンクルパンツ(丈長め72.0cm)",
+    "page": "https://www.gu-global.com/jp/ja/products/E360154-000/00",
+    "color": null,
+    "slot": "sub/0",
+    "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360154/sub/goods_360154_sub18_3x4.jpg",
+    "models": [],
+    "sha256": "1f878012f5c814994a0c211dc138d9e42a66eb5c2f71deff9bd108d27bad3014",
+    "file": "shortlist/1f878012f5c814994a0c211dc138d9e42a66eb5c2f71deff9bd108d27bad3014.jpg"
   },
   {
     "product": "E360391-000",

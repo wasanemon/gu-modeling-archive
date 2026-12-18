@@ -11,7 +11,10 @@ def prepare(work):
     processed=read_json(DEST/'reviewed.json',{})
     existing={x['sha256'] for x in urls}
     for u,x in seen.items():
-        if x['date']!=work.name or not x['faces'] or x['sha256'] in existing or x['sha256'] in processed: continue
+        # Include standard outfit fronts even if detection misses a head.
+        standalone_back='_sub19_' in u and u.replace('_sub19_', '_sub18_') not in seen
+        if not x['faces'] and '_sub18_' not in u and not standalone_back:continue
+        if x['date']!=work.name or x['sha256'] in existing or x['sha256'] in processed: continue
         urls.append(dict(url=u,**x));existing.add(x['sha256'])
     write_json(work/'faces.json',urls)
     for i in range(0,len(urls),100):
