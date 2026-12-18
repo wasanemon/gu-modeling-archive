@@ -1,0 +1,81 @@
+name: GU Japan daily photo backup
+on:
+  schedule:
+    - cron: '30 0 * * *' # 09:30 JST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+concurrency:
+  group: gu-actions-archive
+  cancel-in-progress: false
+
+jobs:
+  archive:
+    if: github.event.repository.private && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      BRANCH: gu-actions-archive
+      ARCHIVE: ${{ runner.temp }}/gu-backup
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            monitoring
+      - name: Load independent backup history
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git init -q -b "$BRANCH" "$ARCHIVE"
+          cd "$ARCHIVE"
+          git remote add origin "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git"
+          gh auth setup-git
+          ref=$(git ls-remote origin "refs/heads/$BRANCH")
+          if [[ -n "$ref" ]]; then
+            git fetch --depth=1 origin "$BRANCH"
+            git checkout -q -B "$BRANCH" FETCH_HEAD
+            test -s baseline.json
+          else
+            cp "$GITHUB_WORKSPACE/monitoring/model-1642/baseline.json" .
+          fi
+      - name: Check every product and verify model 1642 originals
+        working-directory: monitoring
+        run: |
+          python3 -u - <<'PY'
+          import hashlib, os, sys
+          from pathlib import Path
+          import gu_models as gu
+          gu.DEST = Path(os.environ['ARCHIVE'])
+          sys.argv = ['gu_models.py', '--matched-only']
+          code = gu.main()
+          result = gu.read_json(gu.DEST/'last.json')
+          if code or not result['complete'] or result['listed'] != result['checked_details']:
+              raise SystemExit('Incomplete scan. Previous archive preserved.')
+          rows = gu.read_json(gu.DEST/'baseline.json')['photos']
+          for row in rows:
+              if hashlib.sha256((gu.DEST/row['file']).read_bytes()).hexdigest() != row['sha256']:
+                  raise SystemExit('Photo checksum mismatch')
+          page = gu.DEST/'index.html'
+          page.write_text(page.read_text().replace('<a href="shortlist.html">坊主・短髪の候補</a>', ''))
+          diff = result['changes']
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as out:
+              print(f"### GU Japan · {result['checked']}", file=out)
+              print(f"全{result['checked_details']}件を確認。モデルID 1642 は{result['products']}商品、重複を除き{result['unique_photos']}枚。", file=out)
+              print(f"掲載追加 {diff['added']} 件、画像変更 {diff['changed']} 件、今回の掲載なし {diff['absent']} 件。", file=out)
+          PY
+      - name: Save verified files on the archive branch only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd "$ARCHIVE"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- baseline.json last.json index.html photos runs
+          if ! git diff --cached --quiet; then
+            git commit -qm "GU Japan model 1642 backup · $(TZ=Asia/Tokyo date +%F)"
+            git push origin "HEAD:refs/heads/$BRANCH"
+          fi
