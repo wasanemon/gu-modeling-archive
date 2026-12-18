@@ -1,0 +1,58 @@
+{
+  "product_key": "E362636-000",
+  "name": "スウェットラウンジセット(長袖＆ロングパンツ) Peanuts 1",
+  "url": "https://www.gu-global.com/jp/ja/products/E362636-000/00?colorDisplayCode=02",
+  "checked_at": "2026-12-18T08:58:59+09:00",
+  "photos": [
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362636/item/jpgoods_02_362636_3x4.jpg",
+      "file": "001.jpg",
+      "sha256": "a51d8f93302865999f3e468f77b197b7b5b3fa2c9f6d63e709660d30777237d8"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362636/sub/jpgoods_362636_sub3_3x4.jpg",
+      "file": "002.jpg",
+      "sha256": "a889863af96ca08fd8d48ab76cc98f584725a2c7ce2432da053b486a5421b35e"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362636/sub/jpgoods_362636_sub18_3x4.jpg",
+      "file": "003.jpg",
+      "sha256": "ee70cda3421fb1d30f22cf0c4781c36ff7b0de8221fa26059038f82d371f1003"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362636/sub/jpgoods_362636_sub19_3x4.jpg",
+      "file": "004.jpg",
+      "sha256": "7e2f2a2176d1bb45938f72f833088ac40aa56bad0cf060c152d0def01570fcdb"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362636/sub/goods_362636_sub31_3x4.jpg",
+      "file": "005.jpg",
+      "sha256": "aacfeefa0a4ffae204d6afa9de56d34b1deedb3f80cf2d2d11cc411def3643fc"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362636/sub/goods_362636_sub32_3x4.jpg",
+      "file": "006.jpg",
+      "sha256": "c72a43e08a8e9e736d86c2a40768449fcb644e2b3425eeec5a3bfb54c662937a"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362636/sub/goods_362636_sub33_3x4.jpg",
+      "file": "007.jpg",
+      "sha256": "09976953c3d846c30fbb29853bdc02b22b53e807245939a6118b1cc90495e81a"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362636/sub/goods_362636_sub51_3x4.jpg",
+      "file": "008.jpg",
+      "sha256": "07a09f988b417c787236e5ba7a5f1d8039d13f9d15f21062e5a273adf576ce71"
+    },
+    {
+      "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362636/sub/goods_362636_sub81_3x4.jpg",
+      "file": "009.jpg",
+      "sha256": "0691ca6979c1a9c95dbb4cbc9df2e646bd9fcc684de88968d216b3963058112e"
+    }
+  ],
+  "source_html": "saved",
+  "known_product_id": false,
+  "same_name_product_ids": [],
+  "reused_image_product_ids": [],
+  "person_identification": "未確認（顔から本人判定は行わない）"
+}

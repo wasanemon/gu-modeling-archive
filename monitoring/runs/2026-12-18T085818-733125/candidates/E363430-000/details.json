@@ -1,0 +1,363 @@
+{
+  "status": "ok",
+  "result": {
+    "breadcrumbs": {
+      "gender": {
+        "id": "2257",
+        "level": 1,
+        "name": "MEN",
+        "locale": "MEN"
+      },
+      "class": {
+        "id": "36381",
+        "level": 2,
+        "name": "roomwear",
+        "locale": "ルームウェア・パジャマ"
+      },
+      "category": {
+        "id": "36500",
+        "level": 3,
+        "name": "loungewear",
+        "locale": "ルームウェア"
+      },
+      "subcategory": {
+        "id": "36879",
+        "level": 4,
+        "name": "setlong",
+        "locale": "ルームウェア(長袖)"
+      }
+    },
+    "careInstruction": "この商品は汗や雨等で湿った状態、または摩擦によって、他の物に色移りすることがありますのでご注意下さい。濃色は色落ちする可能性がありますので、他の物(特に白、淡色)とのお洗濯はお避け下さい。生成り・淡色には蛍光増白剤の入っていない洗剤をご使用下さい。長時間の水への浸漬はお避け下さい。洗濯後は速やかに形を整えて陰干しをして下さい。水洗い後の乾燥機のご使用はお避け下さい。 この商品は素材の特性上、ピリング（毛玉）の発生しやすい商品です。ピリングが出来てしまったら引っぱって取ろうとせず、小さなはさみで一つ一つ取り除いて下さい。 素材の特性上、他の衣料に毛羽が付着する場合があります。毛羽が付着した際は、衣料用ブラシで毛羽を取り除いて下さい。 クリーニングネットを使用して下さい。 装飾部分へのアイロンは、お避け下さい。",
+    "colors": [
+      {
+        "code": "GCL64",
+        "displayCode": "64",
+        "name": "BLUE",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BLUE"
+      }
+    ],
+    "composition": "[トップス]本体:綿54%・ポリエステル46%(リサイクルポリエステル繊維を100%使用),リブ部分:綿97%・ポリウレタン3%,[ボトムス]綿54%・ポリエステル46%(リサイクルポリエステル繊維を100%使用)",
+    "designDetail": "",
+    "freeInformation": "<br><br>【注意事項】<br>※XS・XXL・3XLサイズは、オンラインストアのみでの販売となります。​<br>※本商品の詳細については販売日までに追加・修正される可能性がございます、今後の掲載情報にご注意ください。​",
+    "genderName": "unisex",
+    "genderCategory": "UNISEX",
+    "sizeGender": "MEN",
+    "topCategories": [
+      "men",
+      "women"
+    ],
+    "images": {
+      "chip": {
+        "64": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363430/chip/goods_64_363430_chip.jpg"
+      },
+      "main": {
+        "64": {
+          "image": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363430/item/jpgoods_64_363430_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1574",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "184"
+                },
+                "us": {
+                  "height": "72.4"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "363430",
+                  "sampleCode": "377H085B",
+                  "colorCode": "64",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361998",
+                  "sampleCode": "377H056A",
+                  "colorCode": "02",
+                  "sizeCode": "MCM025"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        }
+      },
+      "sub": [
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363430/sub/jpgoods_363430_sub3_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1665",
+              "modelGender": "Women",
+              "modelSize": {
+                "universal": {
+                  "height": "174"
+                },
+                "us": {
+                  "height": "68.5"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "363430",
+                  "sampleCode": "377H085B",
+                  "colorCode": "64",
+                  "sizeCode": "GML004"
+                },
+                {
+                  "itemId": "362704",
+                  "sampleCode": "277H084A",
+                  "colorCode": "65",
+                  "sizeCode": "FRE900"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Women"
+          ],
+          "colorCode": "64",
+          "showProductsInImageLink": true
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363430/sub/jpgoods_363430_sub18_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363430/sub/jpgoods_363430_sub19_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363430/sub/goods_363430_sub31_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363430/sub/goods_363430_sub32_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363430/sub/goods_363430_sub33_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363430/sub/goods_363430_sub51_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/363430/sub/goods_363430_sub81_3x4.jpg",
+          "showProductsInImageLink": false
+        }
+      ]
+    },
+    "l1Ids": [
+      "363430"
+    ],
+    "longDescription": "「PEANUTS」とのコラボレーション。<br>スヌーピーと仲間たちが集うパーティをテーマにした、笑顔あふれるハッピーなルームウェアが登場。<br><br>DJになって音楽を楽しんでいるスヌーピーをデザイン。<br>ボトムスには音楽に乗るウッドストックの刺繍入り。<br><br>©2026 Peanuts Worldwide LLC​<br><br>【機能と素材について】<br>- この商品はリサイクル素材を使用。リサイクル素材の使用混率は素材・お手入れを参照。",
+    "name": "スウェットラウンジセット(長袖＆ロングパンツ) Peanuts 2",
+    "priceGroup": "00",
+    "productId": "E363430-000",
+    "productLifeCycleData": {
+      "isDiscontinuedProduct": false
+    },
+    "productType": "unknown",
+    "plds": [
+      {
+        "code": "GPT000",
+        "displayCode": "000",
+        "name": "-",
+        "display": {
+          "showFlag": false,
+          "chipType": 0
+        }
+      }
+    ],
+    "rating": {},
+    "representative": {
+      "color": {
+        "code": "GCL64",
+        "displayCode": "64",
+        "name": "BLUE",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BLUE"
+      },
+      "communicationCode": "363430-64-002-000",
+      "l2Id": "10135107",
+      "pld": {
+        "code": "GPT000",
+        "displayCode": "000",
+        "name": "-",
+        "display": {
+          "showFlag": false,
+          "chipType": 0
+        }
+      },
+      "sales": false,
+      "salesType": "",
+      "searchInStoresAvailable": false,
+      "size": {
+        "code": "GML002",
+        "displayCode": "002",
+        "name": "XS",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      "flags": {
+        "priceFlags": [],
+        "productFlags": [
+          {
+            "id": 136,
+            "code": "unisex",
+            "name": "ユニセックス",
+            "type": "product_flag",
+            "effectiveTime": {},
+            "detail": "",
+            "flagColor": "normal"
+          },
+          {
+            "id": 29,
+            "code": "comingSoon",
+            "name": "12月下旬販売予定",
+            "type": "product_flag",
+            "effectiveTime": {
+              "start": 1798401600,
+              "end": 1798401600
+            },
+            "detail": "",
+            "flagColor": "normal",
+            "nameWording": {
+              "flagWithTime": "text_csoon_late",
+              "substitutions": {
+                "month": "12月"
+              }
+            }
+          },
+          {
+            "id": 17,
+            "code": "extraLargeStoreOnly",
+            "name": "リサイクル素材",
+            "type": "product_flag",
+            "effectiveTime": {},
+            "detail": "",
+            "flagColor": "normal"
+          }
+        ]
+      }
+    },
+    "prices": {
+      "base": {
+        "currency": {
+          "code": "JPY",
+          "symbol": "¥"
+        },
+        "value": 3990
+      },
+      "promo": null,
+      "isDualPrice": false,
+      "taxPolicy": "INCLUSIVE"
+    },
+    "taxPolicy": "INCLUSIVE",
+    "shortDescription": "",
+    "sizeChartUrl": "",
+    "sizeInformation": "",
+    "sizes": [
+      {
+        "code": "GML002",
+        "displayCode": "002",
+        "name": "XS",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      {
+        "code": "GML003",
+        "displayCode": "003",
+        "name": "S",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      {
+        "code": "GML004",
+        "displayCode": "004",
+        "name": "M",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      {
+        "code": "GML005",
+        "displayCode": "005",
+        "name": "L",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      {
+        "code": "GML006",
+        "displayCode": "006",
+        "name": "XL",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      {
+        "code": "GML007",
+        "displayCode": "007",
+        "name": "XXL",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      },
+      {
+        "code": "GML008",
+        "displayCode": "008",
+        "name": "3XL",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        }
+      }
+    ],
+    "washingInformation": "洗濯機",
+    "writeReviewAvailable": false,
+    "nextModelProducts": [],
+    "tags": [],
+    "countriesOfOrigin": [
+      {
+        "lid": "text_country_bd",
+        "code": "BD"
+      }
+    ],
+    "productTypeKr": "",
+    "isBestSeller": false
+  }
+}
