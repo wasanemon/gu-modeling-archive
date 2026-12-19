@@ -212,6 +212,22 @@
     "priority": false
   },
   {
+    "product": "E361850-000",
+    "group": "00",
+    "name": "GIRLSプリーツミニスコート(チェック)",
+    "page": "https://www.gu-global.com/jp/ja/products/E361850-000/00",
+    "color": null,
+    "slot": "sub/0",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361850/sub/jpgoods_361850_sub18_3x4.jpg",
+    "models": [],
+    "sha256": "c3e6fd8c985c242ebd2cd8ba779bc63456a8bd807a8eac510e9239921194b256",
+    "file": "shortlist/c3e6fd8c985c242ebd2cd8ba779bc63456a8bd807a8eac510e9239921194b256.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": false
+  },
+  {
     "product": "E362188-000",
     "group": "00",
     "name": "タックワイドパンツ(丈短め)",
@@ -1446,7 +1462,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/349097/sub/jpgoods_349097_sub10_3x4.jpg",
     "models": [],
     "sha256": "21e5e5622b493de757e8632f35c6ab4c6c82ffd757de0f7dd3d1cbb425336724",
-    "file": "shortlist/21e5e5622b493de757e8632f35c6ab4c6c82ffd757de0f7dd3d1cbb425336724.jpg"
+    "file": "shortlist/21e5e5622b493de757e8632f35c6ab4c6c82ffd757de0f7dd3d1cbb425336724.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E353177-000",
@@ -1458,7 +1477,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/353177/sub/jpgoods_353177_sub10_3x4.jpg",
     "models": [],
     "sha256": "bd9e233f2fee10cd5fadb96928a99de486732e07e4e2512805cab2bb576fca67",
-    "file": "shortlist/bd9e233f2fee10cd5fadb96928a99de486732e07e4e2512805cab2bb576fca67.jpg"
+    "file": "shortlist/bd9e233f2fee10cd5fadb96928a99de486732e07e4e2512805cab2bb576fca67.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E353180-000",
@@ -1470,7 +1492,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/353180/sub/jpgoods_353180_sub10_3x4.jpg",
     "models": [],
     "sha256": "3e4ebea0ecf4573f92a2e8c70e7bfacbd15ed6a85aa02480a6734ab16f4482c2",
-    "file": "shortlist/3e4ebea0ecf4573f92a2e8c70e7bfacbd15ed6a85aa02480a6734ab16f4482c2.jpg"
+    "file": "shortlist/3e4ebea0ecf4573f92a2e8c70e7bfacbd15ed6a85aa02480a6734ab16f4482c2.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E357378-000",
@@ -1482,7 +1507,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/357378/sub/jpgoods_357378_sub18_3x4.jpg",
     "models": [],
     "sha256": "2f97fc24a0aff1914f7ba5ba893ad9964d1a1495aff02a2b647e97bb69a09403",
-    "file": "shortlist/2f97fc24a0aff1914f7ba5ba893ad9964d1a1495aff02a2b647e97bb69a09403.jpg"
+    "file": "shortlist/2f97fc24a0aff1914f7ba5ba893ad9964d1a1495aff02a2b647e97bb69a09403.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E357803-000",
@@ -1494,7 +1522,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/357803/sub/jpgoods_357803_sub10_3x4.jpg",
     "models": [],
     "sha256": "cb911ce47a2f03310d7881d27d45daa669df87ca0a9bd8b7b72294250018fa9e",
-    "file": "shortlist/cb911ce47a2f03310d7881d27d45daa669df87ca0a9bd8b7b72294250018fa9e.jpg"
+    "file": "shortlist/cb911ce47a2f03310d7881d27d45daa669df87ca0a9bd8b7b72294250018fa9e.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E357803-000",
@@ -1506,7 +1537,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/357803/sub/jpgoods_357803_sub11_3x4.jpg",
     "models": [],
     "sha256": "d8e5543fa67bd851cca491ddb80dd46bd6e85634940a3d679dc61bfe859da59e",
-    "file": "shortlist/d8e5543fa67bd851cca491ddb80dd46bd6e85634940a3d679dc61bfe859da59e.jpg"
+    "file": "shortlist/d8e5543fa67bd851cca491ddb80dd46bd6e85634940a3d679dc61bfe859da59e.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E358738-000",
@@ -1518,7 +1552,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/358738/sub/jpgoods_358738_sub18_3x4.jpg",
     "models": [],
     "sha256": "7d24db68009255b061b0a927131ab83d09c609196810960b31a04f76f42a1af8",
-    "file": "shortlist/7d24db68009255b061b0a927131ab83d09c609196810960b31a04f76f42a1af8.jpg"
+    "file": "shortlist/7d24db68009255b061b0a927131ab83d09c609196810960b31a04f76f42a1af8.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E358967-000",
@@ -1530,7 +1567,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/358967/sub/goods_358967_sub18_3x4.jpg",
     "models": [],
     "sha256": "461de4ce3cc4535a2b0ee314075e43b572b6d10ac259a6271cbbbc0f0dbf4b67",
-    "file": "shortlist/461de4ce3cc4535a2b0ee314075e43b572b6d10ac259a6271cbbbc0f0dbf4b67.jpg"
+    "file": "shortlist/461de4ce3cc4535a2b0ee314075e43b572b6d10ac259a6271cbbbc0f0dbf4b67.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E358970-000",
@@ -1542,7 +1582,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/358970/sub/jpgoods_358970_sub18_3x4.jpg",
     "models": [],
     "sha256": "2fd45c88e2b62331391842fd66875593418ff4ca838c4ec0a36f7b4d33769605",
-    "file": "shortlist/2fd45c88e2b62331391842fd66875593418ff4ca838c4ec0a36f7b4d33769605.jpg"
+    "file": "shortlist/2fd45c88e2b62331391842fd66875593418ff4ca838c4ec0a36f7b4d33769605.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E358970-000",
@@ -1569,7 +1612,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/358971/sub/jpgoods_358971_sub18_3x4.jpg",
     "models": [],
     "sha256": "5204ebdd5e533870a26212d34df94c02f2496990e8d248ce3e45a5be508b777c",
-    "file": "shortlist/5204ebdd5e533870a26212d34df94c02f2496990e8d248ce3e45a5be508b777c.jpg"
+    "file": "shortlist/5204ebdd5e533870a26212d34df94c02f2496990e8d248ce3e45a5be508b777c.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E359242-000",
@@ -1581,7 +1627,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/359242/sub/goods_359242_sub18_3x4.jpg",
     "models": [],
     "sha256": "a9993057ec4d1e5bbd8c59d7c837c6b297895403468ce5206699b99ae3add4c0",
-    "file": "shortlist/a9993057ec4d1e5bbd8c59d7c837c6b297895403468ce5206699b99ae3add4c0.jpg"
+    "file": "shortlist/a9993057ec4d1e5bbd8c59d7c837c6b297895403468ce5206699b99ae3add4c0.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E359694-000",
@@ -1605,7 +1654,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/359798/sub/jpgoods_359798_sub18_3x4.jpg",
     "models": [],
     "sha256": "5dc6b7347f62bcb78cc25a15095085e3348d129e9e676fa550ac9ad64654065a",
-    "file": "shortlist/5dc6b7347f62bcb78cc25a15095085e3348d129e9e676fa550ac9ad64654065a.jpg"
+    "file": "shortlist/5dc6b7347f62bcb78cc25a15095085e3348d129e9e676fa550ac9ad64654065a.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E360153-000",
@@ -1617,7 +1669,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360153/sub/goods_360153_sub18_3x4.jpg",
     "models": [],
     "sha256": "dd3dcb2d4338a637197520f285db50f154ad7abc1bec93070f300fc8a1651677",
-    "file": "shortlist/dd3dcb2d4338a637197520f285db50f154ad7abc1bec93070f300fc8a1651677.jpg"
+    "file": "shortlist/dd3dcb2d4338a637197520f285db50f154ad7abc1bec93070f300fc8a1651677.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E360154-000",
@@ -1629,7 +1684,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360154/sub/goods_360154_sub18_3x4.jpg",
     "models": [],
     "sha256": "1f878012f5c814994a0c211dc138d9e42a66eb5c2f71deff9bd108d27bad3014",
-    "file": "shortlist/1f878012f5c814994a0c211dc138d9e42a66eb5c2f71deff9bd108d27bad3014.jpg"
+    "file": "shortlist/1f878012f5c814994a0c211dc138d9e42a66eb5c2f71deff9bd108d27bad3014.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E360391-000",
@@ -1641,7 +1699,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/360391/sub/jpgoods_360391_sub18_3x4.jpg",
     "models": [],
     "sha256": "92e6ef351e03cadeec56ca854b65f395dcbb4adf8a6371898fecdba68df28545",
-    "file": "shortlist/92e6ef351e03cadeec56ca854b65f395dcbb4adf8a6371898fecdba68df28545.jpg"
+    "file": "shortlist/92e6ef351e03cadeec56ca854b65f395dcbb4adf8a6371898fecdba68df28545.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E360440-000",
@@ -1653,7 +1714,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/360440/sub/jpgoods_360440_sub18_3x4.jpg",
     "models": [],
     "sha256": "a5f56071a264616e1214e49d8e53d63559a83ee0b594ce40870b19801e98efc1",
-    "file": "shortlist/a5f56071a264616e1214e49d8e53d63559a83ee0b594ce40870b19801e98efc1.jpg"
+    "file": "shortlist/a5f56071a264616e1214e49d8e53d63559a83ee0b594ce40870b19801e98efc1.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E360522-000",
@@ -1665,7 +1729,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/360522/sub/jpgoods_360522_sub18_3x4.jpg",
     "models": [],
     "sha256": "2e2eed88aaa0b756830620efc773dc26ef66261d37adc48d1ceb02599f4ced96",
-    "file": "shortlist/2e2eed88aaa0b756830620efc773dc26ef66261d37adc48d1ceb02599f4ced96.jpg"
+    "file": "shortlist/2e2eed88aaa0b756830620efc773dc26ef66261d37adc48d1ceb02599f4ced96.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E360522-000",
@@ -1677,7 +1744,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/360522/sub/jpgoods_360522_sub18_3x4.jpg",
     "models": [],
     "sha256": "2e2eed88aaa0b756830620efc773dc26ef66261d37adc48d1ceb02599f4ced96",
-    "file": "shortlist/2e2eed88aaa0b756830620efc773dc26ef66261d37adc48d1ceb02599f4ced96.jpg"
+    "file": "shortlist/2e2eed88aaa0b756830620efc773dc26ef66261d37adc48d1ceb02599f4ced96.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E360524-000",
@@ -1689,7 +1759,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/360524/sub/jpgoods_360524_sub18_3x4.jpg",
     "models": [],
     "sha256": "82d76c513464f7ef1328581cd65ed317f574bdcf6310cef8734b117aa5925103",
-    "file": "shortlist/82d76c513464f7ef1328581cd65ed317f574bdcf6310cef8734b117aa5925103.jpg"
+    "file": "shortlist/82d76c513464f7ef1328581cd65ed317f574bdcf6310cef8734b117aa5925103.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E360538-000",
@@ -1701,7 +1774,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/360538/sub/jpgoods_360538_sub18_3x4.jpg",
     "models": [],
     "sha256": "17c5b5b329d3f9916443cb57374d8265e24b489da30cbb4918988e308724c59d",
-    "file": "shortlist/17c5b5b329d3f9916443cb57374d8265e24b489da30cbb4918988e308724c59d.jpg"
+    "file": "shortlist/17c5b5b329d3f9916443cb57374d8265e24b489da30cbb4918988e308724c59d.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E360551-000",
@@ -1713,7 +1789,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/360551/sub/jpgoods_360551_sub18_3x4.jpg",
     "models": [],
     "sha256": "573925b594735d6abfac8ef10b2a8b0341e819caac9a6760ea855adfa902dc47",
-    "file": "shortlist/573925b594735d6abfac8ef10b2a8b0341e819caac9a6760ea855adfa902dc47.jpg"
+    "file": "shortlist/573925b594735d6abfac8ef10b2a8b0341e819caac9a6760ea855adfa902dc47.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E360551-000",
@@ -1725,7 +1804,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/360551/sub/jpgoods_360551_sub20_3x4.jpg",
     "models": [],
     "sha256": "f391c3ac31f480d8512b9e1de507aa0d4318fb8b56ec52f657743ac2fae67867",
-    "file": "shortlist/f391c3ac31f480d8512b9e1de507aa0d4318fb8b56ec52f657743ac2fae67867.jpg"
+    "file": "shortlist/f391c3ac31f480d8512b9e1de507aa0d4318fb8b56ec52f657743ac2fae67867.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E360551-001",
@@ -1737,7 +1819,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/360551001/sub/jpgoods_360551001_sub18_3x4.jpg",
     "models": [],
     "sha256": "91eb0c5fa6c1a2f511522f46d2ea59f917a5625242841080ad6883930c1c68f9",
-    "file": "shortlist/91eb0c5fa6c1a2f511522f46d2ea59f917a5625242841080ad6883930c1c68f9.jpg"
+    "file": "shortlist/91eb0c5fa6c1a2f511522f46d2ea59f917a5625242841080ad6883930c1c68f9.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E360551-001",
@@ -1749,7 +1834,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/360551001/sub/jpgoods_360551001_sub20_3x4.jpg",
     "models": [],
     "sha256": "2822e645d62a93f3bc13c95aab205769d039c30110ea1434a3177cde381ddf63",
-    "file": "shortlist/2822e645d62a93f3bc13c95aab205769d039c30110ea1434a3177cde381ddf63.jpg"
+    "file": "shortlist/2822e645d62a93f3bc13c95aab205769d039c30110ea1434a3177cde381ddf63.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E360552-000",
@@ -1761,7 +1849,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/360552/sub/jpgoods_360552_sub18_3x4.jpg",
     "models": [],
     "sha256": "e1e9566fb885db2cfd8859641e42384f8f6b63204229471fea00cd8829e4130a",
-    "file": "shortlist/e1e9566fb885db2cfd8859641e42384f8f6b63204229471fea00cd8829e4130a.jpg"
+    "file": "shortlist/e1e9566fb885db2cfd8859641e42384f8f6b63204229471fea00cd8829e4130a.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E360563-000",
@@ -1773,7 +1864,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/360563/sub/jpgoods_360563_sub18_3x4.jpg",
     "models": [],
     "sha256": "c4b39a7a588662fce9ef6a1b2a01f03c47b6e681e1ec336874ce44303e03f452",
-    "file": "shortlist/c4b39a7a588662fce9ef6a1b2a01f03c47b6e681e1ec336874ce44303e03f452.jpg"
+    "file": "shortlist/c4b39a7a588662fce9ef6a1b2a01f03c47b6e681e1ec336874ce44303e03f452.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E360698-000",
@@ -1785,7 +1879,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/360698/sub/jpgoods_360698_sub18_3x4.jpg",
     "models": [],
     "sha256": "0d3249f40e8792eb50800a1748abd8891ec29669054ff901b4d5456e40c8eaaf",
-    "file": "shortlist/0d3249f40e8792eb50800a1748abd8891ec29669054ff901b4d5456e40c8eaaf.jpg"
+    "file": "shortlist/0d3249f40e8792eb50800a1748abd8891ec29669054ff901b4d5456e40c8eaaf.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E360706-000",
@@ -1797,7 +1894,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/360706/sub/jpgoods_360706_sub18_3x4.jpg",
     "models": [],
     "sha256": "513b20628a44ca614d64cf833608f85c9cc2fe7c9bf3305dd00bd5dc360e38a4",
-    "file": "shortlist/513b20628a44ca614d64cf833608f85c9cc2fe7c9bf3305dd00bd5dc360e38a4.jpg"
+    "file": "shortlist/513b20628a44ca614d64cf833608f85c9cc2fe7c9bf3305dd00bd5dc360e38a4.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E360706-000",
@@ -1824,7 +1924,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/360757/sub/jpgoods_360757_sub18_3x4.jpg",
     "models": [],
     "sha256": "6ae8418c49b8f76e2171835fa032453513b43164125f62471576f649092fdd8b",
-    "file": "shortlist/6ae8418c49b8f76e2171835fa032453513b43164125f62471576f649092fdd8b.jpg"
+    "file": "shortlist/6ae8418c49b8f76e2171835fa032453513b43164125f62471576f649092fdd8b.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E360874-000",
@@ -1836,7 +1939,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/360874/sub/jpgoods_360874_sub18_3x4.jpg",
     "models": [],
     "sha256": "ec1267904499f59666bde3a0c6748f82f85a4fe75d74ba08541b1a2ddcd7c300",
-    "file": "shortlist/ec1267904499f59666bde3a0c6748f82f85a4fe75d74ba08541b1a2ddcd7c300.jpg"
+    "file": "shortlist/ec1267904499f59666bde3a0c6748f82f85a4fe75d74ba08541b1a2ddcd7c300.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E361237-000",
@@ -1848,7 +1954,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361237/sub/jpgoods_361237_sub10_3x4.jpg",
     "models": [],
     "sha256": "d83e6f48bbd6815c50066b972debc7636b4e122ebee8bf2e5720435e3cb565f3",
-    "file": "shortlist/d83e6f48bbd6815c50066b972debc7636b4e122ebee8bf2e5720435e3cb565f3.jpg"
+    "file": "shortlist/d83e6f48bbd6815c50066b972debc7636b4e122ebee8bf2e5720435e3cb565f3.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E361329-000",
@@ -1860,7 +1969,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361329/sub/jpgoods_361329_sub18_3x4.jpg",
     "models": [],
     "sha256": "a02bd2e24a62d50cb87170c1e8d20018df8409dced9d458eebe7988f54f502a8",
-    "file": "shortlist/a02bd2e24a62d50cb87170c1e8d20018df8409dced9d458eebe7988f54f502a8.jpg"
+    "file": "shortlist/a02bd2e24a62d50cb87170c1e8d20018df8409dced9d458eebe7988f54f502a8.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E361329-000",
@@ -1887,7 +1999,25 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361365/sub/jpgoods_361365_sub18_3x4.jpg",
     "models": [],
     "sha256": "c4694a4b8abf3ce18c6f0ab552777d57d8a3501172285aacf88052e10a1275d3",
-    "file": "shortlist/c4694a4b8abf3ce18c6f0ab552777d57d8a3501172285aacf88052e10a1275d3.jpg"
+    "file": "shortlist/c4694a4b8abf3ce18c6f0ab552777d57d8a3501172285aacf88052e10a1275d3.jpg",
+    "reasons": [
+      "hair"
+    ]
+  },
+  {
+    "product": "E361365-000",
+    "group": "00",
+    "name": "スムーススウェットパーカ",
+    "page": "https://www.gu-global.com/jp/ja/products/E361365-000/00",
+    "color": null,
+    "slot": "sub/3",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361365/sub/jpgoods_361365_sub19_3x4.jpg",
+    "models": [],
+    "sha256": "7c4a51d726e48e69c1abaf80da3a2477343b17b045cd433453eedd1c8aeac633",
+    "file": "shortlist/7c4a51d726e48e69c1abaf80da3a2477343b17b045cd433453eedd1c8aeac633.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E361377-000",
@@ -1899,7 +2029,25 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361377/sub/jpgoods_361377_sub18_3x4.jpg",
     "models": [],
     "sha256": "48c71fc826e5d91a39598b5e0ec70449f6f1c3328b4c40ebfe3f928b769c9c0a",
-    "file": "shortlist/48c71fc826e5d91a39598b5e0ec70449f6f1c3328b4c40ebfe3f928b769c9c0a.jpg"
+    "file": "shortlist/48c71fc826e5d91a39598b5e0ec70449f6f1c3328b4c40ebfe3f928b769c9c0a.jpg",
+    "reasons": [
+      "hair"
+    ]
+  },
+  {
+    "product": "E361377-000",
+    "group": "00",
+    "name": "ファインゲージニットタートルネックセーター",
+    "page": "https://www.gu-global.com/jp/ja/products/E361377-000/00",
+    "color": null,
+    "slot": "sub/2",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361377/sub/jpgoods_361377_sub19_3x4.jpg",
+    "models": [],
+    "sha256": "5e6ef0ea23d7a92f79cb1e1b52c73a58ff0f8f56a592643177dc003c43bcefdc",
+    "file": "shortlist/5e6ef0ea23d7a92f79cb1e1b52c73a58ff0f8f56a592643177dc003c43bcefdc.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E361449-000",
@@ -1911,7 +2059,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361449/sub/jpgoods_361449_sub10_3x4.jpg",
     "models": [],
     "sha256": "3c25e05843ca47991c79717abc44292f511320f12181cf66bcef08d9b50246fa",
-    "file": "shortlist/3c25e05843ca47991c79717abc44292f511320f12181cf66bcef08d9b50246fa.jpg"
+    "file": "shortlist/3c25e05843ca47991c79717abc44292f511320f12181cf66bcef08d9b50246fa.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E361474-000",
@@ -1923,7 +2074,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361474/sub/jpgoods_361474_sub18_3x4.jpg",
     "models": [],
     "sha256": "cb5fbcdd267a2eedaf74af86a1676e58da66b0b33a535d52d6f5b39cdd378f66",
-    "file": "shortlist/cb5fbcdd267a2eedaf74af86a1676e58da66b0b33a535d52d6f5b39cdd378f66.jpg"
+    "file": "shortlist/cb5fbcdd267a2eedaf74af86a1676e58da66b0b33a535d52d6f5b39cdd378f66.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E361482-000",
@@ -1935,7 +2089,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361482/sub/jpgoods_361482_sub18_3x4.jpg",
     "models": [],
     "sha256": "0486f4309a849b2c7add932d397f15e4ad35a274389b34dfee7b08e7d4a1cd0c",
-    "file": "shortlist/0486f4309a849b2c7add932d397f15e4ad35a274389b34dfee7b08e7d4a1cd0c.jpg"
+    "file": "shortlist/0486f4309a849b2c7add932d397f15e4ad35a274389b34dfee7b08e7d4a1cd0c.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E361482-001",
@@ -1947,7 +2104,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361482001/sub/jpgoods_361482001_sub18_3x4.jpg",
     "models": [],
     "sha256": "8467f8f336510b775b1ca3c422d26d8b6a2392b4ffd3b0f793144270701dba3c",
-    "file": "shortlist/8467f8f336510b775b1ca3c422d26d8b6a2392b4ffd3b0f793144270701dba3c.jpg"
+    "file": "shortlist/8467f8f336510b775b1ca3c422d26d8b6a2392b4ffd3b0f793144270701dba3c.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E361556-000",
@@ -1959,7 +2119,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361556/sub/jpgoods_361556_sub18_3x4.jpg",
     "models": [],
     "sha256": "fd5d4c6782f93756f473fd7a32b549a0e80bc0f3aaba6f17b1b8c306477d774f",
-    "file": "shortlist/fd5d4c6782f93756f473fd7a32b549a0e80bc0f3aaba6f17b1b8c306477d774f.jpg"
+    "file": "shortlist/fd5d4c6782f93756f473fd7a32b549a0e80bc0f3aaba6f17b1b8c306477d774f.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E361574-000",
@@ -1971,7 +2134,40 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361574/sub/jpgoods_361574_sub18_3x4.jpg",
     "models": [],
     "sha256": "38cdeba19c38f0f45cc9d4211e03c28e802bd8297f69729414e370bd7c9b6121",
-    "file": "shortlist/38cdeba19c38f0f45cc9d4211e03c28e802bd8297f69729414e370bd7c9b6121.jpg"
+    "file": "shortlist/38cdeba19c38f0f45cc9d4211e03c28e802bd8297f69729414e370bd7c9b6121.jpg",
+    "reasons": [
+      "hair"
+    ]
+  },
+  {
+    "product": "E361587-001",
+    "group": "00",
+    "name": "スウェットプルオーバー Pokémon",
+    "page": "https://www.gu-global.com/jp/ja/products/E361587-001/00",
+    "color": null,
+    "slot": "sub/2",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361587001/sub/jpgoods_361587001_sub18_3x4.jpg",
+    "models": [],
+    "sha256": "655411c2d071bbaf05b9661e5fe6dbb78c464fedb71f938e81ec601352a5dfde",
+    "file": "shortlist/655411c2d071bbaf05b9661e5fe6dbb78c464fedb71f938e81ec601352a5dfde.jpg",
+    "reasons": [
+      "hair"
+    ]
+  },
+  {
+    "product": "E361587-001",
+    "group": "00",
+    "name": "スウェットプルオーバー Pokémon",
+    "page": "https://www.gu-global.com/jp/ja/products/E361587-001/00",
+    "color": null,
+    "slot": "sub/3",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361587001/sub/jpgoods_361587001_sub19_3x4.jpg",
+    "models": [],
+    "sha256": "fb8a81e5e88c2029f6faa096849c03cc57a76f7070752ef92c4be60f468a793a",
+    "file": "shortlist/fb8a81e5e88c2029f6faa096849c03cc57a76f7070752ef92c4be60f468a793a.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E361754-000",
@@ -1983,7 +2179,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361754/sub/jpgoods_361754_sub18_3x4.jpg",
     "models": [],
     "sha256": "1b784666493dbf0273587fa3a514d7eb212e35093b0d440eaca726f8082befb2",
-    "file": "shortlist/1b784666493dbf0273587fa3a514d7eb212e35093b0d440eaca726f8082befb2.jpg"
+    "file": "shortlist/1b784666493dbf0273587fa3a514d7eb212e35093b0d440eaca726f8082befb2.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E361754-000",
@@ -2010,7 +2209,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361755/sub/jpgoods_361755_sub18_3x4.jpg",
     "models": [],
     "sha256": "5b9e5abce66ca664d4a4f466502a9083dfc5a088efe21290d6af1fa8b84f2f46",
-    "file": "shortlist/5b9e5abce66ca664d4a4f466502a9083dfc5a088efe21290d6af1fa8b84f2f46.jpg"
+    "file": "shortlist/5b9e5abce66ca664d4a4f466502a9083dfc5a088efe21290d6af1fa8b84f2f46.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E361785-000",
@@ -2022,7 +2224,25 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361785/sub/jpgoods_361785_sub18_3x4.jpg",
     "models": [],
     "sha256": "7258840aa9bae2defc8a67dccbcb19467256217e370034db8a4f9b76ab18c131",
-    "file": "shortlist/7258840aa9bae2defc8a67dccbcb19467256217e370034db8a4f9b76ab18c131.jpg"
+    "file": "shortlist/7258840aa9bae2defc8a67dccbcb19467256217e370034db8a4f9b76ab18c131.jpg",
+    "reasons": [
+      "hair"
+    ]
+  },
+  {
+    "product": "E361785-000",
+    "group": "00",
+    "name": "ファインゲージニットボーダータートルネックセーター",
+    "page": "https://www.gu-global.com/jp/ja/products/E361785-000/00",
+    "color": null,
+    "slot": "sub/2",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361785/sub/jpgoods_361785_sub19_3x4.jpg",
+    "models": [],
+    "sha256": "bee82eb1d01f701106ae7fbedfa019070db80335eebebbeb9f6e48a2f9e0a175",
+    "file": "shortlist/bee82eb1d01f701106ae7fbedfa019070db80335eebebbeb9f6e48a2f9e0a175.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E361830-000",
@@ -2034,7 +2254,25 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361830/sub/jpgoods_361830_sub18_3x4.jpg",
     "models": [],
     "sha256": "57863e72fe6714d64c74be282d422b7e6d5b7e754208c9649086832b8d714bb2",
-    "file": "shortlist/57863e72fe6714d64c74be282d422b7e6d5b7e754208c9649086832b8d714bb2.jpg"
+    "file": "shortlist/57863e72fe6714d64c74be282d422b7e6d5b7e754208c9649086832b8d714bb2.jpg",
+    "reasons": [
+      "hair"
+    ]
+  },
+  {
+    "product": "E361830-000",
+    "group": "00",
+    "name": "グラフィックT WamericanBEY+US",
+    "page": "https://www.gu-global.com/jp/ja/products/E361830-000/00",
+    "color": null,
+    "slot": "sub/2",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361830/sub/jpgoods_361830_sub19_3x4.jpg",
+    "models": [],
+    "sha256": "25b4a3c1fbcea8136ca59ace0490cb857b9799c305515a68afe38945ee6e75e8",
+    "file": "shortlist/25b4a3c1fbcea8136ca59ace0490cb857b9799c305515a68afe38945ee6e75e8.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E361831-000",
@@ -2046,7 +2284,25 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361831/sub/jpgoods_361831_sub18_3x4.jpg",
     "models": [],
     "sha256": "331f2bbd393cb01a63674d11289a9f708e4ba62ccac5e5c600aea215cfea7d1f",
-    "file": "shortlist/331f2bbd393cb01a63674d11289a9f708e4ba62ccac5e5c600aea215cfea7d1f.jpg"
+    "file": "shortlist/331f2bbd393cb01a63674d11289a9f708e4ba62ccac5e5c600aea215cfea7d1f.jpg",
+    "reasons": [
+      "hair"
+    ]
+  },
+  {
+    "product": "E361831-000",
+    "group": "00",
+    "name": "グラフィックT 松本セイジ+US",
+    "page": "https://www.gu-global.com/jp/ja/products/E361831-000/00",
+    "color": null,
+    "slot": "sub/2",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361831/sub/jpgoods_361831_sub19_3x4.jpg",
+    "models": [],
+    "sha256": "e56ca9f2e59b20f45c2ebfe3899296570716ed2eddeb9bea9bc4fe0ec137f6b5",
+    "file": "shortlist/e56ca9f2e59b20f45c2ebfe3899296570716ed2eddeb9bea9bc4fe0ec137f6b5.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E361838-000",
@@ -2058,7 +2314,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361838/sub/jpgoods_361838_sub18_3x4.jpg",
     "models": [],
     "sha256": "ac746691ea1a64fa44624df15b1cc1510ef03cf50494168e672f96d890848b0a",
-    "file": "shortlist/ac746691ea1a64fa44624df15b1cc1510ef03cf50494168e672f96d890848b0a.jpg"
+    "file": "shortlist/ac746691ea1a64fa44624df15b1cc1510ef03cf50494168e672f96d890848b0a.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E361876-000",
@@ -2070,7 +2329,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361876/sub/jpgoods_361876_sub18_3x4.jpg",
     "models": [],
     "sha256": "bb6a55dab8e3a988ef0db49183f9962298bcb563c1ff50bf828720a64699facd",
-    "file": "shortlist/bb6a55dab8e3a988ef0db49183f9962298bcb563c1ff50bf828720a64699facd.jpg"
+    "file": "shortlist/bb6a55dab8e3a988ef0db49183f9962298bcb563c1ff50bf828720a64699facd.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E361878-000",
@@ -2082,7 +2344,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361878/sub/jpgoods_361878_sub18_3x4.jpg",
     "models": [],
     "sha256": "32d5d2851e15c5cebc8ba59335c3112251489eb8904c1ea51b2d39cb46b72a66",
-    "file": "shortlist/32d5d2851e15c5cebc8ba59335c3112251489eb8904c1ea51b2d39cb46b72a66.jpg"
+    "file": "shortlist/32d5d2851e15c5cebc8ba59335c3112251489eb8904c1ea51b2d39cb46b72a66.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E361878-000",
@@ -2109,7 +2374,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362076/sub/jpgoods_362076_sub18_3x4.jpg",
     "models": [],
     "sha256": "0afb31ec8306ea8d38642153f33718d0867c0dc6b5648365576c59b88f9477e2",
-    "file": "shortlist/0afb31ec8306ea8d38642153f33718d0867c0dc6b5648365576c59b88f9477e2.jpg"
+    "file": "shortlist/0afb31ec8306ea8d38642153f33718d0867c0dc6b5648365576c59b88f9477e2.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E362645-000",
@@ -2121,7 +2389,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362645/sub/jpgoods_362645_sub18_3x4.jpg",
     "models": [],
     "sha256": "29182c79c123639dc86d4cea047599bd5ab1800d057ccaf468f3112d87516ae8",
-    "file": "shortlist/29182c79c123639dc86d4cea047599bd5ab1800d057ccaf468f3112d87516ae8.jpg"
+    "file": "shortlist/29182c79c123639dc86d4cea047599bd5ab1800d057ccaf468f3112d87516ae8.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E362645-000",
@@ -2133,7 +2404,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362645/sub/jpgoods_362645_sub18_3x4.jpg",
     "models": [],
     "sha256": "29182c79c123639dc86d4cea047599bd5ab1800d057ccaf468f3112d87516ae8",
-    "file": "shortlist/29182c79c123639dc86d4cea047599bd5ab1800d057ccaf468f3112d87516ae8.jpg"
+    "file": "shortlist/29182c79c123639dc86d4cea047599bd5ab1800d057ccaf468f3112d87516ae8.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E362863-000",
@@ -2145,7 +2419,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362863/sub/jpgoods_362863_sub18_3x4.jpg",
     "models": [],
     "sha256": "c4d343248248bfbd75e30c5a45d30273b4c08a565d989dc5613cdb5f24af854e",
-    "file": "shortlist/c4d343248248bfbd75e30c5a45d30273b4c08a565d989dc5613cdb5f24af854e.jpg"
+    "file": "shortlist/c4d343248248bfbd75e30c5a45d30273b4c08a565d989dc5613cdb5f24af854e.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E362873-000",
@@ -2157,7 +2434,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362873/sub/jpgoods_362873_sub18_3x4.jpg",
     "models": [],
     "sha256": "cbb255bf53eb009f34833b49f1a0d20ea2008cec55b14d434c2726ceab48f58a",
-    "file": "shortlist/cbb255bf53eb009f34833b49f1a0d20ea2008cec55b14d434c2726ceab48f58a.jpg"
+    "file": "shortlist/cbb255bf53eb009f34833b49f1a0d20ea2008cec55b14d434c2726ceab48f58a.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E362980-000",
@@ -2169,7 +2449,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362980/sub/jpgoods_362980_sub18_3x4.jpg",
     "models": [],
     "sha256": "6ef47048919b3fa89b306e03eabc84e941ad0cd402916584bc2335140ba1765f",
-    "file": "shortlist/6ef47048919b3fa89b306e03eabc84e941ad0cd402916584bc2335140ba1765f.jpg"
+    "file": "shortlist/6ef47048919b3fa89b306e03eabc84e941ad0cd402916584bc2335140ba1765f.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E363004-000",
@@ -2181,7 +2464,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363004/sub/jpgoods_363004_sub18_3x4.jpg",
     "models": [],
     "sha256": "7b4e793b9df67bb8ffb2f209a978413d30ac3bf96e7aa71abb134b276b4c9892",
-    "file": "shortlist/7b4e793b9df67bb8ffb2f209a978413d30ac3bf96e7aa71abb134b276b4c9892.jpg"
+    "file": "shortlist/7b4e793b9df67bb8ffb2f209a978413d30ac3bf96e7aa71abb134b276b4c9892.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E363223-000",
@@ -2193,7 +2479,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363223/sub/jpgoods_363223_sub18_3x4.jpg",
     "models": [],
     "sha256": "514eeb00e3cf52cdfb4862b921e8479729a49574cfb8ee3d1e03b1ac0aae33e8",
-    "file": "shortlist/514eeb00e3cf52cdfb4862b921e8479729a49574cfb8ee3d1e03b1ac0aae33e8.jpg"
+    "file": "shortlist/514eeb00e3cf52cdfb4862b921e8479729a49574cfb8ee3d1e03b1ac0aae33e8.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E363317-000",
@@ -2205,7 +2494,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363317/sub/jpgoods_363317_sub18_3x4.jpg",
     "models": [],
     "sha256": "0da0ca8fe8c864cff92079e814ed8b44dac5d72c9c162815686ef6f664106d7b",
-    "file": "shortlist/0da0ca8fe8c864cff92079e814ed8b44dac5d72c9c162815686ef6f664106d7b.jpg"
+    "file": "shortlist/0da0ca8fe8c864cff92079e814ed8b44dac5d72c9c162815686ef6f664106d7b.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E363338-000",
@@ -2217,7 +2509,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363338/sub/jpgoods_363338_sub18_3x4.jpg",
     "models": [],
     "sha256": "05a2fdfd33152050cdff4465b4321c4eb7969b1fda3361da3cf152a9602785b2",
-    "file": "shortlist/05a2fdfd33152050cdff4465b4321c4eb7969b1fda3361da3cf152a9602785b2.jpg"
+    "file": "shortlist/05a2fdfd33152050cdff4465b4321c4eb7969b1fda3361da3cf152a9602785b2.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E363430-000",
@@ -2229,7 +2524,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363430/sub/jpgoods_363430_sub18_3x4.jpg",
     "models": [],
     "sha256": "47ca87f60fa5a0248b4bd2e8a67ceedd629677bfba5a5e26a1307370185a8ad4",
-    "file": "shortlist/47ca87f60fa5a0248b4bd2e8a67ceedd629677bfba5a5e26a1307370185a8ad4.jpg"
+    "file": "shortlist/47ca87f60fa5a0248b4bd2e8a67ceedd629677bfba5a5e26a1307370185a8ad4.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E363598-000",
@@ -2241,7 +2539,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363598/sub/jpgoods_363598_sub18_3x4.jpg",
     "models": [],
     "sha256": "50f3488aabbe537a01bf77640b1e1eb2e6712f3d8da906efffd721320ea71aa1",
-    "file": "shortlist/50f3488aabbe537a01bf77640b1e1eb2e6712f3d8da906efffd721320ea71aa1.jpg"
+    "file": "shortlist/50f3488aabbe537a01bf77640b1e1eb2e6712f3d8da906efffd721320ea71aa1.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E363612-000",
@@ -2253,7 +2554,10 @@
     "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363612/sub/jpgoods_363612_sub18_3x4.jpg",
     "models": [],
     "sha256": "2730d0cfb2e4bafbb6cd023dcc4748a56a06f886b1e3d9f18175a38d84057985",
-    "file": "shortlist/2730d0cfb2e4bafbb6cd023dcc4748a56a06f886b1e3d9f18175a38d84057985.jpg"
+    "file": "shortlist/2730d0cfb2e4bafbb6cd023dcc4748a56a06f886b1e3d9f18175a38d84057985.jpg",
+    "reasons": [
+      "hair"
+    ]
   },
   {
     "product": "E361123-000",
@@ -3752,6 +4056,40 @@
     ]
   },
   {
+    "product": "E361587-000",
+    "group": "00",
+    "name": "スウェットプルオーバー Pokémon",
+    "page": "https://www.gu-global.com/jp/ja/products/E361587-000/00?colorDisplayCode=09",
+    "color": "09",
+    "slot": "main/09",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361587/item/jpgoods_09_361587_3x4.jpg",
+    "models": [
+      "1574"
+    ],
+    "sha256": "535edbe5fc264261d5581e670d1718757173028a429fb496e8a8ec05e5766d5f",
+    "file": "shortlist/535edbe5fc264261d5581e670d1718757173028a429fb496e8a8ec05e5766d5f.jpg",
+    "reasons": [
+      "hair"
+    ]
+  },
+  {
+    "product": "E361587-001",
+    "group": "00",
+    "name": "スウェットプルオーバー Pokémon",
+    "page": "https://www.gu-global.com/jp/ja/products/E361587-001/00?colorDisplayCode=09",
+    "color": "09",
+    "slot": "sub/1",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361587001/sub/jpgoods_361587001_sub10_3x4.jpg",
+    "models": [
+      "1574"
+    ],
+    "sha256": "049d485cf242fda603e0a463e344d28a367524615cd8b87c4eff88d87ab5cde8",
+    "file": "shortlist/049d485cf242fda603e0a463e344d28a367524615cd8b87c4eff88d87ab5cde8.jpg",
+    "reasons": [
+      "hair"
+    ]
+  },
+  {
     "product": "E361617-000",
     "group": "00",
     "name": "コットンボクシータートルネックT(長袖)(ボーダー)",
@@ -3917,6 +4255,40 @@
     ],
     "sha256": "e9d8831d25126c958ca01e5b51a8c44604ffa2d26d97a9159616091dbf414ba3",
     "file": "shortlist/e9d8831d25126c958ca01e5b51a8c44604ffa2d26d97a9159616091dbf414ba3.jpg",
+    "reasons": [
+      "hair"
+    ]
+  },
+  {
+    "product": "E361759-000",
+    "group": "00",
+    "name": "パフィータッチニットVネックカーディガン",
+    "page": "https://www.gu-global.com/jp/ja/products/E361759-000/00?colorDisplayCode=61",
+    "color": "61",
+    "slot": "main/61",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361759/item/jpgoods_61_361759_3x4.jpg",
+    "models": [
+      "1530"
+    ],
+    "sha256": "08d08994f7d6afb447e2801574dd1f0da993fde0c3d0c6ad181cd4354a7a986f",
+    "file": "shortlist/08d08994f7d6afb447e2801574dd1f0da993fde0c3d0c6ad181cd4354a7a986f.jpg",
+    "reasons": [
+      "hair"
+    ]
+  },
+  {
+    "product": "E361759-000",
+    "group": "01",
+    "name": "パフィータッチニットVネックカーディガン",
+    "page": "https://www.gu-global.com/jp/ja/products/E361759-000/01?colorDisplayCode=61",
+    "color": "61",
+    "slot": "main/61",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361759/item/jpgoods_61_361759_3x4.jpg",
+    "models": [
+      "1530"
+    ],
+    "sha256": "08d08994f7d6afb447e2801574dd1f0da993fde0c3d0c6ad181cd4354a7a986f",
+    "file": "shortlist/08d08994f7d6afb447e2801574dd1f0da993fde0c3d0c6ad181cd4354a7a986f.jpg",
     "reasons": [
       "hair"
     ]
