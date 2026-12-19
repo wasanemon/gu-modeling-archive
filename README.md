@@ -22,6 +22,8 @@
 
 [顔・髪型の候補を見る →](monitoring/model-1642/shortlist/README.md)　·　[保存した写真のフォルダ](monitoring/model-1642/photos)
 
+[サイト巡回で見つけた候補](monitoring/model-1642/site/README.md)　·　[巡回範囲と取得記録](monitoring/model-1642/site/runs)
+
 ## オフラインで見る
 
 ZIPを展開して `monitoring/model-1642/index.html` を開くと、写真一覧から未確認の候補にも移動できます。11月の保存分は `GU_商品写真/index.html` から開けます。
