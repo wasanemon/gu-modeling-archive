@@ -1,8 +1,8 @@
 # サイト巡回で見つけた候補
 
-[通常一覧の掲載写真](../../../README.md) · [巡回記録](runs)
+[通常一覧の掲載写真](../../../README.md)
 
-顔の類似または髪型で選んだ未確認の候補です。
+2026年12月19日にサイト全体の巡回を試し、終了前に保存した未確認の候補です。毎朝の確認は従来の商品一覧に戻しました。
 
 <a href="candidates/d0b85807f4e07510112ffa7c21e6fb5dfc2418452f983eb378f6316f7e4f1fe6.jpg"><img width="210" src="candidates/d0b85807f4e07510112ffa7c21e6fb5dfc2418452f983eb378f6316f7e4f1fe6.jpg" alt="スウェT(5分袖) UNDERCOVER"></a><br>
 顔の類似　<a href="https://www.gu-global.com/jp/ja/products/E359540-002/00?colorDisplayCode=59">スウェT(5分袖) UNDERCOVER</a>
@@ -387,3 +387,18 @@
 
 <a href="candidates/9fba07eb261dd7dbe3b5820fe6c06ca651bae11cb2a233210a017d4e9b222a5d.jpg"><img width="210" src="candidates/9fba07eb261dd7dbe3b5820fe6c06ca651bae11cb2a233210a017d4e9b222a5d.jpg" alt="シアーボクシーカーディガン"></a><br>
 髪型　<a href="https://www.gu-global.com/jp/ja/products/E361744-000/00">シアーボクシーカーディガン</a>
+
+<a href="candidates/3fd9fb4b940161178b5d22bc40662831c2dd29e2882160069ff5f8d9de44fab7.jpg"><img width="210" src="candidates/3fd9fb4b940161178b5d22bc40662831c2dd29e2882160069ff5f8d9de44fab7.jpg" alt="ナイロンジップアップベスト"></a><br>
+顔の類似　<a href="https://www.gu-global.com/jp/ja/products/E349276-000/00">ナイロンジップアップベスト</a>
+
+<a href="candidates/274a248b5c599f86fdfcf6a2432ecca266c0550204a6a894c805359010d57e27.jpg"><img width="210" src="candidates/274a248b5c599f86fdfcf6a2432ecca266c0550204a6a894c805359010d57e27.jpg" alt="ウォッシャブルスムースニットプルオーバー(長袖)"></a><br>
+顔の類似　<a href="https://www.gu-global.com/jp/ja/products/E350127-000/00">ウォッシャブルスムースニットプルオーバー(長袖)</a>
+
+<a href="candidates/ce8c4736c6d90ada7d531bf491b9e71de492503cb9f6d0fcc3bd43e3664a774a.jpg"><img width="210" src="candidates/ce8c4736c6d90ada7d531bf491b9e71de492503cb9f6d0fcc3bd43e3664a774a.jpg" alt="ワッフルニットプルオーバー(長袖) beautiful people"></a><br>
+顔の類似　<a href="https://www.gu-global.com/jp/ja/products/E350448-000/00">ワッフルニットプルオーバー(長袖) beautiful people</a>
+
+<a href="candidates/a4600bd3163518b1e99591fd0428db043cc39c37949a6319275a5fcdd0dc0d77.jpg"><img width="210" src="candidates/a4600bd3163518b1e99591fd0428db043cc39c37949a6319275a5fcdd0dc0d77.jpg" alt="スーパーワイドカーゴパンツ"></a><br>
+顔の類似　<a href="https://www.gu-global.com/jp/ja/products/E357477-000/00?colorDisplayCode=57">スーパーワイドカーゴパンツ</a>
+
+<a href="candidates/e9410debf2357607d5c0a151178b03617b4ce98a46d4d3e0a8740165a086403a.jpg"><img width="210" src="candidates/e9410debf2357607d5c0a151178b03617b4ce98a46d4d3e0a8740165a086403a.jpg" alt="ブラフィールクロップドシャーリングチューブ(フラワー)"></a><br>
+顔の類似　<a href="https://www.gu-global.com/jp/ja/products/E360329-000/00">ブラフィールクロップドシャーリングチューブ(フラワー)</a>

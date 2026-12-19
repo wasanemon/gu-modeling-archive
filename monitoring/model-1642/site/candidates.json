@@ -2366,5 +2366,92 @@
     "reasons": [
       "hair"
     ]
+  },
+  {
+    "product": "E349276-000",
+    "group": "00",
+    "name": "ナイロンジップアップベスト",
+    "page": "https://www.gu-global.com/jp/ja/products/E349276-000/00",
+    "color": null,
+    "slot": "sub/0",
+    "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/349276/sub/goods_349276_sub18_3x4.jpg",
+    "models": [],
+    "visible_color": null,
+    "sha256": "3fd9fb4b940161178b5d22bc40662831c2dd29e2882160069ff5f8d9de44fab7",
+    "digest": "8a654b7901973fd2528a4e01c591a985bb9d9f9cee3407c01b7fd134d98b8987",
+    "file": "candidates/3fd9fb4b940161178b5d22bc40662831c2dd29e2882160069ff5f8d9de44fab7.jpg",
+    "reasons": [
+      "face"
+    ]
+  },
+  {
+    "product": "E350127-000",
+    "group": "00",
+    "name": "ウォッシャブルスムースニットプルオーバー(長袖)",
+    "page": "https://www.gu-global.com/jp/ja/products/E350127-000/00",
+    "color": null,
+    "slot": "sub/1",
+    "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/350127/sub/goods_350127_sub19_3x4.jpg",
+    "models": [],
+    "visible_color": null,
+    "sha256": "274a248b5c599f86fdfcf6a2432ecca266c0550204a6a894c805359010d57e27",
+    "digest": "041470166c4235307cb2f47bb51c8f8d7c2b3d02fa9c8057dbb1188282dcb0aa",
+    "file": "candidates/274a248b5c599f86fdfcf6a2432ecca266c0550204a6a894c805359010d57e27.jpg",
+    "reasons": [
+      "face"
+    ]
+  },
+  {
+    "product": "E350448-000",
+    "group": "00",
+    "name": "ワッフルニットプルオーバー(長袖) beautiful people",
+    "page": "https://www.gu-global.com/jp/ja/products/E350448-000/00",
+    "color": null,
+    "slot": "sub/3",
+    "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/350448/sub/goods_350448_sub18_3x4.jpg",
+    "models": [],
+    "visible_color": null,
+    "sha256": "ce8c4736c6d90ada7d531bf491b9e71de492503cb9f6d0fcc3bd43e3664a774a",
+    "digest": "3dd1b6a69624a08e241e63968056822574fa47f4ffebd242fdc471b4d35fcef8",
+    "file": "candidates/ce8c4736c6d90ada7d531bf491b9e71de492503cb9f6d0fcc3bd43e3664a774a.jpg",
+    "reasons": [
+      "face"
+    ]
+  },
+  {
+    "product": "E357477-000",
+    "group": "00",
+    "name": "スーパーワイドカーゴパンツ",
+    "page": "https://www.gu-global.com/jp/ja/products/E357477-000/00?colorDisplayCode=57",
+    "color": "57",
+    "slot": "sub/0",
+    "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/357477/sub/goods_357477_sub3_3x4.jpg",
+    "models": [
+      "1393"
+    ],
+    "visible_color": true,
+    "sha256": "a4600bd3163518b1e99591fd0428db043cc39c37949a6319275a5fcdd0dc0d77",
+    "digest": "b99d926bb878a0cd90840bcca86871849ef2751819857260863dc5473fc48089",
+    "file": "candidates/a4600bd3163518b1e99591fd0428db043cc39c37949a6319275a5fcdd0dc0d77.jpg",
+    "reasons": [
+      "face"
+    ]
+  },
+  {
+    "product": "E360329-000",
+    "group": "00",
+    "name": "ブラフィールクロップドシャーリングチューブ(フラワー)",
+    "page": "https://www.gu-global.com/jp/ja/products/E360329-000/00",
+    "color": null,
+    "slot": "sub/2",
+    "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360329/sub/goods_360329_sub19_3x4.jpg",
+    "models": [],
+    "visible_color": null,
+    "sha256": "e9410debf2357607d5c0a151178b03617b4ce98a46d4d3e0a8740165a086403a",
+    "digest": "9cc1b46ee4c0928f0a21596bd19293740bf5639c6068f48a39d5bd0f3fc26ed1",
+    "file": "candidates/e9410debf2357607d5c0a151178b03617b4ce98a46d4d3e0a8740165a086403a.jpg",
+    "reasons": [
+      "face"
+    ]
   }
 ]
