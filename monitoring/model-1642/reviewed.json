@@ -33266,5 +33266,589 @@
   "6197648cac9b9f2a5efc8576132c6d318c680c25581209c180c00e004f073622": {
     "date": "2026-12-19",
     "selected": false
+  },
+  "10be2df6af18bc94eac34ed418730067bd226f20fdf14cec46abc40507eeccde": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "322081fa83d734a807d4be19f46aea96f08fadab2371824798a3b74452f92c60": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "53d36a5f38a0b11a4539d4c58678d9eba71e68c0eec46596961761e0a7b7ea9c": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "2484eae1945baedc8681e7509bf1c82e81b4b541ec4d01f37e81725cbb3f192c": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "fad7716339a8cdaa5e4b1d4e58ac2dac3bba86a89227fb01678087bdcc9ba1c0": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "480f2f9cc54b52973f5c06443cd5a3da492de1b8278d08d4517ffd855967566c": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "4679a3f1d9196757258f5dea8786239453bfa8286629ccdad12b6bad045f0002": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "ce709ffdee516ba2fe593ca014b0056fdb53887cedcad5a4ce1f1d7330451cca": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "38793aae87d80ad423d06801b7f9d3cc53bdd98f7fb6f0a0c14eaaa73a0c487c": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "c6c2b422b0f477bff5d5b527126209e12f83b16efdeb582c7242d1f2fa2d9454": {
+    "date": "2026-12-20",
+    "selected": true
+  },
+  "8d19aa5b0f04f1aecb1ce7e7ee74217bf25943c6dd8282261e06366d8821f5c4": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "1cd688792a8ef71bd85239daa9800845c661369a6a3241ea5788c5de415616a6": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "4216183373ec376fe586a7c03c70f2d7a64b6ba06d36845e512dc444e3a7a6c7": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "3a4049dfa1fe96bc270ff6a642fca0d5f4fc15ce9e8baa1ff19acaf5e5abe12c": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "943035148ecb171ffc95e55066761e58e3e6aae850ccf1d14c0e84fde791cc88": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "055a002560789fdff733985c0726ec9cf7719b53a6b5a9a7339489d32b0db0dd": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "fce032e3e968519efb22463c3b9c6333bd939b36e734dfd07ddf8974958fdf00": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "d9b05ec50013c7180fef01ea3a5be2b7802f9ee25185f619e98db883b1beb5ae": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "5b92d15a34a7c021500dacca79eb359cbb8a47ca07521ef1e3169e2a461f1f19": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "4d847f0eec6a8aa19eadb331cc1edbe0f99e2b9cea7b509d10118c6e74a711c4": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "16ab84fe4910056b15130aa184809c0997035590ef8351cd806b53eb321a795d": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "8a6d1d560b2a1a6b9c4706726178dbaab0cf4f8b72b142b59466fecc963852f4": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "e65aef5479d9bf20b9d32ac85153ec5989a6cc068162d9548649aa0384458cfd": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "6157b31d90408c92e39941cb67e0a313e1bffbe92c38cc078ada8891b0a3bd8f": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "a857b4b5cbe8ad68c0de1271058e58d0cbf178339437afe9d3c9e7b0a58bcd94": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "6efbc0cfab7b13da2f78d5dba15f234f6410701d26fae17ef47060c7bcb6c8ee": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "e9e5ab02eb346d11937b42538f7a1638acc4838831fc57105cd38087568158bc": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "e24d281e5879c0d4a525ce72d92af83cd8f77c45affd3324298a31c075e2fb40": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "6036caa5771f44eea46ad4a5159bbfaea0ff5302cc7ed979f57d60d9c3cb6664": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "9c97148a9ba67368c72a5f346aaecb72001991d32b03f839d953f39c77e427a4": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "d38729381b0c200cd61e44e426e62bc375719c2445a7bdb6a24b1965bf61d5df": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "ec2e736307cf3036f6c4a583327215b2bccc7cd500efbe06c994fb7e8f5b1a3f": {
+    "date": "2026-12-20",
+    "selected": true
+  },
+  "b3df551934a438bbb29796ce18534033091bf69aa57ce9e637cdcd5daf6d8a02": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "9ce8c89627564fc36763d3428c83d231cd4d4545097e091cf5d626045c5d1d03": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "0f8cf84d532e934674c174d0286dacf6c1ef70865a0643c7fe914ecb5adba1bf": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "e0b05be1ef1f73c259325e02e0c93197ddef150be52962b8d306e239d1c11209": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "7459485d583d16f42ae7f25284cbaf02659def939c939358d96f3cf88ce076fa": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "85d3493e5f8a27ea75d1ce1abbceaac6b7a2b10baa9dde55fcf8540ec5927827": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "cf50e3076039ca681283d078a94c818b5479e517a8aa8b5d7501e2078af6c7b3": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "a420a72b170fe25b70dd6d0d3ff3b0f90300bfd9189f53e17d83e4c5a931c58a": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "5a6cf6a6404b437e06cf2ca599566bd0725a166fd9c74b3b15e7080a283b5b6a": {
+    "date": "2026-12-20",
+    "selected": true
+  },
+  "61849a01835406ca6469d655a90bf82d5a47d07f7d5cbd5aad01c26ad0a52cfa": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "ac7ddcdb7a5ea2cac74126e0001f5a97185a010138d3bd5405029b20bd5d8ae3": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "6666cda5016720e034769df1f4c3a49f1ae4ce9068b8e9f5f01c7139e284d9b0": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "b318f07f8e906bff7c5fd0a06a3390ee5e950e90ca8d875c038154fa5d773677": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "04f550768957bc1ffde15076546e2bd075048858ea89dd9da743b62e74767a6a": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "b0000c1289ef36cd8f69b82e3de266d1863245580b7d04870cb67454300d8d62": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "a97ead79e56a22ce945034ad9c2ed3edb5d3575ef9f316bc822da19ed85231c0": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "9a536ab27c36dd9056da0529f6c96524efd4c70608009c130542f5178b2d354d": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "84c1a2632c8550fa70a2b218d3bb023439283b5527ae7b60b1e5ba6c8bab1253": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "c2d157eeba2bcb86d179945f7ecd442adb0cf5ab553ae2b863d7ab3b0683a572": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "96bb624d8b30aff9bfefca3c6c6f400f5bb76fc55b73ad27a2a260fafe8cea9c": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "2ba1b80ad4cdc428939108a647ee667276aff97c411817d2c441cbd63cd493ed": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "1da700122f5c7d8645bd1dbaf825e570d9ed99765ab131ac3a78221709f302d1": {
+    "date": "2026-12-20",
+    "selected": true
+  },
+  "838c5d34788507316cbfc1414e8b6a714d1ec0471d320d6776c24b4f37b9d83e": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "bb8c5845fd3e7d4d6f4ac9b9fc9361d419c90176b4393a9f56259becad67a12a": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "63b33b4147534f916e44da1b5330d663ea57901767b4f6c05abd8bd2fcb3de41": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "7215f5fae5fae42062c7cc8ef65beb548a78609ddee0fd1b9a2fbcbc26f50a48": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "931bdd1924b1aab765dc7e70e367bb056e6d63a77ea3873f2554553e0016081d": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "7af38e787aa1115bb576cde6aa5da136cc9af6daeff9c5fcfe804e85a5df9dd4": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "c5d7e2a52c282505b419a24f89d993b14530347e67cc3d54d71f0c2951b8c62c": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "d20deedeee3a88368d4d94c1685150300ac3fe70230244b55931f02a9f7b1825": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "8888d2b0feb2d51b78efefb134ff3f6a0ab49712e3b85cb477db170f600a3936": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "efd92b34d6994552b2a5dd757207a85df0f15a6c7d87898dd33378918d7bec3f": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "ef52ea7d5016043721c68fa66ba7083253ecb7f1f9dac81345abbce888f19394": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "990afc7e3dc6d9be1fc68f7c9ad75d41181a2b2f6b7961fd160fa38500d1c6f0": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "235005afa94c28f1a1cc5a45cc273481873c23b495f00a2157afb765e27d61c2": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "00b6f3a7ca7d8f62b26a11d18ca92d3114bc2e2b04d7b38bcee966ff180281fb": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "e3b68c717d02ff8ca1217012ea12c8ab8ce2ab7138a6b4f2345c3f3c6e423101": {
+    "date": "2026-12-20",
+    "selected": true
+  },
+  "94b561590d9f6d629da08d87d7747d5f273f9c80c9451c140978d3ba52a13db5": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "5f58a38a76c8e3ec731fea12c6b856bf5e173b3c989a855fe9c5d2b0a956e46a": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "783902fd048271ec449bda7422ce3df24891340503d5d7627d0278523673b486": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "2ad39bc7e0daa9ab76735845e585e33765e80212647cfc5f92cbd98eb5fd74a8": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "1ff5336d1d6fad5f2986305cb24695276d1c522f4d4726a54d16c713d228c159": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "982d404e4c29ddf163f9635fc188e5dc126cf2ec5a271e1615ac61c946e5e18e": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "88df403d4277a29536923c466c82dc6c1ef705fa584324e2604ccfc6e777667c": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "f1739276405eb301c2bbf4342d84899e825915fd082e8c9c4644211f9898c327": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "ff373c29a3ed060487023b59a52721e43bbb2ccf4cd3f468eb53c6c9a964c291": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "4c5975f27119055748e95ef50add63c11cbe11191e35eb13d94669b537950bb0": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "afe57e13276a02add40ec40324145dff8ab47000e977f623ffbd77ca626537fa": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "45e99b81bf55e4af0d7fcb95a563175d483d282cf51d7f668917336457e1447c": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "9a736e648ca1ff4be3ba35a4d2db4dee952b1f5b729acafd50aa4bb7e38954dd": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "82cc54748dbef3e410aae7442e2b6e4b571172607b18ddb29961e51bce6115ae": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "824a6029c665f338ffaf016d10994acd4844903c82b1a674e110b6c7c536f69b": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "0726f6000515de3071cca68d2c2bdcc0ba3bbc3a4297a8c38b705d1107296360": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "7a0d57d51a54bb898d83f8d321bc2c4736bd28220a22d0f1aaa91bb2072d5122": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "b09baf19b04b74600c89425a03f8b512105ee0cebdecad308bd15495d9b2250d": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "31815110df5817f3e0b72aefd4f757a6fc98028015624c239ae32a63092441eb": {
+    "date": "2026-12-20",
+    "selected": true
+  },
+  "9676f22f63542da7de78733e60502c7d5a5c299a5cff3b5623042a5e5d7cfdaf": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "c364693f0becbd19593b156836c44f5a17abbd40068613e036b73930cd8a7dac": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "3420c970c9ed8e0d0f155d0bf931348bcc4d85ae71dc47460e93add823ed880f": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "e2e4f4c97040c7513472a649c48abbeaad991b6e5e583fb3dd61dd3d74131ccb": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "8d064239fe55f5e1afe265f61c56eb755ad9a99a8de66ce136316b99de22c364": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "6b560c1d24c9ba5aea7591ab3495659bb575ab70b3c94ac9e090a2a9bf343883": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "a8d3530ef775639419da46412d4a0900df2d1b1605e211634d9d6eb2b23a4b4b": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "388ee6c7685de74e8216e268e031ca77b1d60fe77bd0fa9b4f90095e5bbe7ed6": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "5efe2e06b01af0af265f47a19021ad37ab7ac42b2e62ab0cca3a01642ef961aa": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "b2c3e999334ada7ccc002ba3ca173c9dc48ed57aacf5609bc0cd3d64d36703d5": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "6631c74cfd8d3e61a5fac601b63cb5f06c207cf959c1386b09469340ec3e3d9f": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "43a4490dba3ad55b3ce272a8c535733eea7d83e1220a75523e52d35bd32d0338": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "c9e3655bd3bc702fed501b2754786a9d160ee908e655f31f47d415b2ce47d8c8": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "73cfcf93c27b77b2f9e615a0c546930bf19fb2f54e9a6c4fd2a3bb5b6d077935": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "7523d54a26e3053c00a82d62d7ddcb2fb3e5157690811421683348802e51576a": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "3b9eb36cd165542947b663c5480ab0881a769e295242a4fe12d4b9084e0921a5": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "44b4c772ccee17bc8a09008a95035c0b2138468da7dfd23f6f5ab1ac4e0850e3": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "afa2b1ff3357afa91b6b58b24a021ba6db4b42a525314697959970574563cca6": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "3d8e65595375b0f9d520769e5e1b2975a7dd530d81127d3882280ffa44e3eba2": {
+    "date": "2026-12-20",
+    "selected": true
+  },
+  "2ec99cff14da68a6a232614a19168bae470ee9f891c8bbc6c409e34a96cefc42": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "6d5f21ee801c2e49154bbd3aad4ac28b3cae53f4749e3db0a550d1504ea93b5d": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "a034eed67bb6d6868ec3153e1e074f42fec7dc0d9a3a3c770a1831fb47f11ade": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "aff744cec95664d30423934c73c4ddeabd13c77f5445cbef5cbff4fd476c1ca2": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "173bc1c1774776a13896aedee202b65f8227590f6e6367e401f97f91ae82dc78": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "7b43176dc72f37c497061d4fb39798dea50302801e730858a6fc5ff44f1d414e": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "1182548f2ac3b78edb312cee6e47c42a12dbce76f35600e67e4bfa46be7488cd": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "56a75102ead55f1d7a6ca11ea46bae9f03f93589addaba93a55e528b9c77c77d": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "afa6a79f3f96b854fc73ba4cc626b778475579ce5e1a3afdcaf659348ce85b0b": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "37c58db71095eee80af4c47020092ed7c8b49c08cd59203e4b43d766348ad0de": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "62ad706b34871a71fe53546f46a094c3d409c57c414ab9ec441041150018740a": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "3c38b88b6be4bd11532ec697008a56b6f8ac0b3d30b8d54c29ceffc2916ce606": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "edcd3dd1a0f8e409b105c5b96832e3f8be2c4b7d8a9a00912b05706000b27f70": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "b277280ca5ab91be5e015fccb5978f9b07f5104050c052f2daea39de4902b85d": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "d985847205a137252274ef203cd6a823688e5d60b918d93ab69f4a3535034f9c": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "4b46b77c586ab6d87a14b448d7bfeee2eef85f0d340f22344e9dacf2a5075f31": {
+    "date": "2026-12-20",
+    "selected": true
+  },
+  "d2cc80e297248a68b5b18525b62c4894e106dc6f8bbd1d9aafffa641b225b5f9": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "4f7b55799af487063859bab072326050369c05bf214bbae02e9cc4d05ff639f3": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "c5bea1e055373f79342aec44c847a41ceed58c6c927ef79e36e7893e9188406f": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "be92431adfbb5e4e44b55a53638421f428825edcb29ef73677b40db826d7f232": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "13cd988a72f504f30d96a84feaedd1df659399d3fb910754c766b0a8e30c8eea": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "f586cf1faae39745850442fcc94be37e04dc9ad9ca119169bf27b30bf9918890": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "6977a2413f6285b5be6ac3246baab9440e4cc8024deb031dbb102446260608eb": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "4dfd1b55603b0809d2459753e3f5be4ae3a966913d9275c7469e7e8e7d581cb4": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "f975caa5ab5b6cf681f2faaa7768a53042dac9cd1ff195e437b7dcf928f5aae1": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "36ea9c4ff158ff061370a56643c6f6a7ee6ec6680f96fe837462fd1f0f2b8257": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "b8990834bf056fcaeacc9662d1847337b5e61d403e630c22c1c06b1351a051c6": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "6abf0bc77d9cfe391fe12402962b0c8bc979fc58cbecec8291efa544337673ff": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "5b9b327414058b3f9b49541394cde47da56d94116e9d3f885a6e50d0aef33115": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "8271effe3fc58fce767db7c2f2310025f9b62301dabde5814012ce70f5b16771": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "986ca0b06f32e2e758e51b18dca6142abe46399b8e1b96d3983f8ac571765905": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "3fd7f8a1bc86024062fe827c6442b2c818bf74a3536b7d308e7b9d1f09340e0f": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "514e8886a97a998adbc35ab0e0566f2f6a55efdf75b0422c9f84b33e4d90410c": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "62e19e5083ddafb5fec07b8fad188729fccb7b8604a1291e83ca8181182be729": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "79c7e372b2d03d285895dc62b9c61c4499427fadeedfafc8d8630bdbc1e18c60": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "c095e7e0ba1613204c1b0486d8df5f0450c83d5d9fbef46078e4222fd5007809": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "c3b648a16f8b48120aec6d0a3da75d07e4174a9ccf9bbbe478ab4f442685a6f7": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "013ab11fc5059d2abc19067527b65978ca4b5401f111c108666192ac9bd69b0b": {
+    "date": "2026-12-20",
+    "selected": false
+  },
+  "c38dd9b6804a2a934b4fa04d1d9bcbca246c72eb6fdeda317624325bca1eff19": {
+    "date": "2026-12-20",
+    "selected": false
   }
 }

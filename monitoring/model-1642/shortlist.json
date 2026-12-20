@@ -1930,6 +1930,21 @@
     ]
   },
   {
+    "product": "E360796-000",
+    "group": "00",
+    "name": "カーゴバギークロップドパンツ",
+    "page": "https://www.gu-global.com/jp/ja/products/E360796-000/00",
+    "color": null,
+    "slot": "sub/0",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/360796/sub/jpgoods_360796_sub18_3x4.jpg",
+    "models": [],
+    "sha256": "ec4fb17f5506951a6cbb6b8641696af2f97148e45f85295744016be8798c7df3",
+    "file": "shortlist/ec4fb17f5506951a6cbb6b8641696af2f97148e45f85295744016be8798c7df3.jpg",
+    "reasons": [
+      "hair"
+    ]
+  },
+  {
     "product": "E360874-000",
     "group": "00",
     "name": "フェイクレザーベビージャケット(8分袖)",
@@ -2380,6 +2395,21 @@
     ]
   },
   {
+    "product": "E362076-000",
+    "group": "00",
+    "name": "スーパーウォームパデッドコート",
+    "page": "https://www.gu-global.com/jp/ja/products/E362076-000/00",
+    "color": null,
+    "slot": "sub/2",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362076/sub/jpgoods_362076_sub19_3x4.jpg",
+    "models": [],
+    "sha256": "ff6f0627de8063a25737e73c35e80c0ae854d6392f0b4acd82aa07ba5298cfba",
+    "file": "shortlist/ff6f0627de8063a25737e73c35e80c0ae854d6392f0b4acd82aa07ba5298cfba.jpg",
+    "reasons": [
+      "hair"
+    ]
+  },
+  {
     "product": "E362645-000",
     "group": "00",
     "name": "ワイドカーゴパンツ(丈長め)",
@@ -2435,6 +2465,21 @@
     "models": [],
     "sha256": "cbb255bf53eb009f34833b49f1a0d20ea2008cec55b14d434c2726ceab48f58a",
     "file": "shortlist/cbb255bf53eb009f34833b49f1a0d20ea2008cec55b14d434c2726ceab48f58a.jpg",
+    "reasons": [
+      "hair"
+    ]
+  },
+  {
+    "product": "E362958-000",
+    "group": "00",
+    "name": "ストレートジーンズ(丈長め)",
+    "page": "https://www.gu-global.com/jp/ja/products/E362958-000/00",
+    "color": null,
+    "slot": "sub/0",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362958/sub/jpgoods_362958_sub18_3x4.jpg",
+    "models": [],
+    "sha256": "93ffd9f05d57a4ad75df79f8460f062d7b31cd45e24b83a6cc23916f5903a524",
+    "file": "shortlist/93ffd9f05d57a4ad75df79f8460f062d7b31cd45e24b83a6cc23916f5903a524.jpg",
     "reasons": [
       "hair"
     ]
@@ -4000,6 +4045,40 @@
     ],
     "sha256": "4ac799689361964a56e46d28440e9aada51bcf3bee1706c6fd6e65110e5cdd7c",
     "file": "shortlist/4ac799689361964a56e46d28440e9aada51bcf3bee1706c6fd6e65110e5cdd7c.jpg",
+    "reasons": [
+      "hair"
+    ]
+  },
+  {
+    "product": "E361524-000",
+    "group": "00",
+    "name": "ソフトコットンクルーネックT(長袖)",
+    "page": "https://www.gu-global.com/jp/ja/products/E361524-000/00?colorDisplayCode=47",
+    "color": "47",
+    "slot": "main/47",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361524/item/jpgoods_47_361524_3x4.jpg",
+    "models": [
+      "1509"
+    ],
+    "sha256": "9e0be1f6d0b9c3a77d84cb5e01679f337a1269c9c30f1455195c37c303427548",
+    "file": "shortlist/9e0be1f6d0b9c3a77d84cb5e01679f337a1269c9c30f1455195c37c303427548.jpg",
+    "reasons": [
+      "hair"
+    ]
+  },
+  {
+    "product": "E361524-000",
+    "group": "01",
+    "name": "ソフトコットンクルーネックT(長袖)",
+    "page": "https://www.gu-global.com/jp/ja/products/E361524-000/01?colorDisplayCode=47",
+    "color": "47",
+    "slot": "main/47",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361524/item/jpgoods_47_361524_3x4.jpg",
+    "models": [
+      "1509"
+    ],
+    "sha256": "9e0be1f6d0b9c3a77d84cb5e01679f337a1269c9c30f1455195c37c303427548",
+    "file": "shortlist/9e0be1f6d0b9c3a77d84cb5e01679f337a1269c9c30f1455195c37c303427548.jpg",
     "reasons": [
       "hair"
     ]
