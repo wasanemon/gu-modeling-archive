@@ -1,8 +1,8 @@
 # GU 掲載写真 · cygnus
 
-毎朝8時（日本時間）に確認します。日曜は全商品の顔照合も行います。
+毎朝8時（日本時間）から日米の全商品を確認します。モデルID一致分を保存し、それ以外の写真は顔の類似度で候補を選びます。
 
-## 日本版　2026-12-21　23枚
+## 日本版　2026-12-22　25枚
 
 [保存写真](jp/photos)　·　[実行記録](jp/runs)　·　[追加候補](jp/shortlist/README.md)
 
@@ -20,6 +20,8 @@
 <a href="jp/photos/1b829d03f1a45725912382f565af30afbf794b95d315f9bd5bab4cafd782c59e.jpg"><img src="jp/photos/1b829d03f1a45725912382f565af30afbf794b95d315f9bd5bab4cafd782c59e.jpg" width="190" alt="E362412-000"></a>
 <a href="jp/photos/4bda2f2f077d2d359a3887a85e838952e8ad187a0d048802ce5e4d63111fc204.jpg"><img src="jp/photos/4bda2f2f077d2d359a3887a85e838952e8ad187a0d048802ce5e4d63111fc204.jpg" width="190" alt="E360705-000"></a>
 <a href="jp/photos/4539096013df3eeeff873011af1915f7cacc53ac57abc4c6dd0dfd9e877c0917.jpg"><img src="jp/photos/4539096013df3eeeff873011af1915f7cacc53ac57abc4c6dd0dfd9e877c0917.jpg" width="190" alt="E360408-000"></a>
+<a href="jp/photos/cd2f0d7b391873399fc87be09a3cbe8ca432db7e49b4fe502979a270a48bd3c9.jpg"><img src="jp/photos/cd2f0d7b391873399fc87be09a3cbe8ca432db7e49b4fe502979a270a48bd3c9.jpg" width="190" alt="E361573-000"></a>
+<a href="jp/photos/33934486c656b20fb9f7e66788d4f19f03b1c9d056bb8f8c2f13ce050eb51a20.jpg"><img src="jp/photos/33934486c656b20fb9f7e66788d4f19f03b1c9d056bb8f8c2f13ce050eb51a20.jpg" width="190" alt="E361525-000"></a>
 <a href="jp/photos/1ad750733a953f0e65e758d161102c6a6edc4739c8e9baa495311dd6e131f07b.jpg"><img src="jp/photos/1ad750733a953f0e65e758d161102c6a6edc4739c8e9baa495311dd6e131f07b.jpg" width="190" alt="E360420-000"></a>
 <a href="jp/photos/db76655eb6a78afec5e27e13c7bd32303b86d484a1026bc902fe41085a8e0efd.jpg"><img src="jp/photos/db76655eb6a78afec5e27e13c7bd32303b86d484a1026bc902fe41085a8e0efd.jpg" width="190" alt="E363174-000"></a>
 <a href="jp/photos/be06ac19d1286992840bbce5295b49a43bf1ac5ac156203466d7a7337ed4fd9b.jpg"><img src="jp/photos/be06ac19d1286992840bbce5295b49a43bf1ac5ac156203466d7a7337ed4fd9b.jpg" width="190" alt="E363500-000"></a>
