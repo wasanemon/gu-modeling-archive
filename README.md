@@ -29,3 +29,24 @@
 <a href="jp/photos/4c18decd56f2c4810acb87c9d65206841d031bb488f577809ce7f31a8a90fd94.jpg"><img src="jp/photos/4c18decd56f2c4810acb87c9d65206841d031bb488f577809ce7f31a8a90fd94.jpg" width="190" alt="E361353-000"></a>
 <a href="jp/photos/e841304ef140418a641d58dc7b0e1706087f9785cce4b41fe640b02812fafb02.jpg"><img src="jp/photos/e841304ef140418a641d58dc7b0e1706087f9785cce4b41fe640b02812fafb02.jpg" width="190" alt="E361123-000"></a>
 <a href="jp/photos/8dd03a59e910a99f7c31c14c29b36706ff57cc112bc341e054a404a854cb3349.jpg"><img src="jp/photos/8dd03a59e910a99f7c31c14c29b36706ff57cc112bc341e054a404a854cb3349.jpg" width="190" alt="E361123-000"></a>
+
+## 米国版　2026-12-21　16枚
+
+[保存写真](us/photos)　·　[実行記録](us/runs)　·　[追加候補](us/shortlist/README.md)
+
+<a href="us/photos/4539096013df3eeeff873011af1915f7cacc53ac57abc4c6dd0dfd9e877c0917.jpg"><img src="us/photos/4539096013df3eeeff873011af1915f7cacc53ac57abc4c6dd0dfd9e877c0917.jpg" width="190" alt="E360408-000"></a>
+<a href="us/photos/1ad750733a953f0e65e758d161102c6a6edc4739c8e9baa495311dd6e131f07b.jpg"><img src="us/photos/1ad750733a953f0e65e758d161102c6a6edc4739c8e9baa495311dd6e131f07b.jpg" width="190" alt="E360420-000"></a>
+<a href="us/photos/ca3faf6cd5d72a7d98615db009e266eaa4e99f8e528ea27f673fa3a8d55ee501.jpg"><img src="us/photos/ca3faf6cd5d72a7d98615db009e266eaa4e99f8e528ea27f673fa3a8d55ee501.jpg" width="190" alt="E360697-000"></a>
+<a href="us/photos/e841304ef140418a641d58dc7b0e1706087f9785cce4b41fe640b02812fafb02.jpg"><img src="us/photos/e841304ef140418a641d58dc7b0e1706087f9785cce4b41fe640b02812fafb02.jpg" width="190" alt="E361123-000"></a>
+<a href="us/photos/8dd03a59e910a99f7c31c14c29b36706ff57cc112bc341e054a404a854cb3349.jpg"><img src="us/photos/8dd03a59e910a99f7c31c14c29b36706ff57cc112bc341e054a404a854cb3349.jpg" width="190" alt="E361123-000"></a>
+<a href="us/photos/4c18decd56f2c4810acb87c9d65206841d031bb488f577809ce7f31a8a90fd94.jpg"><img src="us/photos/4c18decd56f2c4810acb87c9d65206841d031bb488f577809ce7f31a8a90fd94.jpg" width="190" alt="E361353-000"></a>
+<a href="us/photos/33934486c656b20fb9f7e66788d4f19f03b1c9d056bb8f8c2f13ce050eb51a20.jpg"><img src="us/photos/33934486c656b20fb9f7e66788d4f19f03b1c9d056bb8f8c2f13ce050eb51a20.jpg" width="190" alt="E361525-000"></a>
+<a href="us/photos/cd2f0d7b391873399fc87be09a3cbe8ca432db7e49b4fe502979a270a48bd3c9.jpg"><img src="us/photos/cd2f0d7b391873399fc87be09a3cbe8ca432db7e49b4fe502979a270a48bd3c9.jpg" width="190" alt="E361573-000"></a>
+<a href="us/photos/b653e5a1ffb32275e83c35e8cec116ab3bd157f19b37c746789e952a366a8e0a.jpg"><img src="us/photos/b653e5a1ffb32275e83c35e8cec116ab3bd157f19b37c746789e952a366a8e0a.jpg" width="190" alt="E362412-000"></a>
+<a href="us/photos/1b829d03f1a45725912382f565af30afbf794b95d315f9bd5bab4cafd782c59e.jpg"><img src="us/photos/1b829d03f1a45725912382f565af30afbf794b95d315f9bd5bab4cafd782c59e.jpg" width="190" alt="E362412-000"></a>
+<a href="us/photos/5435a6f181c8eac1abac27bbd697dffbaacef1cfe4a3f0cf9cc727f733bfdaa6.jpg"><img src="us/photos/5435a6f181c8eac1abac27bbd697dffbaacef1cfe4a3f0cf9cc727f733bfdaa6.jpg" width="190" alt="E362415-000"></a>
+<a href="us/photos/9659697f7084b25ce78905f21baefd9c86ae2a1d7fb94ba94100bc543106e323.jpg"><img src="us/photos/9659697f7084b25ce78905f21baefd9c86ae2a1d7fb94ba94100bc543106e323.jpg" width="190" alt="E362415-000"></a>
+<a href="us/photos/db76655eb6a78afec5e27e13c7bd32303b86d484a1026bc902fe41085a8e0efd.jpg"><img src="us/photos/db76655eb6a78afec5e27e13c7bd32303b86d484a1026bc902fe41085a8e0efd.jpg" width="190" alt="E363174-000"></a>
+<a href="us/photos/535a4dbe188b3f730708747c60138ba2d61c05548ae60b2d663f967a7305d180.jpg"><img src="us/photos/535a4dbe188b3f730708747c60138ba2d61c05548ae60b2d663f967a7305d180.jpg" width="190" alt="E363176-000"></a>
+<a href="us/photos/739e444653214c3ed0df21c0685de1aa0849b4bbaf028dcd1c1ec5c58175af32.jpg"><img src="us/photos/739e444653214c3ed0df21c0685de1aa0849b4bbaf028dcd1c1ec5c58175af32.jpg" width="190" alt="E363176-000"></a>
+<a href="us/photos/be06ac19d1286992840bbce5295b49a43bf1ac5ac156203466d7a7337ed4fd9b.jpg"><img src="us/photos/be06ac19d1286992840bbce5295b49a43bf1ac5ac156203466d7a7337ed4fd9b.jpg" width="190" alt="E363500-000"></a>

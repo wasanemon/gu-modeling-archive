@@ -1,0 +1,243 @@
+{
+  "checked": "2026-12-21T22:40:35+09:00",
+  "photos": [
+    {
+      "product": "E360408-000",
+      "group": "00",
+      "name": "Fine Gauge Knit V Neck Cardigan",
+      "page": "https://www.gu-global.com/us/en/products/E360408-000/00?colorDisplayCode=06",
+      "color": "06",
+      "slot": "main/06",
+      "url": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360408/item/usgoods_06_360408_3x4.jpg",
+      "models": [
+        "1642"
+      ],
+      "sha256": "4539096013df3eeeff873011af1915f7cacc53ac57abc4c6dd0dfd9e877c0917",
+      "file": "photos/4539096013df3eeeff873011af1915f7cacc53ac57abc4c6dd0dfd9e877c0917.jpg"
+    },
+    {
+      "product": "E360420-000",
+      "group": "00",
+      "name": "Wide Cargo Pants",
+      "page": "https://www.gu-global.com/us/en/products/E360420-000/01?colorDisplayCode=69",
+      "color": "69",
+      "slot": "main/69",
+      "url": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360420/item/usgoods_69_360420_3x4.jpg",
+      "models": [
+        "1642"
+      ],
+      "sha256": "1ad750733a953f0e65e758d161102c6a6edc4739c8e9baa495311dd6e131f07b",
+      "file": "photos/1ad750733a953f0e65e758d161102c6a6edc4739c8e9baa495311dd6e131f07b.jpg"
+    },
+    {
+      "product": "E360420-000",
+      "group": "01",
+      "name": "Wide Cargo Pants",
+      "page": "https://www.gu-global.com/us/en/products/E360420-000/01?colorDisplayCode=69",
+      "color": "69",
+      "slot": "main/69",
+      "url": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360420/item/usgoods_69_360420_3x4.jpg",
+      "models": [
+        "1642"
+      ],
+      "sha256": "1ad750733a953f0e65e758d161102c6a6edc4739c8e9baa495311dd6e131f07b",
+      "file": "photos/1ad750733a953f0e65e758d161102c6a6edc4739c8e9baa495311dd6e131f07b.jpg"
+    },
+    {
+      "product": "E360697-000",
+      "group": "00",
+      "name": "Easy Care Broadcloth Shirt",
+      "page": "https://www.gu-global.com/us/en/products/E360697-000/00?colorDisplayCode=09",
+      "color": "09",
+      "slot": "main/09",
+      "url": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360697/item/usgoods_09_360697_3x4.jpg",
+      "models": [
+        "1642"
+      ],
+      "sha256": "ca3faf6cd5d72a7d98615db009e266eaa4e99f8e528ea27f673fa3a8d55ee501",
+      "file": "photos/ca3faf6cd5d72a7d98615db009e266eaa4e99f8e528ea27f673fa3a8d55ee501.jpg"
+    },
+    {
+      "product": "E361123-000",
+      "group": "00",
+      "name": "3D Barrel Jeans",
+      "page": "https://www.gu-global.com/us/en/products/E361123-000/00?colorDisplayCode=65",
+      "color": "65",
+      "slot": "main/65",
+      "url": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/361123/item/usgoods_65_361123_3x4.jpg",
+      "models": [
+        "1642"
+      ],
+      "sha256": "e841304ef140418a641d58dc7b0e1706087f9785cce4b41fe640b02812fafb02",
+      "file": "photos/e841304ef140418a641d58dc7b0e1706087f9785cce4b41fe640b02812fafb02.jpg"
+    },
+    {
+      "product": "E361123-000",
+      "group": "00",
+      "name": "3D Barrel Jeans",
+      "page": null,
+      "color": "08",
+      "slot": "main/08",
+      "url": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/361123/item/usgoods_08_361123_3x4.jpg",
+      "models": [
+        "1642"
+      ],
+      "sha256": "8dd03a59e910a99f7c31c14c29b36706ff57cc112bc341e054a404a854cb3349",
+      "file": "photos/8dd03a59e910a99f7c31c14c29b36706ff57cc112bc341e054a404a854cb3349.jpg"
+    },
+    {
+      "product": "E361353-000",
+      "group": "00",
+      "name": "Slim Jeans",
+      "page": "https://www.gu-global.com/us/en/products/E361353-000/00?colorDisplayCode=07",
+      "color": "07",
+      "slot": "main/07",
+      "url": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/361353/item/usgoods_07_361353_3x4.jpg",
+      "models": [
+        "1642"
+      ],
+      "sha256": "4c18decd56f2c4810acb87c9d65206841d031bb488f577809ce7f31a8a90fd94",
+      "file": "photos/4c18decd56f2c4810acb87c9d65206841d031bb488f577809ce7f31a8a90fd94.jpg"
+    },
+    {
+      "product": "E361525-000",
+      "group": "00",
+      "name": "Cotton Boxy T-Shirt | Long",
+      "page": "https://www.gu-global.com/us/en/products/E361525-000/00?colorDisplayCode=09",
+      "color": "09",
+      "slot": "main/09",
+      "url": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/361525/item/usgoods_09_361525_3x4.jpg",
+      "models": [
+        "1642"
+      ],
+      "sha256": "33934486c656b20fb9f7e66788d4f19f03b1c9d056bb8f8c2f13ce050eb51a20",
+      "file": "photos/33934486c656b20fb9f7e66788d4f19f03b1c9d056bb8f8c2f13ce050eb51a20.jpg"
+    },
+    {
+      "product": "E361573-000",
+      "group": "00",
+      "name": "Washed Cotton Boxy T-Shirt | Long",
+      "page": "https://www.gu-global.com/us/en/products/E361573-000/00?colorDisplayCode=62",
+      "color": "62",
+      "slot": "main/62",
+      "url": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/361573/item/usgoods_62_361573_3x4.jpg",
+      "models": [
+        "1642"
+      ],
+      "sha256": "cd2f0d7b391873399fc87be09a3cbe8ca432db7e49b4fe502979a270a48bd3c9",
+      "file": "photos/cd2f0d7b391873399fc87be09a3cbe8ca432db7e49b4fe502979a270a48bd3c9.jpg"
+    },
+    {
+      "product": "E362412-000",
+      "group": "00",
+      "name": "Sweat Look Knit Half-Zip Sweater",
+      "page": "https://www.gu-global.com/us/en/products/E362412-000/00?colorDisplayCode=05",
+      "color": "05",
+      "slot": "main/05",
+      "url": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/362412/item/usgoods_05_362412_3x4.jpg",
+      "models": [
+        "1642"
+      ],
+      "sha256": "b653e5a1ffb32275e83c35e8cec116ab3bd157f19b37c746789e952a366a8e0a",
+      "file": "photos/b653e5a1ffb32275e83c35e8cec116ab3bd157f19b37c746789e952a366a8e0a.jpg"
+    },
+    {
+      "product": "E362412-000",
+      "group": "00",
+      "name": "Sweat Look Knit Half-Zip Sweater",
+      "page": "https://www.gu-global.com/us/en/products/E362412-000/00?colorDisplayCode=09",
+      "color": "09",
+      "slot": "main/09",
+      "url": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/362412/item/usgoods_09_362412_3x4.jpg",
+      "models": [
+        "1642"
+      ],
+      "sha256": "1b829d03f1a45725912382f565af30afbf794b95d315f9bd5bab4cafd782c59e",
+      "file": "photos/1b829d03f1a45725912382f565af30afbf794b95d315f9bd5bab4cafd782c59e.jpg"
+    },
+    {
+      "product": "E362415-000",
+      "group": "00",
+      "name": "Sweat Look Knit Crew Neck Sweater",
+      "page": "https://www.gu-global.com/us/en/products/E362415-000/00?colorDisplayCode=05",
+      "color": "05",
+      "slot": "main/05",
+      "url": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/362415/item/usgoods_05_362415_3x4.jpg",
+      "models": [
+        "1642"
+      ],
+      "sha256": "5435a6f181c8eac1abac27bbd697dffbaacef1cfe4a3f0cf9cc727f733bfdaa6",
+      "file": "photos/5435a6f181c8eac1abac27bbd697dffbaacef1cfe4a3f0cf9cc727f733bfdaa6.jpg"
+    },
+    {
+      "product": "E362415-000",
+      "group": "00",
+      "name": "Sweat Look Knit Crew Neck Sweater",
+      "page": "https://www.gu-global.com/us/en/products/E362415-000/00?colorDisplayCode=05",
+      "color": "05",
+      "slot": "sub/1",
+      "url": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/362415/sub/usgoods_362415_sub10_3x4.jpg",
+      "models": [
+        "1642"
+      ],
+      "sha256": "9659697f7084b25ce78905f21baefd9c86ae2a1d7fb94ba94100bc543106e323",
+      "file": "photos/9659697f7084b25ce78905f21baefd9c86ae2a1d7fb94ba94100bc543106e323.jpg"
+    },
+    {
+      "product": "E363174-000",
+      "group": "00",
+      "name": "Fine Gauge Knit Striped Skipper Polo Shirt",
+      "page": "https://www.gu-global.com/us/en/products/E363174-000/00?colorDisplayCode=54",
+      "color": "54",
+      "slot": "main/54",
+      "url": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/363174/item/usgoods_54_363174_3x4.jpg",
+      "models": [
+        "1642"
+      ],
+      "sha256": "db76655eb6a78afec5e27e13c7bd32303b86d484a1026bc902fe41085a8e0efd",
+      "file": "photos/db76655eb6a78afec5e27e13c7bd32303b86d484a1026bc902fe41085a8e0efd.jpg"
+    },
+    {
+      "product": "E363176-000",
+      "group": "00",
+      "name": "Fine Gauge Knit Striped V Neck Cardigan",
+      "page": "https://www.gu-global.com/us/en/products/E363176-000/00?colorDisplayCode=69",
+      "color": "69",
+      "slot": "main/69",
+      "url": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/363176/item/usgoods_69_363176_3x4.jpg",
+      "models": [
+        "1642"
+      ],
+      "sha256": "535a4dbe188b3f730708747c60138ba2d61c05548ae60b2d663f967a7305d180",
+      "file": "photos/535a4dbe188b3f730708747c60138ba2d61c05548ae60b2d663f967a7305d180.jpg"
+    },
+    {
+      "product": "E363176-000",
+      "group": "00",
+      "name": "Fine Gauge Knit Striped V Neck Cardigan",
+      "page": "https://www.gu-global.com/us/en/products/E363176-000/00?colorDisplayCode=69",
+      "color": "69",
+      "slot": "sub/1",
+      "url": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/363176/sub/usgoods_363176_sub10_3x4.jpg",
+      "models": [
+        "1642"
+      ],
+      "sha256": "739e444653214c3ed0df21c0685de1aa0849b4bbaf028dcd1c1ec5c58175af32",
+      "file": "photos/739e444653214c3ed0df21c0685de1aa0849b4bbaf028dcd1c1ec5c58175af32.jpg"
+    },
+    {
+      "product": "E363500-000",
+      "group": "00",
+      "name": "Heavy Weight Sweat Shorts | Bicolor",
+      "page": "https://www.gu-global.com/us/en/products/E363500-000/00?colorDisplayCode=69",
+      "color": "69",
+      "slot": "main/69",
+      "url": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/363500/item/usgoods_69_363500_3x4.jpg",
+      "models": [
+        "1642"
+      ],
+      "sha256": "be06ac19d1286992840bbce5295b49a43bf1ac5ac156203466d7a7337ed4fd9b",
+      "file": "photos/be06ac19d1286992840bbce5295b49a43bf1ac5ac156203466d7a7337ed4fd9b.jpg"
+    }
+  ]
+}
