@@ -47,7 +47,7 @@
 髪型　<a href="https://www.gu-global.com/jp/ja/products/E359673-000/00?colorDisplayCode=30">ウォッシャブルVネックカーディガン</a>
 
 <a href="candidates/32e044fdea438d055aff99ff07749edd2c79c419ada8195fe1181508312036b6.jpg"><img width="210" src="candidates/32e044fdea438d055aff99ff07749edd2c79c419ada8195fe1181508312036b6.jpg" alt="パイルイージーハーフパンツ"></a><br>
-髪型　<a href="https://www.gu-global.com/jp/ja/products/E359750-000/01">パイルイージーハーフパンツ</a>
+髪型　<a href="https://www.gu-global.com/jp/ja/products/E359750-000/00?colorDisplayCode=30">パイルイージーハーフパンツ</a>
 
 <a href="candidates/fff5dc9d9af750927ed6cf1f0984166da8a48ccb5aa33d4c270dcc6d783037a1.jpg"><img width="210" src="candidates/fff5dc9d9af750927ed6cf1f0984166da8a48ccb5aa33d4c270dcc6d783037a1.jpg" alt="コットンブレンドストレッチイージーパンツ"></a><br>
 髪型　<a href="https://www.gu-global.com/jp/ja/products/E359751-000/00?colorDisplayCode=56">コットンブレンドストレッチイージーパンツ</a>
@@ -212,7 +212,7 @@
 髪型　<a href="https://www.gu-global.com/jp/ja/products/E359098-000/00">バギージーンズ(丈長め80.0cm)</a>
 
 <a href="candidates/d7d28e188c8133dc99824415f75686881023c24215ae5396355449b8ab386c03.jpg"><img width="210" src="candidates/d7d28e188c8133dc99824415f75686881023c24215ae5396355449b8ab386c03.jpg" alt="スムーススウェットプルオーバー"></a><br>
-髪型　<a href="https://www.gu-global.com/jp/ja/products/E359221-000/01">スムーススウェットプルオーバー</a>
+髪型　<a href="https://www.gu-global.com/jp/ja/products/E359221-000/00?colorDisplayCode=09">スムーススウェットプルオーバー</a>
 
 <a href="candidates/5e4367e84ad159272d70fb31ac0319635a75ede44e1dd2260c122f71052432a3.jpg"><img width="210" src="candidates/5e4367e84ad159272d70fb31ac0319635a75ede44e1dd2260c122f71052432a3.jpg" alt="スムーススウェットプルオーバー"></a><br>
 髪型　<a href="https://www.gu-global.com/jp/ja/products/E359221-000/01">スムーススウェットプルオーバー</a>
@@ -230,7 +230,7 @@
 髪型　<a href="https://www.gu-global.com/jp/ja/products/E359694-000/00">レザーナローベルト</a>
 
 <a href="candidates/a3fb55d1220c90e5f4c28aadd6554b7373ab2a1f356e07728e0d2bb2f88837a0.jpg"><img width="210" src="candidates/a3fb55d1220c90e5f4c28aadd6554b7373ab2a1f356e07728e0d2bb2f88837a0.jpg" alt="パイルイージーハーフパンツ"></a><br>
-髪型　<a href="https://www.gu-global.com/jp/ja/products/E359750-000/01">パイルイージーハーフパンツ</a>
+髪型　<a href="https://www.gu-global.com/jp/ja/products/E359750-000/00?colorDisplayCode=69">パイルイージーハーフパンツ</a>
 
 <a href="candidates/b8f058c2f72fdd5adc64251518fef6002dcba6798ec74dc5197e42037e2fabf7.jpg"><img width="210" src="candidates/b8f058c2f72fdd5adc64251518fef6002dcba6798ec74dc5197e42037e2fabf7.jpg" alt="パイルイージーハーフパンツ"></a><br>
 髪型　<a href="https://www.gu-global.com/jp/ja/products/E359750-000/01">パイルイージーハーフパンツ</a>

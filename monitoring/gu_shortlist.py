@@ -4,6 +4,7 @@ import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
 from html import escape
+from gu_links import ProductLinks
 from gu_models import DEST, CACHE, TARGET, entries, gallery, reason_label
 from check_gu import read_json, write_json, now, Fetcher, save_image
 
@@ -29,9 +30,12 @@ def prepare(work):
     print('Candidates',len(urls),'sheets',work)
 
 def merge(rows, additions, reason):
-    existing={(x['url'],x['page'],x['slot'],x['sha256']):x for x in rows}
+    # A change of the public URL must not add a duplicate or erase a reason.
+    def key(x):
+        return (x['url'],x.get('product'),x.get('group'),x['slot'],x['sha256'])
+    existing={key(x):x for x in rows}
     for item in additions:
-        k=(item['url'],item['page'],item['slot'],item['sha256'])
+        k=key(item)
         if k not in existing:
             existing[k]=dict(item,reasons=[])
         row=existing[k]
@@ -57,7 +61,9 @@ def render(rows):
         src=x['sha256']+'.jpg'
         label=reason_label(x)
         name=escape(x['name']).replace('|','&#124;')
-        cells.append(f'<a href="{src}"><img src="{src}" width="230" alt="{name}"></a><br>**{label}**<br>{name}<br>[{x["product"][1:7]}]({x["page"]})')
+        number=x['product'][1:7]+(' · 色 '+x['color'] if x['color'] else '')
+        link=f'[{number}]({x["page"]})' if x['page'] else number+'（リンク未確認）'
+        cells.append(f'<a href="{src}"><img src="{src}" width="230" alt="{name}"></a><br>**{label}**<br>{name}<br>{link}')
     for i in range(0,len(cells),3):
         md.append('| '+' | '.join((cells[i:i+3]+['',''])[:3])+' |')
     (DEST/'shortlist'/'README.md').write_text('\n'.join(md)+'\n')
@@ -88,6 +94,10 @@ def save_candidates(work,picked,reason):
                 errors[u]=str(exc)
     additions=[dict(x,sha256=saved[x['url']][0],file=saved[x['url']][1]) for x in data if x['url'] in saved]
     result=merge(rows,additions,reason)
+    links=ProductLinks.load(work)
+    if not errors and read_json(work/'errors.json')=={}:
+        links.check_previous(work,result)
+    links.apply(result)
     render(result)
     write_json(work/(reason+'-errors.json'),errors)
     if errors:

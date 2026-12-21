@@ -3,9 +3,10 @@ from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from html import escape as esc
-import sys, fcntl, hashlib, json, re, time, shutil
+import sys, fcntl, hashlib, json, time, shutil
 from check_gu import ROOT, Fetcher, now, read_json, write_json, save_image
 from gu_catalog import collect
+from gu_links import ProductLinks, page_key, product_url
 from gu_review import images, scan, CACHE, TARGET
 
 DEST=ROOT/'model-1642'
@@ -14,8 +15,8 @@ def entries(d):
     for url,ids,path,color in images(d['images']):
         if path[0]=='main':color=path[1]
         if color is not None:color=str(color)
-        canonical=f"https://www.gu-global.com/jp/ja/products/{d['productId']}/{d['priceGroup']}"
-        if color and re.fullmatch('[0-9]{2}',color):canonical+='?colorDisplayCode='+color
+        # Raw source coordinates. Resolve display links after reading all groups.
+        canonical=product_url(d['productId'],d['priceGroup'],color)
         yield dict(product=d['productId'],group=d['priceGroup'],name=d['name'],page=canonical,
                    color=color,slot='/'.join(path),url=url,models=ids)
 
@@ -39,8 +40,12 @@ def gallery(rows, title, note, file):
         x=places[0];src=esc(x['file']);name=esc(x['name'])
         links=[]
         for m in places:
-            label=m['product']+' / '+m['group']+' · '+(m['color'] or '共通')+' · '+m['slot']
-            links.append(f'<a href="{esc(m["page"])}">{esc(label)}</a>')
+            pid,group=page_key(m['page']) or (m['product'],m['group'])
+            label=pid+' / '+group+' · '+(m['color'] or '共通')+' · '+m['slot']
+            if m['page']:
+                links.append(f'<a href="{esc(m["page"])}">{esc(label)}</a>')
+            else:
+                links.append(f'<span>{esc(label)}（リンク未確認）</span>')
         attr=''
         if x['file'].startswith('shortlist/'):
             reasons=sorted({r for m in places for r in m.get('reasons',['hair'])})
@@ -77,11 +82,16 @@ def gallery(rows, title, note, file):
         out=out.replace('<a href="shortlist.html">顔・髪型の候補</a>', '')
     tmp=file.with_suffix('.tmp');tmp.write_text(out);tmp.replace(file)
 
+def render_main(rows):
+    gallery(rows,'モデルID 1642 の掲載写真','商品番号を押すと写真の色を選択できるGUのページが開きます。写真を押すと保存した原寸画像が開きます。',DEST/'index.html')
+
 def archive(work,counts,keys,errors,run):
+    links=ProductLinks()
     matches=[];known=set();untagged=defaultdict(list);details={}
     for k in keys:
         if k in errors:continue
         d=read_json(work/'details'/(k+'.json'))
+        links.add(d)
         for x in entries(d):
             if TARGET in x['models']:
                 matches.append(x);known.add(x['url']);details[k]=d
@@ -105,6 +115,11 @@ def archive(work,counts,keys,errors,run):
     failed={url:v['error'] for url,v in downloads.items() if 'error' in v}
     rows=[dict(x,**downloads[x['url']]) for x in matches if x['url'] not in failed]
     old=read_json(DEST/'baseline.json',{})
+    if not errors and not failed:
+        # A prior target may still be public after leaving the regular listing.
+        needed={(x['product'],x['color']) for x in rows if not links.resolve(x)}
+        links.check_previous(work,[x for x in old.get('photos',[]) if (x['product'],x['color']) in needed])
+    links.apply(rows)
     changes=diff(old.get('photos',[]),rows)
     complete=not errors and not failed
     if not complete:changes['absent']=[]
@@ -116,7 +131,7 @@ def archive(work,counts,keys,errors,run):
     write_json(run/'sources.json',details);write_json(run/'catalog.json',dict(counts=counts,keys=keys))
     write_json(run/'manifest.json',rows)
     if complete:
-        gallery(rows,'モデルID 1642 の掲載写真','GUの商品詳細で指定写真と同じモデルIDが付いた写真と、同じ画像の掲載先。写真を開くと元サイズで表示されます。',DEST/'index.html')
+        render_main(rows)
         write_json(DEST/'baseline.json',dict(checked=result['checked'],photos=rows))
     write_json(DEST/'last.json',result)
     print(json.dumps(result,ensure_ascii=False)[:1800],flush=True)
@@ -138,6 +153,7 @@ def review(work,run):
             for x in entries(d):
                 if x['url']==u and list(x['slot'].split('/'))==list(path):
                     rows.append(dict(x,file='review/'+target.name,sha256=info['sha256']))
+    ProductLinks.load(work).apply(rows)
     gallery(rows,'モデルID一致分以外の確認候補','顔が写っている可能性のある縮小画像です。髪型や本人の確認はしていません。',DEST/'review.html')
     old=read_json(DEST/'review-baseline.json',[])
     write_json(run/'review.json',rows);write_json(run/'review-diff.json',diff(old,rows))
