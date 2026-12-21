@@ -1,14 +1,20 @@
 # GU 掲載写真アーカイブ
 
-**[モデルID一致 23枚](#モデルid一致)**　·　**[顔・髪型の候補（未確認）](monitoring/model-1642/shortlist/README.md)**　·　[11月の写真 135枚](GU_商品写真/README.md)　·　[画面保存 26枚](GU_商品写真/スクリーンショット_2026-11-27/README.md)
+**[日本版の写真一覧](#モデルid一致)**　·　**[米国版の写真一覧](#米国版の掲載写真)**　·　**[cygnusの日米写真一覧](https://github.com/wasanemon/gu-modeling-archive/tree/gu-cygnus-archive#readme)**
 
-[日本版のクラウド保存先](https://github.com/wasanemon/gu-modeling-archive/tree/gu-actions-archive/photos)　·　[実行履歴](https://github.com/wasanemon/gu-modeling-archive/actions/workflows/gu-backup.yml)　·　[全体をZIPで保存](https://github.com/wasanemon/gu-modeling-archive/archive/refs/heads/main.zip)
+## 保存先別に見る
 
-**米国版**　[原寸写真](monitoring/model-1642-us/photos)　·　[追加候補](monitoring/model-1642-us/shortlist/README.md)　·　[日米の確認方法](monitoring/README.md)
+| 保存先 | 日本版 | 米国版 |
+| --- | --- | --- |
+| Mac · `main` | [原寸写真](monitoring/model-1642/photos) · [追加候補](monitoring/model-1642/shortlist/README.md) | [原寸写真](monitoring/model-1642-us/photos) · [追加候補](monitoring/model-1642-us/shortlist/README.md) |
+| cygnus · `gu-cygnus-archive` | [原寸写真](https://github.com/wasanemon/gu-modeling-archive/tree/gu-cygnus-archive/jp/photos) · [追加候補](https://github.com/wasanemon/gu-modeling-archive/blob/gu-cygnus-archive/jp/shortlist/README.md) | [原寸写真](https://github.com/wasanemon/gu-modeling-archive/tree/gu-cygnus-archive/us/photos) · [追加候補](https://github.com/wasanemon/gu-modeling-archive/blob/gu-cygnus-archive/us/shortlist/README.md) |
+| GitHub Actions | [原寸写真](https://github.com/wasanemon/gu-modeling-archive/tree/gu-actions-archive/photos) · `gu-actions-archive` | [実行状況](https://github.com/wasanemon/gu-modeling-archive/actions/workflows/gu-backup.yml) · `gu-actions-archive-us`（初回保存待ち） |
+
+[11月の写真 135枚](GU_商品写真/README.md)　·　[画面保存 26枚](GU_商品写真/スクリーンショット_2026-11-27/README.md)　·　[日米の確認方法](monitoring/README.md)　·　[main をZIPで保存](https://github.com/wasanemon/gu-modeling-archive/archive/refs/heads/main.zip)
 
 ## モデルID一致
 
-2026年12月21日保存分 · モデルID 1642 · 17商品 · 23枚
+日本版 · 2026年12月21日保存分 · モデルID 1642 · 17商品 · 23枚
 
 **写真を押すと保存した原寸画像、商品番号を押すと写真の色を選択したGUの商品ページ**が開きます。商品ページがなくなっても保存画像は見られます。
 
@@ -27,9 +33,24 @@
 
 [12月19日のサイト巡回で保存した候補（試行分）](monitoring/model-1642/site/README.md)
 
+## 米国版の掲載写真
+
+米国版 · 2026年12月21日保存分 · モデルID 1642 · 12商品 · 16枚
+
+| 写真 | 写真 | 写真 |
+| :---: | :---: | :---: |
+| <a href="monitoring/model-1642-us/photos/4539096013df3eeeff873011af1915f7cacc53ac57abc4c6dd0dfd9e877c0917.jpg"><img src="monitoring/model-1642-us/photos/4539096013df3eeeff873011af1915f7cacc53ac57abc4c6dd0dfd9e877c0917.jpg" width="230" alt="Fine Gauge Knit V Neck Cardigan 360408 · 色 06"></a><br>**Fine Gauge Knit V Neck Cardigan**<br>[360408 · 色 06](https://www.gu-global.com/us/en/products/E360408-000/00?colorDisplayCode=06) · メイン | <a href="monitoring/model-1642-us/photos/1ad750733a953f0e65e758d161102c6a6edc4739c8e9baa495311dd6e131f07b.jpg"><img src="monitoring/model-1642-us/photos/1ad750733a953f0e65e758d161102c6a6edc4739c8e9baa495311dd6e131f07b.jpg" width="230" alt="Wide Cargo Pants 360420 · 色 69"></a><br>**Wide Cargo Pants**<br>[360420 · 色 69](https://www.gu-global.com/us/en/products/E360420-000/01?colorDisplayCode=69) · メイン | <a href="monitoring/model-1642-us/photos/ca3faf6cd5d72a7d98615db009e266eaa4e99f8e528ea27f673fa3a8d55ee501.jpg"><img src="monitoring/model-1642-us/photos/ca3faf6cd5d72a7d98615db009e266eaa4e99f8e528ea27f673fa3a8d55ee501.jpg" width="230" alt="Easy Care Broadcloth Shirt 360697 · 色 09"></a><br>**Easy Care Broadcloth Shirt**<br>[360697 · 色 09](https://www.gu-global.com/us/en/products/E360697-000/00?colorDisplayCode=09) · メイン |
+| <a href="monitoring/model-1642-us/photos/e841304ef140418a641d58dc7b0e1706087f9785cce4b41fe640b02812fafb02.jpg"><img src="monitoring/model-1642-us/photos/e841304ef140418a641d58dc7b0e1706087f9785cce4b41fe640b02812fafb02.jpg" width="230" alt="3D Barrel Jeans 361123 · 色 65"></a><br>**3D Barrel Jeans**<br>[361123 · 色 65](https://www.gu-global.com/us/en/products/E361123-000/00?colorDisplayCode=65) · メイン | <a href="monitoring/model-1642-us/photos/8dd03a59e910a99f7c31c14c29b36706ff57cc112bc341e054a404a854cb3349.jpg"><img src="monitoring/model-1642-us/photos/8dd03a59e910a99f7c31c14c29b36706ff57cc112bc341e054a404a854cb3349.jpg" width="230" alt="3D Barrel Jeans 361123 · 色 08"></a><br>**3D Barrel Jeans**<br>361123 · 色 08（リンク未確認） · メイン | <a href="monitoring/model-1642-us/photos/4c18decd56f2c4810acb87c9d65206841d031bb488f577809ce7f31a8a90fd94.jpg"><img src="monitoring/model-1642-us/photos/4c18decd56f2c4810acb87c9d65206841d031bb488f577809ce7f31a8a90fd94.jpg" width="230" alt="Slim Jeans 361353 · 色 07"></a><br>**Slim Jeans**<br>[361353 · 色 07](https://www.gu-global.com/us/en/products/E361353-000/00?colorDisplayCode=07) · メイン |
+| <a href="monitoring/model-1642-us/photos/33934486c656b20fb9f7e66788d4f19f03b1c9d056bb8f8c2f13ce050eb51a20.jpg"><img src="monitoring/model-1642-us/photos/33934486c656b20fb9f7e66788d4f19f03b1c9d056bb8f8c2f13ce050eb51a20.jpg" width="230" alt="Cotton Boxy T-Shirt &#124; Long 361525 · 色 09"></a><br>**Cotton Boxy T-Shirt &#124; Long**<br>[361525 · 色 09](https://www.gu-global.com/us/en/products/E361525-000/00?colorDisplayCode=09) · メイン | <a href="monitoring/model-1642-us/photos/cd2f0d7b391873399fc87be09a3cbe8ca432db7e49b4fe502979a270a48bd3c9.jpg"><img src="monitoring/model-1642-us/photos/cd2f0d7b391873399fc87be09a3cbe8ca432db7e49b4fe502979a270a48bd3c9.jpg" width="230" alt="Washed Cotton Boxy T-Shirt &#124; Long 361573 · 色 62"></a><br>**Washed Cotton Boxy T-Shirt &#124; Long**<br>[361573 · 色 62](https://www.gu-global.com/us/en/products/E361573-000/00?colorDisplayCode=62) · メイン | <a href="monitoring/model-1642-us/photos/b653e5a1ffb32275e83c35e8cec116ab3bd157f19b37c746789e952a366a8e0a.jpg"><img src="monitoring/model-1642-us/photos/b653e5a1ffb32275e83c35e8cec116ab3bd157f19b37c746789e952a366a8e0a.jpg" width="230" alt="Sweat Look Knit Half-Zip Sweater 362412 · 色 05"></a><br>**Sweat Look Knit Half-Zip Sweater**<br>[362412 · 色 05](https://www.gu-global.com/us/en/products/E362412-000/00?colorDisplayCode=05) · メイン |
+| <a href="monitoring/model-1642-us/photos/1b829d03f1a45725912382f565af30afbf794b95d315f9bd5bab4cafd782c59e.jpg"><img src="monitoring/model-1642-us/photos/1b829d03f1a45725912382f565af30afbf794b95d315f9bd5bab4cafd782c59e.jpg" width="230" alt="Sweat Look Knit Half-Zip Sweater 362412 · 色 09"></a><br>**Sweat Look Knit Half-Zip Sweater**<br>[362412 · 色 09](https://www.gu-global.com/us/en/products/E362412-000/00?colorDisplayCode=09) · メイン | <a href="monitoring/model-1642-us/photos/5435a6f181c8eac1abac27bbd697dffbaacef1cfe4a3f0cf9cc727f733bfdaa6.jpg"><img src="monitoring/model-1642-us/photos/5435a6f181c8eac1abac27bbd697dffbaacef1cfe4a3f0cf9cc727f733bfdaa6.jpg" width="230" alt="Sweat Look Knit Crew Neck Sweater 362415 · 色 05"></a><br>**Sweat Look Knit Crew Neck Sweater**<br>[362415 · 色 05](https://www.gu-global.com/us/en/products/E362415-000/00?colorDisplayCode=05) · メイン | <a href="monitoring/model-1642-us/photos/9659697f7084b25ce78905f21baefd9c86ae2a1d7fb94ba94100bc543106e323.jpg"><img src="monitoring/model-1642-us/photos/9659697f7084b25ce78905f21baefd9c86ae2a1d7fb94ba94100bc543106e323.jpg" width="230" alt="Sweat Look Knit Crew Neck Sweater 362415 · 色 05"></a><br>**Sweat Look Knit Crew Neck Sweater**<br>[362415 · 色 05](https://www.gu-global.com/us/en/products/E362415-000/00?colorDisplayCode=05) · 追加 |
+| <a href="monitoring/model-1642-us/photos/db76655eb6a78afec5e27e13c7bd32303b86d484a1026bc902fe41085a8e0efd.jpg"><img src="monitoring/model-1642-us/photos/db76655eb6a78afec5e27e13c7bd32303b86d484a1026bc902fe41085a8e0efd.jpg" width="230" alt="Fine Gauge Knit Striped Skipper Polo Shirt 363174 · 色 54"></a><br>**Fine Gauge Knit Striped Skipper Polo Shirt**<br>[363174 · 色 54](https://www.gu-global.com/us/en/products/E363174-000/00?colorDisplayCode=54) · メイン | <a href="monitoring/model-1642-us/photos/535a4dbe188b3f730708747c60138ba2d61c05548ae60b2d663f967a7305d180.jpg"><img src="monitoring/model-1642-us/photos/535a4dbe188b3f730708747c60138ba2d61c05548ae60b2d663f967a7305d180.jpg" width="230" alt="Fine Gauge Knit Striped V Neck Cardigan 363176 · 色 69"></a><br>**Fine Gauge Knit Striped V Neck Cardigan**<br>[363176 · 色 69](https://www.gu-global.com/us/en/products/E363176-000/00?colorDisplayCode=69) · メイン | <a href="monitoring/model-1642-us/photos/739e444653214c3ed0df21c0685de1aa0849b4bbaf028dcd1c1ec5c58175af32.jpg"><img src="monitoring/model-1642-us/photos/739e444653214c3ed0df21c0685de1aa0849b4bbaf028dcd1c1ec5c58175af32.jpg" width="230" alt="Fine Gauge Knit Striped V Neck Cardigan 363176 · 色 69"></a><br>**Fine Gauge Knit Striped V Neck Cardigan**<br>[363176 · 色 69](https://www.gu-global.com/us/en/products/E363176-000/00?colorDisplayCode=69) · 追加 |
+| <a href="monitoring/model-1642-us/photos/be06ac19d1286992840bbce5295b49a43bf1ac5ac156203466d7a7337ed4fd9b.jpg"><img src="monitoring/model-1642-us/photos/be06ac19d1286992840bbce5295b49a43bf1ac5ac156203466d7a7337ed4fd9b.jpg" width="230" alt="Heavy Weight Sweat Shorts &#124; Bicolor 363500 · 色 69"></a><br>**Heavy Weight Sweat Shorts &#124; Bicolor**<br>[363500 · 色 69](https://www.gu-global.com/us/en/products/E363500-000/00?colorDisplayCode=69) · メイン |  |  |
+
+[米国版の追加候補](monitoring/model-1642-us/shortlist/README.md)　·　[保存先別に見る](#保存先別に見る)
+
 ## オフラインで見る
 
-ZIPを展開して `monitoring/model-1642/index.html` を開くと、写真一覧から未確認の候補にも移動できます。11月の保存分は `GU_商品写真/index.html` から開けます。
+ZIPを展開して `monitoring/model-1642/index.html` を開くと、写真一覧から未確認の候補にも移動できます。米国版は `monitoring/model-1642-us/index.html`、11月の保存分は `GU_商品写真/index.html` から開けます。
 
 [監視と保存方法](monitoring/README.md)　·　[11月の保存記録](GU_商品写真/README.md)
 
