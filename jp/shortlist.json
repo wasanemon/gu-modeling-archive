@@ -1,0 +1,66 @@
+[
+  {
+    "product": "E361863-000",
+    "group": "00",
+    "name": "イージーケアブロードシャツ(チェック)",
+    "page": "https://www.gu-global.com/jp/ja/products/E361863-000/00",
+    "color": null,
+    "slot": "sub/1",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361863/sub/jpgoods_361863_sub18_3x4.jpg",
+    "models": [],
+    "sha256": "1d2e6a0b3ab6dee2c666e5c978e3d599dea3bce52333120c1aa1b6eccb4e2e40",
+    "file": "shortlist/1d2e6a0b3ab6dee2c666e5c978e3d599dea3bce52333120c1aa1b6eccb4e2e40.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": true
+  },
+  {
+    "product": "E362415-000",
+    "group": "00",
+    "name": "スウェットライクニットクルーネックセーター",
+    "page": "https://www.gu-global.com/jp/ja/products/E362415-000/00",
+    "color": null,
+    "slot": "sub/2",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362415/sub/jpgoods_362415_sub18_3x4.jpg",
+    "models": [],
+    "sha256": "59719a21ec899605179a5269ddb6c7c4e02a644d73a1df6ccc4dee2486c1369c",
+    "file": "shortlist/59719a21ec899605179a5269ddb6c7c4e02a644d73a1df6ccc4dee2486c1369c.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": true
+  },
+  {
+    "product": "E363005-000",
+    "group": "00",
+    "name": "ドライマルチボーダーT(長袖)",
+    "page": "https://www.gu-global.com/jp/ja/products/E363005-000/00",
+    "color": null,
+    "slot": "sub/2",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363005/sub/jpgoods_363005_sub18_3x4.jpg",
+    "models": [],
+    "sha256": "9e4edb7f09e1c41ba26c170a1d14ae9a0d9adefeaf6fe996b828666034dbd1d1",
+    "file": "shortlist/9e4edb7f09e1c41ba26c170a1d14ae9a0d9adefeaf6fe996b828666034dbd1d1.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": true
+  },
+  {
+    "product": "E363176-000",
+    "group": "00",
+    "name": "ファインゲージニットボーダーVネックカーディガン",
+    "page": "https://www.gu-global.com/jp/ja/products/E363176-000/00",
+    "color": null,
+    "slot": "sub/2",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363176/sub/jpgoods_363176_sub18_3x4.jpg",
+    "models": [],
+    "sha256": "423911883dcfd69fd7a548e05740e8c3263fbdd8c6b59365525acb9cb702582a",
+    "file": "shortlist/423911883dcfd69fd7a548e05740e8c3263fbdd8c6b59365525acb9cb702582a.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": true
+  }
+]
