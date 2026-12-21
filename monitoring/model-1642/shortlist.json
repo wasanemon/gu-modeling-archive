@@ -68,6 +68,22 @@
     "priority": true
   },
   {
+    "product": "E362486-000",
+    "group": "00",
+    "name": "レザーコンビネーションテープベルト",
+    "page": "https://www.gu-global.com/jp/ja/products/E362486-000/00",
+    "color": null,
+    "slot": "sub/0",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362486/sub/jpgoods_362486_sub10_3x4.jpg",
+    "models": [],
+    "sha256": "616fb6605b6835dd9ae8741a1a1337349be6631a51f761bfce4dca94714e241d",
+    "file": "shortlist/616fb6605b6835dd9ae8741a1a1337349be6631a51f761bfce4dca94714e241d.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": true
+  },
+  {
     "product": "E356952-000",
     "group": "00",
     "name": "スリムフレアジーンズ(丈短め)",
@@ -505,6 +521,24 @@
     ],
     "sha256": "c462700d146d3298dd0c55d3a13080b5c45db6f2427aad7abeeccc2a10a3a880",
     "file": "shortlist/c462700d146d3298dd0c55d3a13080b5c45db6f2427aad7abeeccc2a10a3a880.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": false
+  },
+  {
+    "product": "E359092-000",
+    "group": "00",
+    "name": "ユーティリティパーカ",
+    "page": "https://www.gu-global.com/jp/ja/products/E359092-000/00?colorDisplayCode=09",
+    "color": "09",
+    "slot": "sub/0",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/359092/sub/jpgoods_359092_sub10_3x4.jpg",
+    "models": [
+      "1691"
+    ],
+    "sha256": "76708a2f5663e6c0e776c6ab20390276911416126b2e9fb63c056f2bdedca5c5",
+    "file": "shortlist/76708a2f5663e6c0e776c6ab20390276911416126b2e9fb63c056f2bdedca5c5.jpg",
     "reasons": [
       "face"
     ],
@@ -1135,6 +1169,24 @@
     ],
     "sha256": "f446d3a6ace7cf5df8dc3a5f31d62abc43d17241da0b37ba8a7a6a555a212ab6",
     "file": "shortlist/f446d3a6ace7cf5df8dc3a5f31d62abc43d17241da0b37ba8a7a6a555a212ab6.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": false
+  },
+  {
+    "product": "E362066-000",
+    "group": "00",
+    "name": "ドライウォッシャブルテーパードパンツ",
+    "page": "https://www.gu-global.com/jp/ja/products/E362066-000/00?colorDisplayCode=69",
+    "color": "69",
+    "slot": "main/69",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362066/item/jpgoods_69_362066_3x4.jpg",
+    "models": [
+      "1663"
+    ],
+    "sha256": "498e1e325141c2e32d12a925179818c974c57bd2dfa66b9e178ac86fb5ad628e",
+    "file": "shortlist/498e1e325141c2e32d12a925179818c974c57bd2dfa66b9e178ac86fb5ad628e.jpg",
     "reasons": [
       "face"
     ],
@@ -2335,6 +2387,21 @@
     ]
   },
   {
+    "product": "E361838-000",
+    "group": "00",
+    "name": "コージーメルトンスラックス",
+    "page": "https://www.gu-global.com/jp/ja/products/E361838-000/00",
+    "color": null,
+    "slot": "sub/2",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361838/sub/jpgoods_361838_sub19_3x4.jpg",
+    "models": [],
+    "sha256": "c90f018498c856380aa05c6617e00bb3e4e7714b6ec9c8d588d6b2ad05f99a1b",
+    "file": "shortlist/c90f018498c856380aa05c6617e00bb3e4e7714b6ec9c8d588d6b2ad05f99a1b.jpg",
+    "reasons": [
+      "hair"
+    ]
+  },
+  {
     "product": "E361876-000",
     "group": "00",
     "name": "ヘビーウェイトスウェットプルオーバー 横地広海知 2",
@@ -2495,6 +2562,21 @@
     "models": [],
     "sha256": "6ef47048919b3fa89b306e03eabc84e941ad0cd402916584bc2335140ba1765f",
     "file": "shortlist/6ef47048919b3fa89b306e03eabc84e941ad0cd402916584bc2335140ba1765f.jpg",
+    "reasons": [
+      "hair"
+    ]
+  },
+  {
+    "product": "E362980-000",
+    "group": "00",
+    "name": "オックスフォードボクシーシャツ",
+    "page": "https://www.gu-global.com/jp/ja/products/E362980-000/00",
+    "color": null,
+    "slot": "sub/3",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362980/sub/jpgoods_362980_sub19_3x4.jpg",
+    "models": [],
+    "sha256": "7f6ca79cd6ac5b322dba73b88f413d97c8ef4ff09ca925a36838493ed332ecc2",
+    "file": "shortlist/7f6ca79cd6ac5b322dba73b88f413d97c8ef4ff09ca925a36838493ed332ecc2.jpg",
     "reasons": [
       "hair"
     ]
@@ -4572,6 +4654,23 @@
     ],
     "sha256": "958f601e34c09b95558d3f19d6b79ec830cd64294a58366ec8e56337ea0ec323",
     "file": "shortlist/958f601e34c09b95558d3f19d6b79ec830cd64294a58366ec8e56337ea0ec323.jpg",
+    "reasons": [
+      "hair"
+    ]
+  },
+  {
+    "product": "E362413-000",
+    "group": "00",
+    "name": "ファインゲージニットスキッパーポロシャツ",
+    "page": "https://www.gu-global.com/jp/ja/products/E362413-000/00?colorDisplayCode=06",
+    "color": "06",
+    "slot": "sub/1",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362413/sub/jpgoods_362413_sub10_3x4.jpg",
+    "models": [
+      "1639"
+    ],
+    "sha256": "e9c7f5885af90b5750d3fa8710b11abfe13176ad8605923a06766404eb1b8246",
+    "file": "shortlist/e9c7f5885af90b5750d3fa8710b11abfe13176ad8605923a06766404eb1b8246.jpg",
     "reasons": [
       "hair"
     ]

@@ -1,6 +1,34 @@
 {
-  "checked": "2026-12-20T09:32:56+09:00",
+  "checked": "2026-12-21T09:02:41+09:00",
   "photos": [
+    {
+      "product": "E361889-000",
+      "group": "00",
+      "name": "コットンコンパクトT",
+      "page": "https://www.gu-global.com/jp/ja/products/E361889-000/00?colorDisplayCode=43",
+      "color": "43",
+      "slot": "main/43",
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361889/item/jpgoods_43_361889_3x4.jpg",
+      "models": [
+        "1642"
+      ],
+      "sha256": "c25950a2f98f779743d3c855481606c23badd14d67afe2d3f9828a09b913a672",
+      "file": "photos/c25950a2f98f779743d3c855481606c23badd14d67afe2d3f9828a09b913a672.jpg"
+    },
+    {
+      "product": "E363240-000",
+      "group": "00",
+      "name": "ヘビーウェイトクルーネックT(長袖)",
+      "page": "https://www.gu-global.com/jp/ja/products/E363240-000/00?colorDisplayCode=00",
+      "color": "00",
+      "slot": "main/00",
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363240/item/jpgoods_00_363240_3x4.jpg",
+      "models": [
+        "1642"
+      ],
+      "sha256": "7469c5026dd325b6918d7f25b3122ff710e37535536f1960b08ed8fac79a62c0",
+      "file": "photos/7469c5026dd325b6918d7f25b3122ff710e37535536f1960b08ed8fac79a62c0.jpg"
+    },
     {
       "product": "E363176-000",
       "group": "00",
@@ -314,34 +342,6 @@
       "group": "00",
       "name": "3Dバレルジーンズ",
       "page": "https://www.gu-global.com/jp/ja/products/E361123-000/00?colorDisplayCode=08",
-      "color": "08",
-      "slot": "main/08",
-      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361123/item/jpgoods_08_361123_3x4.jpg",
-      "models": [
-        "1642"
-      ],
-      "sha256": "8dd03a59e910a99f7c31c14c29b36706ff57cc112bc341e054a404a854cb3349",
-      "file": "photos/8dd03a59e910a99f7c31c14c29b36706ff57cc112bc341e054a404a854cb3349.jpg"
-    },
-    {
-      "product": "E361123-000",
-      "group": "01",
-      "name": "3Dバレルジーンズ",
-      "page": "https://www.gu-global.com/jp/ja/products/E361123-000/01?colorDisplayCode=65",
-      "color": "65",
-      "slot": "main/65",
-      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361123/item/jpgoods_65_361123_3x4.jpg",
-      "models": [
-        "1642"
-      ],
-      "sha256": "e841304ef140418a641d58dc7b0e1706087f9785cce4b41fe640b02812fafb02",
-      "file": "photos/e841304ef140418a641d58dc7b0e1706087f9785cce4b41fe640b02812fafb02.jpg"
-    },
-    {
-      "product": "E361123-000",
-      "group": "01",
-      "name": "3Dバレルジーンズ",
-      "page": "https://www.gu-global.com/jp/ja/products/E361123-000/01?colorDisplayCode=08",
       "color": "08",
       "slot": "main/08",
       "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361123/item/jpgoods_08_361123_3x4.jpg",
