@@ -32,7 +32,7 @@ def reason_label(x):
     label='・'.join(labels[r] for r in x.get('reasons',['hair']))
     return ('優先 · ' if x.get('priority') else '') + label + ('（GU別ID）' if x.get('models') and TARGET not in x['models'] else '')
 
-def gallery(rows, title, note, file):
+def gallery(rows, title, note, file, market='jp'):
     grouped=defaultdict(list)
     for x in rows:grouped[x['sha256']].append(x)
     cards=[]
@@ -54,8 +54,8 @@ def gallery(rows, title, note, file):
         cards.append(f'<article{attr}><a href="{src}"><img loading="lazy" src="{src}" alt="{name}"></a><h2>{name}</h2>'+ '<br>'.join(dict.fromkeys(links))+'</article>')
     out='''<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <style>body{max-width:1450px;margin:4vw auto;padding:0 4vw;background:#faf9f6;color:#182321;font:15px/1.6 system-ui}h1{letter-spacing:-.02em;line-height:1.3}h2{font-size:16px;margin:.6em 0 .25em}section{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,255px),1fr));gap:32px 18px}img{width:100%;aspect-ratio:3/4;object-fit:contain;background:#efefed}a{color:#285450;font-size:13px}header{margin-bottom:32px}small{letter-spacing:.15em}</style>'''
-    out+=f'<title>{esc(title)}</title><header><small>GU JAPAN　 /　 {now()[:10]}</small><h1>{esc(title)}</h1><b>{len(grouped)}枚　·　{len(set(x["product"] for x in rows))}商品番号</b><p>{esc(note)}</p><a href="index.html">モデルID一致</a>　<a href="shortlist.html">顔・髪型の候補</a></header><section>'+''.join(cards)+'</section></html>'
-    if file == DEST/'shortlist.html':
+    out+=f'<title>{esc(title)}</title><header><small>GU {"US" if market == "us" else "JAPAN"}　 /　 {now()[:10]}</small><h1>{esc(title)}</h1><b>{len(grouped)}枚　·　{len(set(x["product"] for x in rows))}商品番号</b><p>{esc(note)}</p><a href="index.html">モデルID一致</a>　<a href="shortlist.html">追加候補</a></header><section>'+''.join(cards)+'</section></html>'
+    if file.name == 'shortlist.html':
         filters='''<style>button{font:inherit;cursor:pointer;background:white;color:#285450;padding:.4em .8em;border:1px solid #285450;border-radius:6px;margin:4px}button[aria-pressed=true]{background:#285450;color:white}</style>
         <nav aria-label="候補の絞り込み"><button data-show="all" aria-pressed="true">すべて</button>
         <button data-show="priority">優先</button><button data-show="face">顔のみ</button><button data-show="hair">髪型のみ</button>
@@ -78,15 +78,17 @@ def gallery(rows, title, note, file):
         });
         </script>'''
         out=out.replace('</header>',filters+'</header>')
-    if not (DEST/'shortlist.json').exists() and file == DEST/'index.html':
-        out=out.replace('<a href="shortlist.html">顔・髪型の候補</a>', '')
+    if not (file.parent/'shortlist.json').exists() and file.name == 'index.html':
+        out=out.replace('<a href="shortlist.html">追加候補</a>', '')
     tmp=file.with_suffix('.tmp');tmp.write_text(out);tmp.replace(file)
 
-def render_main(rows):
-    gallery(rows,'モデルID 1642 の掲載写真','商品番号を押すと写真の色を選択できるGUのページが開きます。写真を押すと保存した原寸画像が開きます。',DEST/'index.html')
+def render_main(rows,market='jp',dest=None):
+    if dest is None:dest=DEST
+    gallery(rows,'モデルID 1642 の掲載写真','商品番号を押すと写真の色を選択できるGUのページが開きます。写真を押すと保存した原寸画像が開きます。',dest/'index.html',market)
 
-def archive(work,counts,keys,errors,run):
-    links=ProductLinks()
+def archive(work,counts,keys,errors,run,links=None,market='jp',dest=None):
+    if dest is None:dest=DEST
+    if links is None:links=ProductLinks()
     matches=[];known=set();untagged=defaultdict(list);details={}
     for k in keys:
         if k in errors:continue
@@ -99,7 +101,7 @@ def archive(work,counts,keys,errors,run):
     if not matches:raise ValueError('No matches found. Check the API schema before replacing the baseline.')
     for url in known:matches.extend(untagged.get(url,[]))
     fetch=Fetcher();fetch.deadline=time.monotonic()+3600
-    photos=DEST/'photos';photos.mkdir(parents=True,exist_ok=True)
+    photos=dest/'photos';photos.mkdir(parents=True,exist_ok=True)
     def download(url):
         tmp=work/(hashlib.sha256(url.encode()).hexdigest()+'.jpg')
         try:
@@ -114,7 +116,7 @@ def archive(work,counts,keys,errors,run):
         downloads=dict(zip(sorted(known),pool.map(download,sorted(known))))
     failed={url:v['error'] for url,v in downloads.items() if 'error' in v}
     rows=[dict(x,**downloads[x['url']]) for x in matches if x['url'] not in failed]
-    old=read_json(DEST/'baseline.json',{})
+    old=read_json(dest/'baseline.json',{})
     if not errors and not failed:
         # A prior target may still be public after leaving the regular listing.
         needed={(x['product'],x['color']) for x in rows if not links.resolve(x)}
@@ -131,9 +133,9 @@ def archive(work,counts,keys,errors,run):
     write_json(run/'sources.json',details);write_json(run/'catalog.json',dict(counts=counts,keys=keys))
     write_json(run/'manifest.json',rows)
     if complete:
-        render_main(rows)
-        write_json(DEST/'baseline.json',dict(checked=result['checked'],photos=rows))
-    write_json(DEST/'last.json',result)
+        render_main(rows,market,dest)
+        write_json(dest/'baseline.json',dict(checked=result['checked'],photos=rows))
+    write_json(dest/'last.json',result)
     print(json.dumps(result,ensure_ascii=False)[:1800],flush=True)
     return result
 

@@ -1,7 +1,7 @@
-name: GU Japan daily photo backup
+name: GU Japan and US daily photo backup
 on:
   schedule:
-    - cron: '30 0 * * *' # 09:30 JST
+    - cron: '30 0 * * *' # 09:30 JST, full face review on Sunday
   workflow_dispatch:
 
 permissions:
@@ -13,10 +13,19 @@ concurrency:
 jobs:
   archive:
     if: github.event.repository.private && github.ref == 'refs/heads/main'
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - market: jp
+            branch: gu-actions-archive
+          - market: us
+            branch: gu-actions-archive-us
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 300
     env:
-      BRANCH: gu-actions-archive
+      MARKET: ${{ matrix.market }}
+      BRANCH: ${{ matrix.branch }}
       ARCHIVE: ${{ github.workspace }}/gu-backup
     steps:
       - uses: actions/checkout@v4
@@ -24,6 +33,7 @@ jobs:
           persist-credentials: false
           sparse-checkout: |
             monitoring
+            GU_商品写真/指定色のメイン写真
       - name: Load independent backup history
         env:
           GH_TOKEN: ${{ github.token }}
@@ -38,44 +48,64 @@ jobs:
             git fetch --depth=1 origin "$BRANCH"
             git checkout -q -B "$BRANCH" FETCH_HEAD
             test -s baseline.json
-          else
-            cp "$GITHUB_WORKSPACE/monitoring/model-1642/baseline.json" .
           fi
-      - name: Check every product and verify model 1642 originals
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Prepare local OpenCV comparison on the runner
+        continue-on-error: true
         working-directory: monitoring
         run: |
-          python3 -u - <<'PY'
-          import hashlib, os, sys
-          from pathlib import Path
-          import gu_models as gu
-          gu.DEST = Path(os.environ['ARCHIVE'])
-          sys.argv = ['gu_models.py', '--matched-only']
-          code = gu.main()
-          result = gu.read_json(gu.DEST/'last.json')
-          if code or not result['complete'] or result['listed'] != result['checked_details']:
-              raise SystemExit('Incomplete scan. Previous archive preserved.')
-          rows = gu.read_json(gu.DEST/'baseline.json')['photos']
-          for row in rows:
-              if hashlib.sha256((gu.DEST/row['file']).read_bytes()).hexdigest() != row['sha256']:
-                  raise SystemExit('Photo checksum mismatch')
-          page = gu.DEST/'index.html'
-          page.write_text(page.read_text().replace('<a href="shortlist.html">坊主・短髪の候補</a>', ''))
-          diff = result['changes']
-          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as out:
-              print(f"### GU Japan · {result['checked']}", file=out)
-              print(f"全{result['checked_details']}件を確認。モデルID 1642 は{result['products']}商品、重複を除き{result['unique_photos']}枚。", file=out)
-              print(f"掲載追加 {diff['added']} 件、画像変更 {diff['changed']} 件、今回の掲載なし {diff['absent']} 件。", file=out)
-          PY
-      - name: Save verified files on the archive branch only
+          set -euo pipefail
+          python -m pip install opencv-python-headless==4.12.0.88 numpy==2.2.6
+          mkdir -p .gu-cache
+          for model in face_detection_yunet/face_detection_yunet_2023mar.onnx face_recognition_sface/face_recognition_sface_2021dec.onnx; do
+            curl -fsSL --retry 2 --max-time 120 "https://media.githubusercontent.com/media/opencv/opencv_zoo/main/models/$model" -o ".gu-cache/${model##*/}"
+          done
+          # Compare checks both model digests before loading them.
+          # If setup fails, gu_daily still archives ID matches and reports the failure.
+      - name: Archive ID matches and check additional images
+        id: scan
+        working-directory: monitoring
+        run: |
+          touch "$RUNNER_TEMP/monitor-start"
+          python -u gu_daily.py "$MARKET" --archive "$ARCHIVE"
+      - name: Save verified archive and report partial failures
+        if: always() && !cancelled() && steps.scan.outcome != 'skipped'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           cd "$ARCHIVE"
+          python - <<'PY'
+          import hashlib, json, os
+          from pathlib import Path
+          def read(path):
+              return json.loads(Path(path).read_text())
+          started = Path(os.environ['RUNNER_TEMP'], 'monitor-start').stat().st_mtime_ns
+          fresh = [p for p in Path('runs').glob('*/monitor.json') if p.stat().st_mtime_ns >= started]
+          if len(fresh) != 1:
+              raise SystemExit('Missing current run report')
+          summary = read(fresh[0])
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as out:
+              print(f"### GU {summary['market'].upper()} · {summary['date']} · {summary['scope']}", file=out)
+              print(f"ID一致 {summary.get('photos', '未完了')} 枚、顔照合 {summary.get('checked', 0)}/{summary.get('total', '未確認')} 枚、新規候補 {summary.get('new_candidates', '未確認')} 枚", file=out)
+          if not summary['id_complete']:
+              raise SystemExit('Incomplete ID archive. Previous backup preserved.')
+          rows = read('baseline.json')['photos']
+          if Path('shortlist.json').exists():
+              rows += read('shortlist.json')
+          for row in rows:
+              if hashlib.sha256(Path(row['file']).read_bytes()).hexdigest() != row['sha256']:
+                  raise SystemExit('Photo checksum mismatch')
+          PY
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add -- baseline.json last.json index.html photos runs
+          if [[ -s shortlist.json ]]; then
+            git add -- shortlist.json shortlist.html shortlist
+          fi
           if ! git diff --cached --quiet; then
-            git commit -qm "GU Japan model 1642 backup · $(TZ=Asia/Tokyo date +%F)"
+            git commit -qm "GU $MARKET model 1642 backup · $(TZ=Asia/Tokyo date +%F)"
             git push origin "HEAD:refs/heads/$BRANCH"
           fi

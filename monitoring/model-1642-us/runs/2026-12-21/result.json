@@ -1,0 +1,23 @@
+{
+  "checked": "2026-12-21T22:21:12+09:00",
+  "categories": {
+    "sitemap": 2595,
+    "redirects": 133
+  },
+  "listed": 2463,
+  "checked_details": 2463,
+  "detail_errors": {},
+  "image_errors": {},
+  "complete": true,
+  "products": 12,
+  "pages": 13,
+  "unique_photos": 16,
+  "placements": 17,
+  "initial": true,
+  "run": "/Users/hitodekai/Desktop/photo/monitoring/model-1642-us/runs/2026-12-21",
+  "changes": {
+    "added": 17,
+    "changed": 0,
+    "absent": 0
+  }
+}

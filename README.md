@@ -2,7 +2,9 @@
 
 **[モデルID一致 23枚](#モデルid一致)**　·　**[顔・髪型の候補（未確認）](monitoring/model-1642/shortlist/README.md)**　·　[11月の写真 135枚](GU_商品写真/README.md)　·　[画面保存 26枚](GU_商品写真/スクリーンショット_2026-11-27/README.md)
 
-[毎朝のクラウド保存先](https://github.com/wasanemon/gu-modeling-archive/tree/gu-actions-archive/photos)　·　[実行履歴](https://github.com/wasanemon/gu-modeling-archive/actions/workflows/gu-backup.yml)　·　[全体をZIPで保存](https://github.com/wasanemon/gu-modeling-archive/archive/refs/heads/main.zip)
+[日本版のクラウド保存先](https://github.com/wasanemon/gu-modeling-archive/tree/gu-actions-archive/photos)　·　[実行履歴](https://github.com/wasanemon/gu-modeling-archive/actions/workflows/gu-backup.yml)　·　[全体をZIPで保存](https://github.com/wasanemon/gu-modeling-archive/archive/refs/heads/main.zip)
+
+**米国版**　[原寸写真](monitoring/model-1642-us/photos)　·　[追加候補](monitoring/model-1642-us/shortlist/README.md)　·　[日米の確認方法](monitoring/README.md)
 
 ## モデルID一致
 

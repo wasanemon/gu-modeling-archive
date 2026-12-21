@@ -10,8 +10,8 @@ KEY = re.compile(r"(E[0-9]{6}-[0-9]{3})/([0-9]{2})")
 
 
 def page_key(page):
-    if page and page.startswith(BASE):
-        match = KEY.fullmatch(page[len(BASE) :].split("?")[0])
+    if page and page.startswith((BASE, "https://www.gu-global.com/us/en/products/")):
+        match = KEY.fullmatch(page.split("/products/", 1)[1].split("?")[0])
         if match:
             return match.groups()
 

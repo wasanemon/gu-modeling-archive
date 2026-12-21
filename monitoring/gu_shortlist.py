@@ -42,19 +42,20 @@ def merge(rows, additions, reason):
         row['reasons']=sorted(set(row.get('reasons',['hair']))|{reason})
     return list(existing.values())
 
-def render(rows):
-    tagged={x['product'] for x in read_json(DEST/'baseline.json')['photos']}
+def render(rows,root=DEST,market='jp'):
+    tagged={x['product'] for x in read_json(root/'baseline.json')['photos']}
     def order(x):
         reasons=x.get('reasons',['hair'])
         return (not x.get('priority',False),'face' not in reasons,bool(x['models']),'hair' not in reasons,x['product'] not in tagged,x['product'],x['url'])
     rows.sort(key=order)
-    gallery(rows,'顔・髪型の確認候補','顔の類似または坊主・短髪で選んだ写真と関連カットです。「優先」は原寸写真を使った再確認で比較元の3枚以上と強い類似があった候補です。「GU別ID」は公式データに別のモデルIDがある写真です。本人かどうかは未確認です。',DEST/'shortlist.html')
-    write_json(DEST/'shortlist.json',rows)
+    gallery(rows,'追加候補','顔の類似で選んだ候補です。以前に髪型で選んだ写真や関連カットも残しています。「優先」は原寸写真を使った再確認で比較元の3枚以上と強い類似があった候補です。「GU別ID」は公式データに別のモデルIDがある写真です。本人かどうかは未確認です。',root/'shortlist.html',market)
+    write_json(root/'shortlist.json',rows)
     cards={}
     for row in rows:
         cards.setdefault(row['sha256'],row)
-    md=['# 顔・髪型の確認候補','', '[掲載写真に戻る](../../../README.md)','',
-        f'保存済み {len(cards)} 枚。顔の類似または髪型で選んだ未確認の候補です。「優先」は比較元3枚以上と強く似た候補です。「GU別ID」は別のモデルIDが付いた写真です。関連カットも含みます。','',
+    back='../../../README.md' if root.parent==DEST.parent else '../index.html'
+    md=['# 追加候補','', f'[掲載写真に戻る]({back})','',
+        f'保存済み {len(cards)} 枚。顔の類似で選んだ候補と過去の保存分です。「優先」は比較元3枚以上と強く似た候補です。「GU別ID」は別のモデルIDが付いた写真です。関連カットも含みます。','',
         '| 写真 | 写真 | 写真 |','| :---: | :---: | :---: |']
     cells=[]
     for x in cards.values():
@@ -66,11 +67,11 @@ def render(rows):
         cells.append(f'<a href="{src}"><img src="{src}" width="230" alt="{name}"></a><br>**{label}**<br>{name}<br>{link}')
     for i in range(0,len(cells),3):
         md.append('| '+' | '.join((cells[i:i+3]+['',''])[:3])+' |')
-    (DEST/'shortlist'/'README.md').write_text('\n'.join(md)+'\n')
+    (root/'shortlist'/'README.md').write_text('\n'.join(md)+'\n')
 
-def save_candidates(work,picked,reason):
-    folder=DEST/'shortlist';folder.mkdir(exist_ok=True)
-    rows=read_json(DEST/'shortlist.json',[])
+def save_candidates(work,picked,reason,*,root=DEST,market='jp',links=None,engine=None):
+    folder=root/'shortlist';folder.mkdir(exist_ok=True)
+    rows=read_json(root/'shortlist.json',[])
     data=[]
     for f in sorted((work/'details').glob('*.json')):
         for x in entries(read_json(f)):
@@ -83,7 +84,7 @@ def save_candidates(work,picked,reason):
         digest=save_image(fetch,u,tmp)
         dest=folder/(digest+'.jpg')
         tmp.replace(dest)
-        return digest,str(dest.relative_to(DEST))
+        return digest,str(dest.relative_to(root))
     errors={}
     with ThreadPoolExecutor(max_workers=3) as pool:
         futures={u:pool.submit(download,u) for u in sorted(picked)}
@@ -94,11 +95,15 @@ def save_candidates(work,picked,reason):
                 errors[u]=str(exc)
     additions=[dict(x,sha256=saved[x['url']][0],file=saved[x['url']][1]) for x in data if x['url'] in saved]
     result=merge(rows,additions,reason)
-    links=ProductLinks.load(work)
+    if links is None:links=ProductLinks.load(work)
     if not errors and read_json(work/'errors.json')=={}:
         links.check_previous(work,result)
     links.apply(result)
-    render(result)
+    if engine is not None:
+        priority={v[0]: engine.priority(root/v[1]) for v in saved.values()}
+        for row in result:
+            if row['sha256'] in priority:row['priority']=priority[row['sha256']]
+    render(result,root,market)
     write_json(work/(reason+'-errors.json'),errors)
     if errors:
         raise RuntimeError(f'{len(errors)} {reason} downloads failed. Retry before advancing review.')
