@@ -1,5 +1,9 @@
 # GU 掲載写真アーカイブ
 
+**[このページの写真を一括ダウンロード（ZIP）](https://github.com/wasanemon/gu-modeling-archive/releases/download/readme-photos/GU-README-photos.zip)**
+
+日本版・米国版の原寸写真を掲載順にまとめました。両方に載っている同じ写真は1枚だけ収録しています。
+
 **[日本版の写真一覧](#モデルid一致)**　·　**[米国版の写真一覧](#米国版の掲載写真)**　·　**[cygnusの日米写真一覧](https://github.com/wasanemon/gu-modeling-archive/tree/gu-cygnus-archive#readme)**
 
 ## 保存先別に見る
@@ -14,7 +18,7 @@
 
 ## モデルID一致
 
-日本版 · 2026年12月21日保存分 · モデルID 1642 · 17商品 · 23枚
+日本版 · 2026年12月22日保存分 · モデルID 1642 · 19商品 · 25枚
 
 **写真を押すと保存した原寸画像、商品番号を押すと写真の色を選択したGUの商品ページ**が開きます。商品ページがなくなっても保存画像は見られます。
 
@@ -27,7 +31,8 @@
 | <a href="monitoring/model-1642/photos/4bda2f2f077d2d359a3887a85e838952e8ad187a0d048802ce5e4d63111fc204.jpg"><img src="monitoring/model-1642/photos/4bda2f2f077d2d359a3887a85e838952e8ad187a0d048802ce5e4d63111fc204.jpg" width="230" alt="360705 スウェットラウンジセット(長袖＆ロングパンツ) 色 09"></a><br>**スウェットラウンジセット(長袖＆ロングパンツ)**<br>[360705 · 色 09](https://www.gu-global.com/jp/ja/products/E360705-000/00?colorDisplayCode=09) · メイン | <a href="monitoring/model-1642/photos/4539096013df3eeeff873011af1915f7cacc53ac57abc4c6dd0dfd9e877c0917.jpg"><img src="monitoring/model-1642/photos/4539096013df3eeeff873011af1915f7cacc53ac57abc4c6dd0dfd9e877c0917.jpg" width="230" alt="360408 ファインゲージニットVネックカーディガン 色 06"></a><br>**ファインゲージニットVネックカーディガン**<br>[360408 · 色 06](https://www.gu-global.com/jp/ja/products/E360408-000/00?colorDisplayCode=06) · メイン | <a href="monitoring/model-1642/photos/1ad750733a953f0e65e758d161102c6a6edc4739c8e9baa495311dd6e131f07b.jpg"><img src="monitoring/model-1642/photos/1ad750733a953f0e65e758d161102c6a6edc4739c8e9baa495311dd6e131f07b.jpg" width="230" alt="360420 ワイドカーゴパンツ 色 69"></a><br>**ワイドカーゴパンツ**<br>[360420 · 色 69](https://www.gu-global.com/jp/ja/products/E360420-000/01?colorDisplayCode=69) · メイン |
 | <a href="monitoring/model-1642/photos/db76655eb6a78afec5e27e13c7bd32303b86d484a1026bc902fe41085a8e0efd.jpg"><img src="monitoring/model-1642/photos/db76655eb6a78afec5e27e13c7bd32303b86d484a1026bc902fe41085a8e0efd.jpg" width="230" alt="363174 ファインゲージニットボーダースキッパーポロシャツ 色 54"></a><br>**ファインゲージニットボーダースキッパーポロシャツ**<br>[363174 · 色 54](https://www.gu-global.com/jp/ja/products/E363174-000/00?colorDisplayCode=54) · メイン | <a href="monitoring/model-1642/photos/be06ac19d1286992840bbce5295b49a43bf1ac5ac156203466d7a7337ed4fd9b.jpg"><img src="monitoring/model-1642/photos/be06ac19d1286992840bbce5295b49a43bf1ac5ac156203466d7a7337ed4fd9b.jpg" width="230" alt="363500 ヘビーウェイトスウェットショーツ(バイカラー) 色 69"></a><br>**ヘビーウェイトスウェットショーツ(バイカラー)**<br>[363500 · 色 69](https://www.gu-global.com/jp/ja/products/E363500-000/00?colorDisplayCode=69) · メイン | <a href="monitoring/model-1642/photos/2f59637a993cc6f8788adfc84a3cb2f781ca5b5a972ce54f77ccfa5da4fd16d5.jpg"><img src="monitoring/model-1642/photos/2f59637a993cc6f8788adfc84a3cb2f781ca5b5a972ce54f77ccfa5da4fd16d5.jpg" width="230" alt="361863 イージーケアブロードシャツ(チェック) 色 68"></a><br>**イージーケアブロードシャツ(チェック)**<br>[361863 · 色 68](https://www.gu-global.com/jp/ja/products/E361863-000/00?colorDisplayCode=68) · メイン |
 | <a href="monitoring/model-1642/photos/cb2e2757214c847552127aede03337469a1e6715dfbaf0a9174c6d92fc0256d6.jpg"><img src="monitoring/model-1642/photos/cb2e2757214c847552127aede03337469a1e6715dfbaf0a9174c6d92fc0256d6.jpg" width="230" alt="361863 イージーケアブロードシャツ(チェック) 色 68"></a><br>**イージーケアブロードシャツ(チェック)**<br>[361863 · 色 68](https://www.gu-global.com/jp/ja/products/E361863-000/00?colorDisplayCode=68) · 追加 | <a href="monitoring/model-1642/photos/ca3faf6cd5d72a7d98615db009e266eaa4e99f8e528ea27f673fa3a8d55ee501.jpg"><img src="monitoring/model-1642/photos/ca3faf6cd5d72a7d98615db009e266eaa4e99f8e528ea27f673fa3a8d55ee501.jpg" width="230" alt="360697 イージーケアブロードシャツ(レギュラーフィット) 色 09"></a><br>**イージーケアブロードシャツ(レギュラーフィット)**<br>[360697 · 色 09](https://www.gu-global.com/jp/ja/products/E360697-000/00?colorDisplayCode=09) · メイン | <a href="monitoring/model-1642/photos/4c18decd56f2c4810acb87c9d65206841d031bb488f577809ce7f31a8a90fd94.jpg"><img src="monitoring/model-1642/photos/4c18decd56f2c4810acb87c9d65206841d031bb488f577809ce7f31a8a90fd94.jpg" width="230" alt="361353 スリムジーンズ 色 07"></a><br>**スリムジーンズ**<br>[361353 · 色 07](https://www.gu-global.com/jp/ja/products/E361353-000/00?colorDisplayCode=07) · メイン |
-| <a href="monitoring/model-1642/photos/e841304ef140418a641d58dc7b0e1706087f9785cce4b41fe640b02812fafb02.jpg"><img src="monitoring/model-1642/photos/e841304ef140418a641d58dc7b0e1706087f9785cce4b41fe640b02812fafb02.jpg" width="230" alt="361123 3Dバレルジーンズ 色 65"></a><br>**3Dバレルジーンズ**<br>[361123 · 色 65](https://www.gu-global.com/jp/ja/products/E361123-000/00?colorDisplayCode=65) · メイン | <a href="monitoring/model-1642/photos/8dd03a59e910a99f7c31c14c29b36706ff57cc112bc341e054a404a854cb3349.jpg"><img src="monitoring/model-1642/photos/8dd03a59e910a99f7c31c14c29b36706ff57cc112bc341e054a404a854cb3349.jpg" width="230" alt="361123 3Dバレルジーンズ 色 08"></a><br>**3Dバレルジーンズ**<br>[361123 · 色 08](https://www.gu-global.com/jp/ja/products/E361123-000/00?colorDisplayCode=08) · メイン |  |
+| <a href="monitoring/model-1642/photos/e841304ef140418a641d58dc7b0e1706087f9785cce4b41fe640b02812fafb02.jpg"><img src="monitoring/model-1642/photos/e841304ef140418a641d58dc7b0e1706087f9785cce4b41fe640b02812fafb02.jpg" width="230" alt="361123 3Dバレルジーンズ 色 65"></a><br>**3Dバレルジーンズ**<br>[361123 · 色 65](https://www.gu-global.com/jp/ja/products/E361123-000/00?colorDisplayCode=65) · メイン | <a href="monitoring/model-1642/photos/8dd03a59e910a99f7c31c14c29b36706ff57cc112bc341e054a404a854cb3349.jpg"><img src="monitoring/model-1642/photos/8dd03a59e910a99f7c31c14c29b36706ff57cc112bc341e054a404a854cb3349.jpg" width="230" alt="361123 3Dバレルジーンズ 色 08"></a><br>**3Dバレルジーンズ**<br>[361123 · 色 08](https://www.gu-global.com/jp/ja/products/E361123-000/00?colorDisplayCode=08) · メイン | <a href="monitoring/model-1642/photos/33934486c656b20fb9f7e66788d4f19f03b1c9d056bb8f8c2f13ce050eb51a20.jpg"><img src="monitoring/model-1642/photos/33934486c656b20fb9f7e66788d4f19f03b1c9d056bb8f8c2f13ce050eb51a20.jpg" width="230" alt="361525 コットンボクシーT(長袖) 色 09"></a><br>**コットンボクシーT(長袖)**<br>[361525 · 色 09](https://www.gu-global.com/jp/ja/products/E361525-000/00?colorDisplayCode=09) · メイン |
+| <a href="monitoring/model-1642/photos/cd2f0d7b391873399fc87be09a3cbe8ca432db7e49b4fe502979a270a48bd3c9.jpg"><img src="monitoring/model-1642/photos/cd2f0d7b391873399fc87be09a3cbe8ca432db7e49b4fe502979a270a48bd3c9.jpg" width="230" alt="361573 ウォッシュドコットンボクシーT(長袖) 色 62"></a><br>**ウォッシュドコットンボクシーT(長袖)**<br>[361573 · 色 62](https://www.gu-global.com/jp/ja/products/E361573-000/00?colorDisplayCode=62) · メイン |  |  |
 
 ### モデルIDの記載がない写真
 
@@ -56,7 +61,7 @@
 
 ## オフラインで見る
 
-ZIPを展開して `monitoring/model-1642/index.html` を開くと、写真一覧から未確認の候補にも移動できます。米国版は `monitoring/model-1642-us/index.html`、11月の保存分は `GU_商品写真/index.html` から開けます。
+[リポジトリ全体のZIP](https://github.com/wasanemon/gu-modeling-archive/archive/refs/heads/main.zip)を展開して `monitoring/model-1642/index.html` を開くと、写真一覧から未確認の候補にも移動できます。米国版は `monitoring/model-1642-us/index.html`、11月の保存分は `GU_商品写真/index.html` から開けます。
 
 [監視と保存方法](monitoring/README.md)　·　[11月の保存記録](GU_商品写真/README.md)
 
