@@ -12,7 +12,7 @@ concurrency:
 
 jobs:
   archive:
-    if: github.event.repository.private && github.ref == 'refs/heads/main'
+    if: github.repository_id == '1471314811' && github.repository == 'wasanemon/gu-modeling-archive' && github.ref == 'refs/heads/main'
     strategy:
       fail-fast: false
       matrix:

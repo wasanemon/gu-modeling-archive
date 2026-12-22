@@ -128,7 +128,7 @@ def archive(work,counts,keys,errors,run,links=None,market='jp',dest=None):
     result=dict(checked=now(),categories=counts,listed=len(keys),checked_details=len(keys)-len(errors),
                 detail_errors=errors,image_errors=failed,complete=complete,
                 products=len({x['product'] for x in rows}),pages=len(details),unique_photos=len({x['sha256'] for x in rows}),
-                placements=len(rows),initial=not old,run=str(run),changes={k:len(v) for k,v in changes.items()})
+                placements=len(rows),initial=not old,run=str(run.relative_to(dest)),changes={k:len(v) for k,v in changes.items()})
     write_json(run/'result.json',result);write_json(run/'diff.json',changes)
     write_json(run/'sources.json',details);write_json(run/'catalog.json',dict(counts=counts,keys=keys))
     write_json(run/'manifest.json',rows)

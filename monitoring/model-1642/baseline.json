@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-21T09:02:41+09:00",
+  "checked": "2026-12-22T09:01:27+09:00",
   "photos": [
     {
       "product": "E361889-000",
@@ -210,6 +210,34 @@
       ],
       "sha256": "4539096013df3eeeff873011af1915f7cacc53ac57abc4c6dd0dfd9e877c0917",
       "file": "photos/4539096013df3eeeff873011af1915f7cacc53ac57abc4c6dd0dfd9e877c0917.jpg"
+    },
+    {
+      "product": "E361573-000",
+      "group": "00",
+      "name": "ウォッシュドコットンボクシーT(長袖)",
+      "page": "https://www.gu-global.com/jp/ja/products/E361573-000/00?colorDisplayCode=62",
+      "color": "62",
+      "slot": "main/62",
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361573/item/jpgoods_62_361573_3x4.jpg",
+      "models": [
+        "1642"
+      ],
+      "sha256": "cd2f0d7b391873399fc87be09a3cbe8ca432db7e49b4fe502979a270a48bd3c9",
+      "file": "photos/cd2f0d7b391873399fc87be09a3cbe8ca432db7e49b4fe502979a270a48bd3c9.jpg"
+    },
+    {
+      "product": "E361525-000",
+      "group": "00",
+      "name": "コットンボクシーT(長袖)",
+      "page": "https://www.gu-global.com/jp/ja/products/E361525-000/00?colorDisplayCode=09",
+      "color": "09",
+      "slot": "main/09",
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361525/item/jpgoods_09_361525_3x4.jpg",
+      "models": [
+        "1642"
+      ],
+      "sha256": "33934486c656b20fb9f7e66788d4f19f03b1c9d056bb8f8c2f13ce050eb51a20",
+      "file": "photos/33934486c656b20fb9f7e66788d4f19f03b1c9d056bb8f8c2f13ce050eb51a20.jpg"
     },
     {
       "product": "E360420-000",
