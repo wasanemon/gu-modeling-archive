@@ -2,7 +2,7 @@
 
 [日本版](model-1642/index.html)　·　[日本版の追加候補](model-1642/shortlist/README.md)　·　[米国版](model-1642-us/index.html)　·　[米国版の追加候補](model-1642-us/shortlist/README.md)
 
-日本時間の毎朝9時にMac、9時30分に非公開リポジトリのGitHub Actionsで実行します。MacとActionsは独立しており、日米の結果も別々に保存します。日本はWOMEN、MEN、KIDS・TEENの全一覧と商品詳細、米国は公開商品サイトマップと商品ページの埋め込み情報を使います。米国の転送先は同じサイトの米国商品ページだけを確認します。特集・広告の再帰巡回は行いません。
+日本時間の毎朝9時にMac、9時30分に公開リポジトリ `wasanemon/gu-modeling-archive` のGitHub Actionsで実行します。MacとActionsは独立しており、日米の結果も別々に保存します。日本はWOMEN、MEN、KIDS・TEENの全一覧と商品詳細、米国は公開商品サイトマップと商品ページの埋め込み情報を使います。米国の転送先は同じサイトの米国商品ページだけを確認します。特集・広告の再帰巡回は行いません。
 
 ## 対象と判定
 
