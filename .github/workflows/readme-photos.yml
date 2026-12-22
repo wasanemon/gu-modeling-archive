@@ -1,0 +1,42 @@
+name: Update README photo download
+on:
+  push:
+    branches: [main]
+    paths:
+      - README.md
+      - monitoring/readme_photos.py
+      - .github/workflows/readme-photos.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: readme-photos
+
+jobs:
+  publish:
+    if: github.repository == 'wasanemon/gu-modeling-archive' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            monitoring/readme_photos.py
+            monitoring/model-1642/photos/
+            monitoring/model-1642/shortlist/
+            monitoring/model-1642-us/photos/
+            monitoring/model-1642-us/shortlist/
+            README.md
+          sparse-checkout-cone-mode: false
+      - run: python3 monitoring/readme_photos.py
+      - name: Replace the download only when photos change
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          file=GU-README-photos.zip
+          current=$(gh release view readme-photos --json assets --jq '.assets[] | select(.name == "GU-README-photos.zip") | .digest')
+          if [[ "$current" != "sha256:$(sha256sum "$file" | cut -d' ' -f1)" ]]; then
+            gh release upload readme-photos "$file" --clobber
+          fi
