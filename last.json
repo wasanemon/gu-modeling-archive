@@ -1,23 +1,23 @@
 {
-  "checked": "2026-12-21T15:03:48+09:00",
+  "checked": "2026-12-22T15:59:56+09:00",
   "categories": {
-    "WOMEN": 856,
-    "MEN": 516,
+    "WOMEN": 857,
+    "MEN": 521,
     "KIDS・TEEN": 186
   },
-  "listed": 1253,
-  "checked_details": 1253,
+  "listed": 1260,
+  "checked_details": 1260,
   "detail_errors": {},
   "image_errors": {},
   "complete": true,
   "products": 17,
-  "pages": 19,
+  "pages": 20,
   "unique_photos": 23,
-  "placements": 25,
+  "placements": 27,
   "initial": false,
-  "run": "/home/runner/work/gu-modeling-archive/gu-modeling-archive/gu-backup/runs/2026-12-21",
+  "run": "runs/2026-12-22",
   "changes": {
-    "added": 2,
+    "added": 4,
     "changed": 0,
     "absent": 2
   }
