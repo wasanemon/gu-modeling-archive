@@ -1,24 +1,24 @@
 {
-  "checked": "2026-12-21T09:02:41+09:00",
+  "checked": "2026-12-22T09:01:27+09:00",
   "categories": {
     "WOMEN": 854,
-    "MEN": 512,
-    "KIDS・TEEN": 187
+    "MEN": 520,
+    "KIDS・TEEN": 186
   },
-  "listed": 1252,
-  "checked_details": 1252,
+  "listed": 1257,
+  "checked_details": 1257,
   "detail_errors": {},
   "image_errors": {},
   "complete": true,
-  "products": 17,
-  "pages": 19,
-  "unique_photos": 23,
-  "placements": 25,
+  "products": 19,
+  "pages": 21,
+  "unique_photos": 25,
+  "placements": 27,
   "initial": false,
-  "run": "/Users/hitodekai/Desktop/photo/monitoring/model-1642/runs/2026-12-21",
+  "run": "runs/2026-12-22",
   "changes": {
     "added": 2,
     "changed": 0,
-    "absent": 2
+    "absent": 0
   }
 }
