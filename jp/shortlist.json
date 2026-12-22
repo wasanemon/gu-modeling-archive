@@ -406,6 +406,24 @@
     "priority": false
   },
   {
+    "product": "E352153-000",
+    "group": "00",
+    "name": "バレルレッグジーンズA(丈長め81.0cm)",
+    "page": null,
+    "color": "65",
+    "slot": "main/65",
+    "url": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/352153/item/goods_65_352153_3x4.jpg",
+    "models": [
+      "1393"
+    ],
+    "sha256": "5863c490f42c8cea2996e5150db49b4004e5a1eca29b46de123667692e1e6ed7",
+    "file": "shortlist/5863c490f42c8cea2996e5150db49b4004e5a1eca29b46de123667692e1e6ed7.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": false
+  },
+  {
     "product": "E356952-000",
     "group": "00",
     "name": "スリムフレアジーンズ(丈短め)",
