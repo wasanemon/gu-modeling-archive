@@ -32,7 +32,7 @@
 <a href="jp/photos/e841304ef140418a641d58dc7b0e1706087f9785cce4b41fe640b02812fafb02.jpg"><img src="jp/photos/e841304ef140418a641d58dc7b0e1706087f9785cce4b41fe640b02812fafb02.jpg" width="190" alt="E361123-000"></a>
 <a href="jp/photos/8dd03a59e910a99f7c31c14c29b36706ff57cc112bc341e054a404a854cb3349.jpg"><img src="jp/photos/8dd03a59e910a99f7c31c14c29b36706ff57cc112bc341e054a404a854cb3349.jpg" width="190" alt="E361123-000"></a>
 
-## 米国版　2026-12-21　16枚
+## 米国版　2026-12-23　15枚
 
 [保存写真](us/photos)　·　[実行記録](us/runs)　·　[追加候補](us/shortlist/README.md)
 
@@ -48,7 +48,6 @@
 <a href="us/photos/1b829d03f1a45725912382f565af30afbf794b95d315f9bd5bab4cafd782c59e.jpg"><img src="us/photos/1b829d03f1a45725912382f565af30afbf794b95d315f9bd5bab4cafd782c59e.jpg" width="190" alt="E362412-000"></a>
 <a href="us/photos/5435a6f181c8eac1abac27bbd697dffbaacef1cfe4a3f0cf9cc727f733bfdaa6.jpg"><img src="us/photos/5435a6f181c8eac1abac27bbd697dffbaacef1cfe4a3f0cf9cc727f733bfdaa6.jpg" width="190" alt="E362415-000"></a>
 <a href="us/photos/9659697f7084b25ce78905f21baefd9c86ae2a1d7fb94ba94100bc543106e323.jpg"><img src="us/photos/9659697f7084b25ce78905f21baefd9c86ae2a1d7fb94ba94100bc543106e323.jpg" width="190" alt="E362415-000"></a>
+<a href="us/photos/98c02f6ef868a19dd99b9b0adff9d4dd41a8939ecf53012df8deffcdb8822c0a.jpg"><img src="us/photos/98c02f6ef868a19dd99b9b0adff9d4dd41a8939ecf53012df8deffcdb8822c0a.jpg" width="190" alt="E362876-000"></a>
 <a href="us/photos/db76655eb6a78afec5e27e13c7bd32303b86d484a1026bc902fe41085a8e0efd.jpg"><img src="us/photos/db76655eb6a78afec5e27e13c7bd32303b86d484a1026bc902fe41085a8e0efd.jpg" width="190" alt="E363174-000"></a>
-<a href="us/photos/535a4dbe188b3f730708747c60138ba2d61c05548ae60b2d663f967a7305d180.jpg"><img src="us/photos/535a4dbe188b3f730708747c60138ba2d61c05548ae60b2d663f967a7305d180.jpg" width="190" alt="E363176-000"></a>
-<a href="us/photos/739e444653214c3ed0df21c0685de1aa0849b4bbaf028dcd1c1ec5c58175af32.jpg"><img src="us/photos/739e444653214c3ed0df21c0685de1aa0849b4bbaf028dcd1c1ec5c58175af32.jpg" width="190" alt="E363176-000"></a>
 <a href="us/photos/be06ac19d1286992840bbce5295b49a43bf1ac5ac156203466d7a7337ed4fd9b.jpg"><img src="us/photos/be06ac19d1286992840bbce5295b49a43bf1ac5ac156203466d7a7337ed4fd9b.jpg" width="190" alt="E363500-000"></a>
