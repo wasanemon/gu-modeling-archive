@@ -304,6 +304,38 @@
     "priority": false
   },
   {
+    "product": "E362448-000",
+    "group": "00",
+    "name": "GIRLS2ピースニットキャミソールT(半袖)",
+    "page": "https://www.gu-global.com/jp/ja/products/E362448-000/00",
+    "color": null,
+    "slot": "sub/1",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362448/sub/jpgoods_362448_sub18_3x4.jpg",
+    "models": [],
+    "sha256": "d7bd7f35bb96ee73f39f2e2c765b1711a3d0fd39fffd6e76cec6a44299a8b585",
+    "file": "shortlist/d7bd7f35bb96ee73f39f2e2c765b1711a3d0fd39fffd6e76cec6a44299a8b585.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": false
+  },
+  {
+    "product": "E362448-000",
+    "group": "00",
+    "name": "GIRLS2ピースニットキャミソールT(半袖)",
+    "page": "https://www.gu-global.com/jp/ja/products/E362448-000/00",
+    "color": null,
+    "slot": "sub/3",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362448/sub/jpgoods_362448_sub20_3x4.jpg",
+    "models": [],
+    "sha256": "b8b526c8d7e3570fd8934fa1834b19fc5b156eb44d11619f05f62150c1c594b7",
+    "file": "shortlist/b8b526c8d7e3570fd8934fa1834b19fc5b156eb44d11619f05f62150c1c594b7.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": false
+  },
+  {
     "product": "E362844-000",
     "group": "00",
     "name": "ウォッシャブルセミフレアパンツ(丈短め)",
@@ -320,6 +352,22 @@
     "priority": false
   },
   {
+    "product": "E362931-000",
+    "group": "00",
+    "name": "GIRLSワークバルーンブルゾン",
+    "page": "https://www.gu-global.com/jp/ja/products/E362931-000/00",
+    "color": null,
+    "slot": "sub/1",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362931/sub/jpgoods_362931_sub18_3x4.jpg",
+    "models": [],
+    "sha256": "42f4b4b48cd6bfeeda613b4508f0ce01a8f66e7da19f08a547d2d5206ec610c3",
+    "file": "shortlist/42f4b4b48cd6bfeeda613b4508f0ce01a8f66e7da19f08a547d2d5206ec610c3.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": false
+  },
+  {
     "product": "E363118-000",
     "group": "00",
     "name": "スウェットブーツカットパンツ(丈短め)",
@@ -330,6 +378,38 @@
     "models": [],
     "sha256": "3c0e89a6f29296b6dfd05e2bc0e33c66ec79901edbf67438e43a0ba803ab999c",
     "file": "shortlist/3c0e89a6f29296b6dfd05e2bc0e33c66ec79901edbf67438e43a0ba803ab999c.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": false
+  },
+  {
+    "product": "E363201-000",
+    "group": "00",
+    "name": "GIRLS2ピースレースキャミソールT(半袖)",
+    "page": "https://www.gu-global.com/jp/ja/products/E363201-000/00",
+    "color": null,
+    "slot": "sub/1",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363201/sub/jpgoods_363201_sub18_3x4.jpg",
+    "models": [],
+    "sha256": "4b5727e673b69ef0786c46443283034fb3e5eec0409debcf24ca207d361d21ed",
+    "file": "shortlist/4b5727e673b69ef0786c46443283034fb3e5eec0409debcf24ca207d361d21ed.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": false
+  },
+  {
+    "product": "E363201-000",
+    "group": "00",
+    "name": "GIRLS2ピースレースキャミソールT(半袖)",
+    "page": "https://www.gu-global.com/jp/ja/products/E363201-000/00",
+    "color": null,
+    "slot": "sub/3",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363201/sub/jpgoods_363201_sub20_3x4.jpg",
+    "models": [],
+    "sha256": "b9aa821f7786a4464a3c314444aa5ad383fffc6d3d42669dd4a9c67a942e40ac",
+    "file": "shortlist/b9aa821f7786a4464a3c314444aa5ad383fffc6d3d42669dd4a9c67a942e40ac.jpg",
     "reasons": [
       "face"
     ],
@@ -1216,6 +1296,24 @@
     "priority": false
   },
   {
+    "product": "E361850-000",
+    "group": "00",
+    "name": "GIRLSプリーツミニスコート(チェック)",
+    "page": "https://www.gu-global.com/jp/ja/products/E361850-000/00?colorDisplayCode=06",
+    "color": "06",
+    "slot": "main/06",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361850/item/jpgoods_06_361850_3x4.jpg",
+    "models": [
+      "1687"
+    ],
+    "sha256": "173eac923ed24e9331c67ace2aa0ba3c0a7375be3950fe80f64f17265d662b5c",
+    "file": "shortlist/173eac923ed24e9331c67ace2aa0ba3c0a7375be3950fe80f64f17265d662b5c.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": false
+  },
+  {
     "product": "E362066-000",
     "group": "00",
     "name": "ドライウォッシャブルテーパードパンツ",
@@ -1378,6 +1476,96 @@
     "priority": false
   },
   {
+    "product": "E362429-000",
+    "group": "00",
+    "name": "KIDSスウェットショーツ",
+    "page": "https://www.gu-global.com/jp/ja/products/E362429-000/00?colorDisplayCode=69",
+    "color": "69",
+    "slot": "sub/1",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362429/sub/jpgoods_362429_sub11_3x4.jpg",
+    "models": [
+      "1687"
+    ],
+    "sha256": "aa9c1b3aec96346938050d8e52c64e9f985e17305e0183470541157853ffcc1e",
+    "file": "shortlist/aa9c1b3aec96346938050d8e52c64e9f985e17305e0183470541157853ffcc1e.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": false
+  },
+  {
+    "product": "E362448-000",
+    "group": "00",
+    "name": "GIRLS2ピースニットキャミソールT(半袖)",
+    "page": "https://www.gu-global.com/jp/ja/products/E362448-000/00?colorDisplayCode=51",
+    "color": "51",
+    "slot": "main/51",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362448/item/jpgoods_51_362448_3x4.jpg",
+    "models": [
+      "1687"
+    ],
+    "sha256": "0c77d2ff4b02b795133595896e11a55d409a1672d3bcc7ab1432174179e426e7",
+    "file": "shortlist/0c77d2ff4b02b795133595896e11a55d409a1672d3bcc7ab1432174179e426e7.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": false
+  },
+  {
+    "product": "E362448-000",
+    "group": "00",
+    "name": "GIRLS2ピースニットキャミソールT(半袖)",
+    "page": "https://www.gu-global.com/jp/ja/products/E362448-000/00?colorDisplayCode=69",
+    "color": "69",
+    "slot": "main/69",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362448/item/jpgoods_69_362448_3x4.jpg",
+    "models": [
+      "1687"
+    ],
+    "sha256": "4bcd7adc00fe9793962314d9a39aa6a87e9244f65946a6b2310f902cf462aa05",
+    "file": "shortlist/4bcd7adc00fe9793962314d9a39aa6a87e9244f65946a6b2310f902cf462aa05.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": false
+  },
+  {
+    "product": "E362448-000",
+    "group": "00",
+    "name": "GIRLS2ピースニットキャミソールT(半袖)",
+    "page": "https://www.gu-global.com/jp/ja/products/E362448-000/00?colorDisplayCode=51",
+    "color": "51",
+    "slot": "sub/0",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362448/sub/jpgoods_362448_sub10_3x4.jpg",
+    "models": [
+      "1687"
+    ],
+    "sha256": "490ea1d3e296b15f169aa95a88ffe82b91aa27eaa53a66c8129aa5a02206d8b9",
+    "file": "shortlist/490ea1d3e296b15f169aa95a88ffe82b91aa27eaa53a66c8129aa5a02206d8b9.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": false
+  },
+  {
+    "product": "E362618-000",
+    "group": "00",
+    "name": "KIDSクイックドライメッシュラウンジセット(半袖＆ショートパンツ)",
+    "page": "https://www.gu-global.com/jp/ja/products/E362618-000/00?colorDisplayCode=09",
+    "color": "09",
+    "slot": "sub/1",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362618/sub/jpgoods_362618_sub11_3x4.jpg",
+    "models": [
+      "1687"
+    ],
+    "sha256": "80c31b94af35ee80816584da25187ad8d815d550e3a2c6c62ae55adf1e6f338d",
+    "file": "shortlist/80c31b94af35ee80816584da25187ad8d815d550e3a2c6c62ae55adf1e6f338d.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": false
+  },
+  {
     "product": "E362808-000",
     "group": "00",
     "name": "ブーツカットジーンズ(丈短め)",
@@ -1396,6 +1584,24 @@
     "priority": false
   },
   {
+    "product": "E362814-000",
+    "group": "00",
+    "name": "GIRLSライトデニムバルーンパンツ",
+    "page": "https://www.gu-global.com/jp/ja/products/E362814-000/00?colorDisplayCode=06",
+    "color": "06",
+    "slot": "main/06",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362814/item/jpgoods_06_362814_3x4.jpg",
+    "models": [
+      "1687"
+    ],
+    "sha256": "63d631f7b5d9ef348dbe475e19fed49986f0a690506832fe361b5206f866025a",
+    "file": "shortlist/63d631f7b5d9ef348dbe475e19fed49986f0a690506832fe361b5206f866025a.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": false
+  },
+  {
     "product": "E362844-000",
     "group": "00",
     "name": "ウォッシャブルセミフレアパンツ(丈短め)",
@@ -1408,6 +1614,78 @@
     ],
     "sha256": "e367e33143a076ece63eca4670d1643cceb6463ec6cda60dbbda49a3ebbd3057",
     "file": "shortlist/e367e33143a076ece63eca4670d1643cceb6463ec6cda60dbbda49a3ebbd3057.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": false
+  },
+  {
+    "product": "E362931-000",
+    "group": "00",
+    "name": "GIRLSワークバルーンブルゾン",
+    "page": "https://www.gu-global.com/jp/ja/products/E362931-000/00?colorDisplayCode=55",
+    "color": "55",
+    "slot": "main/55",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362931/item/jpgoods_55_362931_3x4.jpg",
+    "models": [
+      "1687"
+    ],
+    "sha256": "8ce7bc8c99f74f100f6a9d2c906ab3694fe472a2c1cf537704343301ecc8ec7c",
+    "file": "shortlist/8ce7bc8c99f74f100f6a9d2c906ab3694fe472a2c1cf537704343301ecc8ec7c.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": false
+  },
+  {
+    "product": "E362931-000",
+    "group": "00",
+    "name": "GIRLSワークバルーンブルゾン",
+    "page": "https://www.gu-global.com/jp/ja/products/E362931-000/00?colorDisplayCode=69",
+    "color": "69",
+    "slot": "main/69",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362931/item/jpgoods_69_362931_3x4.jpg",
+    "models": [
+      "1687"
+    ],
+    "sha256": "d174e487499631ac3cd009ad0fdc58d460904316de8624ea925910a5c2895115",
+    "file": "shortlist/d174e487499631ac3cd009ad0fdc58d460904316de8624ea925910a5c2895115.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": false
+  },
+  {
+    "product": "E362931-000",
+    "group": "00",
+    "name": "GIRLSワークバルーンブルゾン",
+    "page": "https://www.gu-global.com/jp/ja/products/E362931-000/00?colorDisplayCode=69",
+    "color": "69",
+    "slot": "sub/0",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362931/sub/jpgoods_362931_sub10_3x4.jpg",
+    "models": [
+      "1687"
+    ],
+    "sha256": "c65db06aca991fdf17d1365937953d95820d7b5edddab5dd221f2c24c8a2e3e1",
+    "file": "shortlist/c65db06aca991fdf17d1365937953d95820d7b5edddab5dd221f2c24c8a2e3e1.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": false
+  },
+  {
+    "product": "E362968-000",
+    "group": "00",
+    "name": "GIRLS2ピースチェックキャミソールT(半袖)",
+    "page": "https://www.gu-global.com/jp/ja/products/E362968-000/00?colorDisplayCode=44",
+    "color": "44",
+    "slot": "main/44",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362968/item/jpgoods_44_362968_3x4.jpg",
+    "models": [
+      "1687"
+    ],
+    "sha256": "30a101b4db0cbe7a230ebc81900ffa4d56bcc943063ef451fea6cd4fb7b55686",
+    "file": "shortlist/30a101b4db0cbe7a230ebc81900ffa4d56bcc943063ef451fea6cd4fb7b55686.jpg",
     "reasons": [
       "face"
     ],
@@ -1462,6 +1740,42 @@
     ],
     "sha256": "8e6d8724098777d7baf1b1555ee470a91827cc8ffd8032ef5b449168cf138fe3",
     "file": "shortlist/8e6d8724098777d7baf1b1555ee470a91827cc8ffd8032ef5b449168cf138fe3.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": false
+  },
+  {
+    "product": "E363201-000",
+    "group": "00",
+    "name": "GIRLS2ピースレースキャミソールT(半袖)",
+    "page": "https://www.gu-global.com/jp/ja/products/E363201-000/00?colorDisplayCode=09",
+    "color": "09",
+    "slot": "main/09",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363201/item/jpgoods_09_363201_3x4.jpg",
+    "models": [
+      "1687"
+    ],
+    "sha256": "d49f0fbbc46b11f35616532a04402216db8320fdeefd1fb3963c68e98613dc81",
+    "file": "shortlist/d49f0fbbc46b11f35616532a04402216db8320fdeefd1fb3963c68e98613dc81.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": false
+  },
+  {
+    "product": "E363201-000",
+    "group": "00",
+    "name": "GIRLS2ピースレースキャミソールT(半袖)",
+    "page": "https://www.gu-global.com/jp/ja/products/E363201-000/00?colorDisplayCode=09",
+    "color": "09",
+    "slot": "sub/0",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363201/sub/jpgoods_363201_sub10_3x4.jpg",
+    "models": [
+      "1687"
+    ],
+    "sha256": "dded41ff7278da008f9f475e44247ad688462d2115f1b2c9b4bb0fadcdc04363",
+    "file": "shortlist/dded41ff7278da008f9f475e44247ad688462d2115f1b2c9b4bb0fadcdc04363.jpg",
     "reasons": [
       "face"
     ],
