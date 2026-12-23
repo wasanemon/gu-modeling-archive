@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-23",
+  "market": "us",
+  "scope": "daily",
+  "complete": false,
+  "id_complete": false,
+  "detail_errors": {
+    "E363598-000_00": "HTTP 404"
+  },
+  "details": 2477,
+  "products": 12,
+  "photos": 15,
+  "checked": 129,
+  "total": 129,
+  "threshold": 0.363,
+  "matched": 1,
+  "errors": 0,
+  "new_candidates": 0,
+  "baseline_updated": false
+}
