@@ -1,0 +1,20 @@
+{
+  "added": [
+    {
+      "product": "E362876-000",
+      "group": "00",
+      "name": "Light Weight Sweatshirt",
+      "page": "https://www.gu-global.com/us/en/products/E362876-000/00?colorDisplayCode=08",
+      "color": "08",
+      "slot": "main/08",
+      "url": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/362876/item/usgoods_08_362876_3x4.jpg",
+      "models": [
+        "1642"
+      ],
+      "sha256": "98c02f6ef868a19dd99b9b0adff9d4dd41a8939ecf53012df8deffcdb8822c0a",
+      "file": "photos/98c02f6ef868a19dd99b9b0adff9d4dd41a8939ecf53012df8deffcdb8822c0a.jpg"
+    }
+  ],
+  "changed": [],
+  "absent": []
+}
