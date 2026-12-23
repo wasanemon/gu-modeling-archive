@@ -1,23 +1,23 @@
 {
-  "checked": "2026-12-22T15:59:56+09:00",
+  "checked": "2026-12-23T15:26:23+09:00",
   "categories": {
-    "WOMEN": 857,
-    "MEN": 521,
-    "KIDS・TEEN": 186
+    "WOMEN": 855,
+    "MEN": 517,
+    "KIDS・TEEN": 187
   },
-  "listed": 1260,
-  "checked_details": 1260,
+  "listed": 1259,
+  "checked_details": 1259,
   "detail_errors": {},
   "image_errors": {},
   "complete": true,
-  "products": 17,
-  "pages": 20,
-  "unique_photos": 23,
+  "products": 19,
+  "pages": 21,
+  "unique_photos": 25,
   "placements": 27,
   "initial": false,
-  "run": "runs/2026-12-22",
+  "run": "runs/2026-12-23",
   "changes": {
-    "added": 4,
+    "added": 2,
     "changed": 0,
     "absent": 2
   }
