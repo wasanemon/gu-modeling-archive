@@ -1710,6 +1710,24 @@
     "priority": false
   },
   {
+    "product": "E363117-000",
+    "group": "00",
+    "name": "スウェットブーツカットパンツ(丈長め)",
+    "page": "https://www.gu-global.com/jp/ja/products/E363117-000/00?colorDisplayCode=30",
+    "color": "30",
+    "slot": "main/30",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/363117/item/jpgoods_30_363117_3x4.jpg",
+    "models": [
+      "1691"
+    ],
+    "sha256": "58809520ea02f94fe8ed9b7688790d75be23b75f7abc6a0c4f956fc2caa1cf82",
+    "file": "shortlist/58809520ea02f94fe8ed9b7688790d75be23b75f7abc6a0c4f956fc2caa1cf82.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": false
+  },
+  {
     "product": "E363118-000",
     "group": "00",
     "name": "スウェットブーツカットパンツ(丈短め)",
@@ -1776,6 +1794,24 @@
     ],
     "sha256": "dded41ff7278da008f9f475e44247ad688462d2115f1b2c9b4bb0fadcdc04363",
     "file": "shortlist/dded41ff7278da008f9f475e44247ad688462d2115f1b2c9b4bb0fadcdc04363.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": false
+  },
+  {
+    "product": "E364897-000",
+    "group": "00",
+    "name": "ドレープネックＴ(ドット)(長袖)",
+    "page": "https://www.gu-global.com/jp/ja/products/E364897-000/00?colorDisplayCode=08",
+    "color": "08",
+    "slot": "sub/0",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/364897/sub/jpgoods_364897_sub10_3x4.jpg",
+    "models": [
+      "1691"
+    ],
+    "sha256": "bfa0ea117b7579bc1fd09087010c06707be31f72ce81bd07e3c0973f8f001e37",
+    "file": "shortlist/bfa0ea117b7579bc1fd09087010c06707be31f72ce81bd07e3c0973f8f001e37.jpg",
     "reasons": [
       "face"
     ],
