@@ -1,12 +1,12 @@
 {
-  "checked": "2026-12-23T15:26:23+09:00",
+  "checked": "2026-12-24T15:35:36+09:00",
   "categories": {
-    "WOMEN": 855,
-    "MEN": 517,
+    "WOMEN": 859,
+    "MEN": 516,
     "KIDS・TEEN": 187
   },
-  "listed": 1259,
-  "checked_details": 1259,
+  "listed": 1261,
+  "checked_details": 1261,
   "detail_errors": {},
   "image_errors": {},
   "complete": true,
@@ -15,10 +15,10 @@
   "unique_photos": 25,
   "placements": 27,
   "initial": false,
-  "run": "runs/2026-12-23",
+  "run": "runs/2026-12-24",
   "changes": {
-    "added": 2,
+    "added": 0,
     "changed": 0,
-    "absent": 2
+    "absent": 0
   }
 }
