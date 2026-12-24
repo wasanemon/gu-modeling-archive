@@ -48,6 +48,22 @@
     "priority": false
   },
   {
+    "product": "E359798-002",
+    "group": "00",
+    "name": "Boxy Graphic T-Shirt | Factory Records",
+    "page": "https://www.gu-global.com/us/en/products/E359798-002/00",
+    "color": null,
+    "slot": "sub/6",
+    "url": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/359798002/sub/goods_359798002_sub52_3x4.jpg",
+    "models": [],
+    "sha256": "319e92dfda3624f0f2282002c4d02b59a4ad825de2319c68f6d54ce284e9068b",
+    "file": "shortlist/319e92dfda3624f0f2282002c4d02b59a4ad825de2319c68f6d54ce284e9068b.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": false
+  },
+  {
     "product": "E359926-000",
     "group": "00",
     "name": "Textured Shirt | HalfSlv | Patterned",
@@ -106,6 +122,22 @@
     "models": [],
     "sha256": "ce7d209dcf2a9d4cf100ec6b674e7bb81182ad765276854d44893c91c516d107",
     "file": "shortlist/ce7d209dcf2a9d4cf100ec6b674e7bb81182ad765276854d44893c91c516d107.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": false
+  },
+  {
+    "product": "E363685-000",
+    "group": "00",
+    "name": "Cotton Boxy T-shirt | Long | Stripe | JP",
+    "page": "https://www.gu-global.com/us/en/products/E363685-000/00",
+    "color": null,
+    "slot": "sub/2",
+    "url": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/363685/sub/usgoods_363685_sub18_3x4.jpg",
+    "models": [],
+    "sha256": "e83a2626a7c5802da978ff9d5b8fc30c25dc45d9cb9f87c658e605fb0d665811",
+    "file": "shortlist/e83a2626a7c5802da978ff9d5b8fc30c25dc45d9cb9f87c658e605fb0d665811.jpg",
     "reasons": [
       "face"
     ],
@@ -187,6 +219,24 @@
     "product": "E356952-000",
     "group": "00",
     "name": "Slim Flared Jeans | Short 29.5 Inseam",
+    "page": null,
+    "color": "64",
+    "slot": "main/64",
+    "url": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/356952/item/usgoods_64_356952_3x4.jpg",
+    "models": [
+      "741"
+    ],
+    "sha256": "d5decab93a0954e0c7375ce8de7465b323337d51c407797b3a40f55f6ab95281",
+    "file": "shortlist/d5decab93a0954e0c7375ce8de7465b323337d51c407797b3a40f55f6ab95281.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": false
+  },
+  {
+    "product": "E356952-000",
+    "group": "00",
+    "name": "Slim Flared Jeans | Short 29.5 Inseam",
     "page": "https://www.gu-global.com/us/en/products/E356952-000/00?colorDisplayCode=65",
     "color": "65",
     "slot": "main/65",
@@ -250,6 +300,24 @@
     ],
     "sha256": "c462700d146d3298dd0c55d3a13080b5c45db6f2427aad7abeeccc2a10a3a880",
     "file": "shortlist/c462700d146d3298dd0c55d3a13080b5c45db6f2427aad7abeeccc2a10a3a880.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": false
+  },
+  {
+    "product": "E359092-000",
+    "group": "00",
+    "name": "Utility Jacket",
+    "page": "https://www.gu-global.com/us/en/products/E359092-000/00?colorDisplayCode=09",
+    "color": "09",
+    "slot": "sub/0",
+    "url": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/359092/sub/usgoods_359092_sub10_3x4.jpg",
+    "models": [
+      "1691"
+    ],
+    "sha256": "76708a2f5663e6c0e776c6ab20390276911416126b2e9fb63c056f2bdedca5c5",
+    "file": "shortlist/76708a2f5663e6c0e776c6ab20390276911416126b2e9fb63c056f2bdedca5c5.jpg",
     "reasons": [
       "face"
     ],
@@ -328,6 +396,24 @@
     "priority": false
   },
   {
+    "product": "E359798-000",
+    "group": "00",
+    "name": "Boxy Graphic T-Shirt | Factory Records",
+    "page": "https://www.gu-global.com/us/en/products/E359798-001/00?colorDisplayCode=64",
+    "color": "64",
+    "slot": "main/64",
+    "url": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/359798/item/usgoods_64_359798_3x4.jpg",
+    "models": [
+      "1510"
+    ],
+    "sha256": "aac8863386a856799cdf365d132271e1d90e729768d89cdb6f306a5ddb5f0155",
+    "file": "shortlist/aac8863386a856799cdf365d132271e1d90e729768d89cdb6f306a5ddb5f0155.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": false
+  },
+  {
     "product": "E359798-001",
     "group": "00",
     "name": "Boxy Graphic T-Shirt | Factory Records",
@@ -340,6 +426,24 @@
     ],
     "sha256": "aac8863386a856799cdf365d132271e1d90e729768d89cdb6f306a5ddb5f0155",
     "file": "shortlist/aac8863386a856799cdf365d132271e1d90e729768d89cdb6f306a5ddb5f0155.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": false
+  },
+  {
+    "product": "E359798-001",
+    "group": "00",
+    "name": "Boxy Graphic T-Shirt | Factory Records",
+    "page": "https://www.gu-global.com/us/en/products/E359798-001/00?colorDisplayCode=64",
+    "color": "64",
+    "slot": "sub/0",
+    "url": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/359798001/sub/usgoods_359798001_sub10_3x4.jpg",
+    "models": [
+      "1510"
+    ],
+    "sha256": "bca8b63edbacbf26d12d5db6b1158af895e4094c9537f7ffa8ce0177ee987ce1",
+    "file": "shortlist/bca8b63edbacbf26d12d5db6b1158af895e4094c9537f7ffa8ce0177ee987ce1.jpg",
     "reasons": [
       "face"
     ],
@@ -656,6 +760,24 @@
     "group": "00",
     "name": "Smooth Sweat Baggy Pants | Short",
     "page": null,
+    "color": "10",
+    "slot": "main/10",
+    "url": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360653/item/usgoods_10_360653_3x4.jpg",
+    "models": [
+      "741"
+    ],
+    "sha256": "a2c5018d6c733572954c270eef8bed0963d7e2ca99d4011e93d1ab8b37fafe62",
+    "file": "shortlist/a2c5018d6c733572954c270eef8bed0963d7e2ca99d4011e93d1ab8b37fafe62.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": false
+  },
+  {
+    "product": "E360653-000",
+    "group": "00",
+    "name": "Smooth Sweat Baggy Pants | Short",
+    "page": null,
     "color": "60",
     "slot": "main/60",
     "url": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360653/item/usgoods_60_360653_3x4.jpg",
@@ -718,6 +840,24 @@
     ],
     "sha256": "072df6808609c7a45db1438da9638c7a62c43cccdd1425a3138fdb97d508bd52",
     "file": "shortlist/072df6808609c7a45db1438da9638c7a62c43cccdd1425a3138fdb97d508bd52.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": false
+  },
+  {
+    "product": "E361482-000",
+    "group": "00",
+    "name": "Heavy Weight Sweat Full-Zip Hoodie | Factory Records",
+    "page": "https://www.gu-global.com/us/en/products/E361482-001/00?colorDisplayCode=18",
+    "color": "18",
+    "slot": "main/18",
+    "url": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/361482/item/usgoods_18_361482_3x4.jpg",
+    "models": [
+      "1530"
+    ],
+    "sha256": "b100e5e4fac0e88dc5d7020b0c5e8afeadb3f49925ed6b9c13443db8ad893caa",
+    "file": "shortlist/b100e5e4fac0e88dc5d7020b0c5e8afeadb3f49925ed6b9c13443db8ad893caa.jpg",
     "reasons": [
       "face"
     ],
@@ -862,6 +1002,24 @@
     ],
     "sha256": "f446d3a6ace7cf5df8dc3a5f31d62abc43d17241da0b37ba8a7a6a555a212ab6",
     "file": "shortlist/f446d3a6ace7cf5df8dc3a5f31d62abc43d17241da0b37ba8a7a6a555a212ab6.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": false
+  },
+  {
+    "product": "E363676-000",
+    "group": "00",
+    "name": "Graphic T-Shirt | JOJO’s bizarre adventure",
+    "page": "https://www.gu-global.com/us/en/products/E363676-000/00?colorDisplayCode=09",
+    "color": "09",
+    "slot": "sub/1",
+    "url": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/363676/sub/usgoods_363676_sub10_3x4.jpg",
+    "models": [
+      "1663"
+    ],
+    "sha256": "3c6c480aa05b03629138a47236b63bf670b4e79aea8fdc3dcafb8951bbc69491",
+    "file": "shortlist/3c6c480aa05b03629138a47236b63bf670b4e79aea8fdc3dcafb8951bbc69491.jpg",
     "reasons": [
       "face"
     ],
