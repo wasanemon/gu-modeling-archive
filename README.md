@@ -32,7 +32,7 @@
 <a href="jp/photos/e841304ef140418a641d58dc7b0e1706087f9785cce4b41fe640b02812fafb02.jpg"><img src="jp/photos/e841304ef140418a641d58dc7b0e1706087f9785cce4b41fe640b02812fafb02.jpg" width="190" alt="E361123-000"></a>
 <a href="jp/photos/8dd03a59e910a99f7c31c14c29b36706ff57cc112bc341e054a404a854cb3349.jpg"><img src="jp/photos/8dd03a59e910a99f7c31c14c29b36706ff57cc112bc341e054a404a854cb3349.jpg" width="190" alt="E361123-000"></a>
 
-## 米国版　2026-12-24　15枚
+## 米国版　2026-12-25　15枚
 
 [保存写真](us/photos)　·　[実行記録](us/runs)　·　[追加候補](us/shortlist/README.md)
 

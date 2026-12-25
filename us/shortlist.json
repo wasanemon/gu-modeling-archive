@@ -792,6 +792,24 @@
     "priority": false
   },
   {
+    "product": "E360653-000",
+    "group": "00",
+    "name": "Smooth Sweat Baggy Pants | Short",
+    "page": null,
+    "color": "60",
+    "slot": "main/60",
+    "url": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360653/item/usgoods_60_360653_3x4.jpg",
+    "models": [
+      "741"
+    ],
+    "sha256": "7a06e892f00ed36d7a99d9feb95741f8791f0141c5c18a91b8306d3f673686b8",
+    "file": "shortlist/7a06e892f00ed36d7a99d9feb95741f8791f0141c5c18a91b8306d3f673686b8.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": false
+  },
+  {
     "product": "E361109-000",
     "group": "00",
     "name": "Pique Oversized Cardigan",
