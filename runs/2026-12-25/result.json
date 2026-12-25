@@ -1,0 +1,23 @@
+{
+  "checked": "2026-12-25T15:46:27+09:00",
+  "categories": {
+    "sitemap": 2609,
+    "redirects": 131
+  },
+  "listed": 2479,
+  "checked_details": 2479,
+  "detail_errors": {},
+  "image_errors": {},
+  "complete": true,
+  "products": 12,
+  "pages": 13,
+  "unique_photos": 15,
+  "placements": 16,
+  "initial": false,
+  "run": "runs/2026-12-25",
+  "changes": {
+    "added": 0,
+    "changed": 0,
+    "absent": 0
+  }
+}

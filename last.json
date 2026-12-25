@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-24T15:38:04+09:00",
+  "checked": "2026-12-25T15:46:27+09:00",
   "categories": {
     "sitemap": 2609,
     "redirects": 131
@@ -13,10 +13,10 @@
   "pages": 13,
   "unique_photos": 15,
   "placements": 16,
-  "initial": true,
-  "run": "runs/2026-12-24",
+  "initial": false,
+  "run": "runs/2026-12-25",
   "changes": {
-    "added": 16,
+    "added": 0,
     "changed": 0,
     "absent": 0
   }
