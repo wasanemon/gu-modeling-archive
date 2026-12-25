@@ -1,0 +1,24 @@
+{
+  "checked": "2026-12-25T15:43:28+09:00",
+  "categories": {
+    "WOMEN": 861,
+    "MEN": 520,
+    "KIDS・TEEN": 188
+  },
+  "listed": 1265,
+  "checked_details": 1265,
+  "detail_errors": {},
+  "image_errors": {},
+  "complete": true,
+  "products": 19,
+  "pages": 21,
+  "unique_photos": 25,
+  "placements": 27,
+  "initial": false,
+  "run": "runs/2026-12-25",
+  "changes": {
+    "added": 0,
+    "changed": 0,
+    "absent": 0
+  }
+}
