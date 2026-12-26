@@ -1,0 +1,5383 @@
+{
+  "E360408-000_00": {
+    "productId": "E360408-000",
+    "priceGroup": "00",
+    "name": "Fine Gauge Knit V Neck Cardigan",
+    "images": {
+      "chip": {
+        "36": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360408/chip/goods_36_360408_chip.jpg",
+        "61": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360408/chip/goods_61_360408_chip.jpg",
+        "69": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360408/chip/goods_69_360408_chip.jpg",
+        "06": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360408/chip/goods_06_360408_chip.jpg",
+        "09": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360408/chip/goods_09_360408_chip.jpg"
+      },
+      "features": [
+        {
+          "imageUrl": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360408/feature/usgoods_360408_feature1.jpg",
+          "text": "Smooth, thin knit material for long-season styling."
+        }
+      ],
+      "main": {
+        "36": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360408/item/usgoods_36_360408_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1533",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "181"
+                },
+                "us": {
+                  "height": "71.3"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "360408",
+                  "sampleCode": "356F052B",
+                  "colorCode": "36",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361590",
+                  "sampleCode": "336F017C",
+                  "colorCode": "45",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361579",
+                  "sampleCode": "346N087A",
+                  "colorCode": "00",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "360524",
+                  "sampleCode": "326F073A",
+                  "colorCode": "38",
+                  "sizeCode": "GML005"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "61": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360408/item/usgoods_61_360408_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1643",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "187"
+                },
+                "us": {
+                  "height": "73.6"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362175",
+                  "sampleCode": "357H034B",
+                  "colorCode": "61",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361861",
+                  "sampleCode": "337H018A",
+                  "colorCode": "40",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362882",
+                  "sampleCode": "327H003B",
+                  "colorCode": "69",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "360732",
+                  "sampleCode": "376F072A",
+                  "colorCode": "38",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "360788",
+                  "sampleCode": "366F014A",
+                  "colorCode": "34",
+                  "sizeCode": "GSH280"
+                },
+                {
+                  "itemId": "362114",
+                  "sampleCode": "367H094A",
+                  "colorCode": "38",
+                  "sizeCode": "NCL999"
+                },
+                {
+                  "itemId": "361001",
+                  "sampleCode": "266F147A",
+                  "colorCode": "85",
+                  "sizeCode": "NCL999"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "69": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360408/item/usgoods_69_360408_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1561",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "186"
+                },
+                "us": {
+                  "height": "73.2"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "360408",
+                  "sampleCode": "356F052B",
+                  "colorCode": "69",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "360409",
+                  "sampleCode": "356F046A",
+                  "colorCode": "69",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "360401",
+                  "sampleCode": "326F065B",
+                  "colorCode": "09",
+                  "sizeCode": "GML005"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "06": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360408/item/usgoods_06_360408_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1642",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "183"
+                },
+                "us": {
+                  "height": "72"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362175",
+                  "sampleCode": "357H034B",
+                  "colorCode": "06",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361861",
+                  "sampleCode": "337H018A",
+                  "colorCode": "61",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362820",
+                  "sampleCode": "347H006A",
+                  "colorCode": "00",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "363239",
+                  "sampleCode": "327H055D",
+                  "colorCode": "06",
+                  "sizeCode": "GML005"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "09": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360408/item/usgoods_09_360408_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1546",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "175"
+                },
+                "us": {
+                  "height": "68.9"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362175",
+                  "sampleCode": "357H034B",
+                  "colorCode": "09",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361861",
+                  "sampleCode": "337H018A",
+                  "colorCode": "09",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362058",
+                  "sampleCode": "327H037A",
+                  "colorCode": "09",
+                  "sizeCode": "GML005"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        }
+      },
+      "sub": [
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360408/sub/usgoods_360408_sub3_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1654",
+              "modelGender": "Women",
+              "modelSize": {
+                "universal": {
+                  "height": "175"
+                },
+                "us": {
+                  "height": "68.9"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362175",
+                  "sampleCode": "357H034B",
+                  "colorCode": "61",
+                  "sizeCode": "GML004"
+                },
+                {
+                  "itemId": "361862",
+                  "sampleCode": "337H014I",
+                  "colorCode": "01",
+                  "sizeCode": "GML004"
+                },
+                {
+                  "itemId": "362544",
+                  "sampleCode": "227H051F",
+                  "colorCode": "64",
+                  "sizeCode": "GML004"
+                },
+                {
+                  "itemId": "361001",
+                  "sampleCode": "266F147A",
+                  "colorCode": "85",
+                  "sizeCode": "FRE900"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Women"
+          ],
+          "showProductsInImageLink": true
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360408/sub/usgoods_360408_sub10_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1643",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "187"
+                },
+                "us": {
+                  "height": "73.6"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362175",
+                  "sampleCode": "357H034B",
+                  "colorCode": "61",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361861",
+                  "sampleCode": "337H018A",
+                  "colorCode": "40",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362882",
+                  "sampleCode": "327H003B",
+                  "colorCode": "69",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "360732",
+                  "sampleCode": "376F072A",
+                  "colorCode": "38",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "360788",
+                  "sampleCode": "366F014A",
+                  "colorCode": "34",
+                  "sizeCode": "GSH280"
+                },
+                {
+                  "itemId": "362114",
+                  "sampleCode": "367H094A",
+                  "colorCode": "38",
+                  "sizeCode": "NCL999"
+                },
+                {
+                  "itemId": "361001",
+                  "sampleCode": "266F147A",
+                  "colorCode": "85",
+                  "sizeCode": "NCL999"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "showProductsInImageLink": true
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360408/sub/usgoods_360408_sub18_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360408/sub/usgoods_360408_sub19_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "video": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360408/subvideo/goods_360408_sub28_video_3x4.mp4",
+          "showProductsInImageLink": false
+        },
+        {
+          "video": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360408/subvideo/goods_360408_sub30_video_3x4.mp4",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360408/sub/goods_360408_sub51_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360408/sub/goods_360408_sub52_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360408/sub/goods_360408_sub53_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360408/sub/goods_360408_sub54_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360408/sub/goods_360408_sub55_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360408/sub/goods_360408_sub81_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360408/sub/goods_360408_sub82_3x4.jpg",
+          "showProductsInImageLink": false
+        }
+      ]
+    },
+    "colors": [
+      {
+        "code": "GCL06",
+        "displayCode": "06",
+        "name": "GRAY",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "GRAY"
+      },
+      {
+        "code": "GCL09",
+        "displayCode": "09",
+        "name": "BLACK",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BLACK"
+      },
+      {
+        "code": "GCL36",
+        "displayCode": "36",
+        "name": "BROWN",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BROWN"
+      },
+      {
+        "code": "GCL69",
+        "displayCode": "69",
+        "name": "NAVY",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BLUE"
+      }
+    ]
+  },
+  "E360420-000_00": {
+    "productId": "E360420-000",
+    "priceGroup": "00",
+    "name": "Wide Cargo Pants",
+    "images": {
+      "chip": {
+        "36": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/chip/goods_36_360420_chip.jpg",
+        "39": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/chip/goods_39_360420_chip.jpg",
+        "58": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/chip/goods_58_360420_chip.jpg",
+        "69": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/chip/goods_69_360420_chip.jpg",
+        "01": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/chip/goods_01_360420_chip.jpg",
+        "09": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/chip/goods_09_360420_chip.jpg"
+      },
+      "features": [
+        {
+          "imageUrl": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360420/feature/usgoods_360420_feature1.jpg",
+          "text": "Tucks add moderate volume around the waist, creating a flattering three-dimensional silhouette."
+        },
+        {
+          "imageUrl": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360420/feature/usgoods_360420_feature2.jpg",
+          "text": "Drawstrings at the hems to adjust the silhouette."
+        },
+        {
+          "imageUrl": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360420/feature/usgoods_360420_feature3.jpg",
+          "text": "Side pockets provide plenty of storage space."
+        }
+      ],
+      "main": {
+        "36": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360420/item/usgoods_36_360420_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1416",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "185"
+                },
+                "us": {
+                  "height": "72.8"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "360420",
+                  "sampleCode": "326F096A",
+                  "colorCode": "36",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361712",
+                  "sampleCode": "336F013G",
+                  "colorCode": "56",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "359538",
+                  "sampleCode": "346N006C",
+                  "colorCode": "32",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "358894",
+                  "sampleCode": "376H031A",
+                  "colorCode": "39",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "360787",
+                  "sampleCode": "366F122A",
+                  "colorCode": "33",
+                  "sizeCode": "GSH280"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "39": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360420/item/usgoods_39_360420_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1631",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "181"
+                },
+                "us": {
+                  "height": "71.3"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362060",
+                  "sampleCode": "327H096C",
+                  "colorCode": "39",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "360719",
+                  "sampleCode": "336F026B",
+                  "colorCode": "36",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361573",
+                  "sampleCode": "346F046A",
+                  "colorCode": "56",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361983",
+                  "sampleCode": "377H068A",
+                  "colorCode": "40",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "360793",
+                  "sampleCode": "366F009A",
+                  "colorCode": "09",
+                  "sizeCode": "GSH280"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "58": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360420/item/usgoods_58_360420_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1622",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "184"
+                },
+                "us": {
+                  "height": "72.4"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362060",
+                  "sampleCode": "327H096C",
+                  "colorCode": "58",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361574",
+                  "sampleCode": "346F057C",
+                  "colorCode": "64",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361305",
+                  "sampleCode": "356F029C",
+                  "colorCode": "31",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "360721",
+                  "sampleCode": "376F093A",
+                  "colorCode": "45",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "360793",
+                  "sampleCode": "366F009A",
+                  "colorCode": "09",
+                  "sizeCode": "GSH280"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "69": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360420/item/usgoods_69_360420_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1642",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "183"
+                },
+                "us": {
+                  "height": "72"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "360420",
+                  "sampleCode": "326F096A",
+                  "colorCode": "69",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361113",
+                  "sampleCode": "346F049B",
+                  "colorCode": "09",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361785",
+                  "sampleCode": "356F018A",
+                  "colorCode": "30",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "360721",
+                  "sampleCode": "376F093A",
+                  "colorCode": "01",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "360793",
+                  "sampleCode": "366F009A",
+                  "colorCode": "09",
+                  "sizeCode": "GSH280"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "01": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360420/item/usgoods_01_360420_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1622",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "184"
+                },
+                "us": {
+                  "height": "72.4"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362060",
+                  "sampleCode": "327H096C",
+                  "colorCode": "01",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361330",
+                  "sampleCode": "316F019A",
+                  "colorCode": "09",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361712",
+                  "sampleCode": "336F013G",
+                  "colorCode": "56",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361524",
+                  "sampleCode": "346F010A",
+                  "colorCode": "02",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "360721",
+                  "sampleCode": "376F093A",
+                  "colorCode": "45",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "360788",
+                  "sampleCode": "366F014A",
+                  "colorCode": "34",
+                  "sizeCode": "GSH280"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "09": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360420/item/usgoods_09_360420_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1631",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "181"
+                },
+                "us": {
+                  "height": "71.3"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362060",
+                  "sampleCode": "327H096C",
+                  "colorCode": "09",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "360457",
+                  "sampleCode": "346F051A",
+                  "colorCode": "69",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361524",
+                  "sampleCode": "346F010A",
+                  "colorCode": "61",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361983",
+                  "sampleCode": "377H068A",
+                  "colorCode": "40",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "360788",
+                  "sampleCode": "366F014A",
+                  "colorCode": "09",
+                  "sizeCode": "GSH280"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        }
+      },
+      "sub": [
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360420/sub/usgoods_360420_sub3_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1667",
+              "modelGender": "Women",
+              "modelSize": {
+                "universal": {
+                  "height": "175"
+                },
+                "us": {
+                  "height": "68.9"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362060",
+                  "sampleCode": "327H096C",
+                  "colorCode": "58",
+                  "sizeCode": "GML003"
+                },
+                {
+                  "itemId": "361889",
+                  "sampleCode": "347N001A",
+                  "colorCode": "00",
+                  "sizeCode": "GML004"
+                },
+                {
+                  "itemId": "362412",
+                  "sampleCode": "357H031A",
+                  "colorCode": "05",
+                  "sizeCode": "GML004"
+                },
+                {
+                  "itemId": "362295",
+                  "sampleCode": "367H045A",
+                  "colorCode": "65",
+                  "sizeCode": "FRE900"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Women"
+          ],
+          "colorCode": "58",
+          "showProductsInImageLink": true
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360420/sub/usgoods_360420_sub18_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360420/sub/usgoods_360420_sub19_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "video": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/subvideo/goods_360420_sub28_video_3x4.mp4",
+          "showProductsInImageLink": false
+        },
+        {
+          "video": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/subvideo/goods_360420_sub29_video_3x4.mp4",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/sub/goods_360420_sub31_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/sub/goods_360420_sub32_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/sub/goods_360420_sub33_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/sub/goods_360420_sub34_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/sub/goods_360420_sub35_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/sub/goods_360420_sub36_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/sub/goods_360420_sub51_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/sub/goods_360420_sub52_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/sub/goods_360420_sub53_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/sub/goods_360420_sub54_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/sub/goods_360420_sub55_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/sub/goods_360420_sub56_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/sub/goods_360420_sub57_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/sub/goods_360420_sub81_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/sub/goods_360420_sub82_3x4.jpg",
+          "showProductsInImageLink": false
+        }
+      ]
+    },
+    "colors": [
+      {
+        "code": "GCL58",
+        "displayCode": "58",
+        "name": "DARK GREEN",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "GREEN"
+      },
+      {
+        "code": "GCL01",
+        "displayCode": "01",
+        "name": "OFF WHITE",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "WHITE"
+      },
+      {
+        "code": "GCL09",
+        "displayCode": "09",
+        "name": "BLACK",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BLACK"
+      },
+      {
+        "code": "GCL39",
+        "displayCode": "39",
+        "name": "DARK BROWN",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BROWN"
+      }
+    ]
+  },
+  "E360420-000_01": {
+    "productId": "E360420-000",
+    "priceGroup": "01",
+    "name": "Wide Cargo Pants",
+    "images": {
+      "chip": {
+        "36": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/chip/goods_36_360420_chip.jpg",
+        "39": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/chip/goods_39_360420_chip.jpg",
+        "58": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/chip/goods_58_360420_chip.jpg",
+        "69": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/chip/goods_69_360420_chip.jpg",
+        "01": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/chip/goods_01_360420_chip.jpg",
+        "09": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/chip/goods_09_360420_chip.jpg"
+      },
+      "features": [
+        {
+          "imageUrl": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360420/feature/usgoods_360420_feature1.jpg",
+          "text": "Tucks add moderate volume around the waist, creating a flattering three-dimensional silhouette."
+        },
+        {
+          "imageUrl": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360420/feature/usgoods_360420_feature2.jpg",
+          "text": "Drawstrings at the hems to adjust the silhouette."
+        },
+        {
+          "imageUrl": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360420/feature/usgoods_360420_feature3.jpg",
+          "text": "Side pockets provide plenty of storage space."
+        }
+      ],
+      "main": {
+        "36": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360420/item/usgoods_36_360420_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1416",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "185"
+                },
+                "us": {
+                  "height": "72.8"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "360420",
+                  "sampleCode": "326F096A",
+                  "colorCode": "36",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361712",
+                  "sampleCode": "336F013G",
+                  "colorCode": "56",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "359538",
+                  "sampleCode": "346N006C",
+                  "colorCode": "32",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "358894",
+                  "sampleCode": "376H031A",
+                  "colorCode": "39",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "360787",
+                  "sampleCode": "366F122A",
+                  "colorCode": "33",
+                  "sizeCode": "GSH280"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "39": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360420/item/usgoods_39_360420_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1631",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "181"
+                },
+                "us": {
+                  "height": "71.3"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362060",
+                  "sampleCode": "327H096C",
+                  "colorCode": "39",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "360719",
+                  "sampleCode": "336F026B",
+                  "colorCode": "36",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361573",
+                  "sampleCode": "346F046A",
+                  "colorCode": "56",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361983",
+                  "sampleCode": "377H068A",
+                  "colorCode": "40",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "360793",
+                  "sampleCode": "366F009A",
+                  "colorCode": "09",
+                  "sizeCode": "GSH280"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "58": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360420/item/usgoods_58_360420_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1622",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "184"
+                },
+                "us": {
+                  "height": "72.4"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362060",
+                  "sampleCode": "327H096C",
+                  "colorCode": "58",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361574",
+                  "sampleCode": "346F057C",
+                  "colorCode": "64",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361305",
+                  "sampleCode": "356F029C",
+                  "colorCode": "31",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "360721",
+                  "sampleCode": "376F093A",
+                  "colorCode": "45",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "360793",
+                  "sampleCode": "366F009A",
+                  "colorCode": "09",
+                  "sizeCode": "GSH280"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "69": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360420/item/usgoods_69_360420_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1642",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "183"
+                },
+                "us": {
+                  "height": "72"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "360420",
+                  "sampleCode": "326F096A",
+                  "colorCode": "69",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361113",
+                  "sampleCode": "346F049B",
+                  "colorCode": "09",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361785",
+                  "sampleCode": "356F018A",
+                  "colorCode": "30",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "360721",
+                  "sampleCode": "376F093A",
+                  "colorCode": "01",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "360793",
+                  "sampleCode": "366F009A",
+                  "colorCode": "09",
+                  "sizeCode": "GSH280"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "01": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360420/item/usgoods_01_360420_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1622",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "184"
+                },
+                "us": {
+                  "height": "72.4"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362060",
+                  "sampleCode": "327H096C",
+                  "colorCode": "01",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361330",
+                  "sampleCode": "316F019A",
+                  "colorCode": "09",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361712",
+                  "sampleCode": "336F013G",
+                  "colorCode": "56",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361524",
+                  "sampleCode": "346F010A",
+                  "colorCode": "02",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "360721",
+                  "sampleCode": "376F093A",
+                  "colorCode": "45",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "360788",
+                  "sampleCode": "366F014A",
+                  "colorCode": "34",
+                  "sizeCode": "GSH280"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "09": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360420/item/usgoods_09_360420_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1631",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "181"
+                },
+                "us": {
+                  "height": "71.3"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362060",
+                  "sampleCode": "327H096C",
+                  "colorCode": "09",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "360457",
+                  "sampleCode": "346F051A",
+                  "colorCode": "69",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361524",
+                  "sampleCode": "346F010A",
+                  "colorCode": "61",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361983",
+                  "sampleCode": "377H068A",
+                  "colorCode": "40",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "360788",
+                  "sampleCode": "366F014A",
+                  "colorCode": "09",
+                  "sizeCode": "GSH280"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        }
+      },
+      "sub": [
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360420/sub/usgoods_360420_sub3_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1667",
+              "modelGender": "Women",
+              "modelSize": {
+                "universal": {
+                  "height": "175"
+                },
+                "us": {
+                  "height": "68.9"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362060",
+                  "sampleCode": "327H096C",
+                  "colorCode": "58",
+                  "sizeCode": "GML003"
+                },
+                {
+                  "itemId": "361889",
+                  "sampleCode": "347N001A",
+                  "colorCode": "00",
+                  "sizeCode": "GML004"
+                },
+                {
+                  "itemId": "362412",
+                  "sampleCode": "357H031A",
+                  "colorCode": "05",
+                  "sizeCode": "GML004"
+                },
+                {
+                  "itemId": "362295",
+                  "sampleCode": "367H045A",
+                  "colorCode": "65",
+                  "sizeCode": "FRE900"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Women"
+          ],
+          "colorCode": "58",
+          "showProductsInImageLink": true
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360420/sub/usgoods_360420_sub18_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360420/sub/usgoods_360420_sub19_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "video": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/subvideo/goods_360420_sub28_video_3x4.mp4",
+          "showProductsInImageLink": false
+        },
+        {
+          "video": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/subvideo/goods_360420_sub29_video_3x4.mp4",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/sub/goods_360420_sub31_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/sub/goods_360420_sub32_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/sub/goods_360420_sub33_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/sub/goods_360420_sub34_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/sub/goods_360420_sub35_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/sub/goods_360420_sub36_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/sub/goods_360420_sub51_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/sub/goods_360420_sub52_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/sub/goods_360420_sub53_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/sub/goods_360420_sub54_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/sub/goods_360420_sub55_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/sub/goods_360420_sub56_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/sub/goods_360420_sub57_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/sub/goods_360420_sub81_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360420/sub/goods_360420_sub82_3x4.jpg",
+          "showProductsInImageLink": false
+        }
+      ]
+    },
+    "colors": [
+      {
+        "code": "GCL36",
+        "displayCode": "36",
+        "name": "BROWN",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BROWN"
+      },
+      {
+        "code": "GCL69",
+        "displayCode": "69",
+        "name": "NAVY",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BLUE"
+      }
+    ]
+  },
+  "E360697-000_00": {
+    "productId": "E360697-000",
+    "priceGroup": "00",
+    "name": "Easy Care Broadcloth Shirt",
+    "images": {
+      "chip": {
+        "10": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360697/chip/goods_10_360697_chip.jpg",
+        "38": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360697/chip/goods_38_360697_chip.jpg",
+        "40": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360697/chip/goods_40_360697_chip.jpg",
+        "61": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360697/chip/goods_61_360697_chip.jpg",
+        "00": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360697/chip/goods_00_360697_chip.jpg",
+        "09": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360697/chip/goods_09_360697_chip.jpg"
+      },
+      "features": [
+        {
+          "imageUrl": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360697/feature/usgoods_360697_feature1.jpg",
+          "text": "Broadcloth material with a refined texture. Pre-washed after stitching for an airy, natural feel."
+        },
+        {
+          "imageUrl": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360697/feature/usgoods_360697_feature2.jpg",
+          "text": "Detailed stitch work, small shell-look buttons, and other carefully considered details create an elegant look."
+        }
+      ],
+      "main": {
+        "10": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360697/item/usgoods_10_360697_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1643",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "187"
+                },
+                "us": {
+                  "height": "73.6"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "361861",
+                  "sampleCode": "337H018A",
+                  "colorCode": "10",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362420",
+                  "sampleCode": "327H072B",
+                  "colorCode": "38",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "358959",
+                  "sampleCode": "376N001B",
+                  "colorCode": "00",
+                  "sizeCode": "GML005"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "38": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360697/item/usgoods_38_360697_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1542",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "185"
+                },
+                "us": {
+                  "height": "72.8"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "360697",
+                  "sampleCode": "336F018A",
+                  "colorCode": "38",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361785",
+                  "sampleCode": "356F018A",
+                  "colorCode": "30",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361127",
+                  "sampleCode": "326F072C",
+                  "colorCode": "32",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "360721",
+                  "sampleCode": "376F093A",
+                  "colorCode": "36",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "360772",
+                  "sampleCode": "366F075A",
+                  "colorCode": "09",
+                  "sizeCode": "NCL999"
+                },
+                {
+                  "itemId": "360788",
+                  "sampleCode": "366F014A",
+                  "colorCode": "09",
+                  "sizeCode": "GSH280"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "40": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360697/item/usgoods_40_360697_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1639",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "187"
+                },
+                "us": {
+                  "height": "73.6"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "361861",
+                  "sampleCode": "337H018A",
+                  "colorCode": "40",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362883",
+                  "sampleCode": "327H003F",
+                  "colorCode": "69",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "360732",
+                  "sampleCode": "376F072A",
+                  "colorCode": "38",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "361086",
+                  "sampleCode": "366F004A",
+                  "colorCode": "00",
+                  "sizeCode": "GSH280"
+                },
+                {
+                  "itemId": "362105",
+                  "sampleCode": "367H088A",
+                  "colorCode": "38",
+                  "sizeCode": "NCL999"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "61": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360697/item/usgoods_61_360697_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1631",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "181"
+                },
+                "us": {
+                  "height": "71.3"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "361861",
+                  "sampleCode": "337H018A",
+                  "colorCode": "61",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362645",
+                  "sampleCode": "326F096G",
+                  "colorCode": "58",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "358959",
+                  "sampleCode": "376N001B",
+                  "colorCode": "00",
+                  "sizeCode": "GML005"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "00": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360697/item/usgoods_00_360697_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1632",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "186"
+                },
+                "us": {
+                  "height": "73.2"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "361861",
+                  "sampleCode": "337H018A",
+                  "colorCode": "00",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362243",
+                  "sampleCode": "327H051A",
+                  "colorCode": "32",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "358959",
+                  "sampleCode": "376N001B",
+                  "colorCode": "00",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362105",
+                  "sampleCode": "367H088A",
+                  "colorCode": "09",
+                  "sizeCode": "GML004"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "09": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360697/item/usgoods_09_360697_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1642",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "183"
+                },
+                "us": {
+                  "height": "72"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "361861",
+                  "sampleCode": "337H018A",
+                  "colorCode": "09",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "360697",
+                  "sampleCode": "336F018A",
+                  "colorCode": "61",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362058",
+                  "sampleCode": "327H037B",
+                  "colorCode": "03",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361001",
+                  "sampleCode": "266F147A",
+                  "colorCode": "85",
+                  "sizeCode": "NCL999"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        }
+      },
+      "sub": [
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360697/sub/usgoods_360697_sub10_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1639",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "187"
+                },
+                "us": {
+                  "height": "73.6"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "361861",
+                  "sampleCode": "337H018A",
+                  "colorCode": "40",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362883",
+                  "sampleCode": "327H003F",
+                  "colorCode": "69",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "360732",
+                  "sampleCode": "376F072A",
+                  "colorCode": "38",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "361086",
+                  "sampleCode": "366F004A",
+                  "colorCode": "00",
+                  "sizeCode": "GSH280"
+                },
+                {
+                  "itemId": "362105",
+                  "sampleCode": "367H088A",
+                  "colorCode": "38",
+                  "sizeCode": "NCL999"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "showProductsInImageLink": true
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360697/sub/usgoods_360697_sub18_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/360697/sub/usgoods_360697_sub19_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "video": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360697/subvideo/goods_360697_sub28_video_3x4.mp4",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360697/sub/goods_360697_sub51_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360697/sub/goods_360697_sub52_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360697/sub/goods_360697_sub53_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360697/sub/goods_360697_sub54_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360697/sub/goods_360697_sub55_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360697/sub/goods_360697_sub56_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360697/sub/goods_360697_sub57_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360697/sub/goods_360697_sub81_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/360697/sub/goods_360697_sub82_3x4.jpg",
+          "showProductsInImageLink": false
+        }
+      ]
+    },
+    "colors": [
+      {
+        "code": "GCL10",
+        "displayCode": "10",
+        "name": "PINK",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "PINK"
+      },
+      {
+        "code": "GCL00",
+        "displayCode": "00",
+        "name": "WHITE",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "WHITE"
+      },
+      {
+        "code": "GCL09",
+        "displayCode": "09",
+        "name": "BLACK",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BLACK"
+      },
+      {
+        "code": "GCL38",
+        "displayCode": "38",
+        "name": "DARK BROWN",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BROWN"
+      },
+      {
+        "code": "GCL40",
+        "displayCode": "40",
+        "name": "CREAM",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "YELLOW"
+      },
+      {
+        "code": "GCL61",
+        "displayCode": "61",
+        "name": "BLUE",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BLUE"
+      }
+    ]
+  },
+  "E361123-000_00": {
+    "productId": "E361123-000",
+    "priceGroup": "00",
+    "name": "3D Barrel Jeans",
+    "images": {
+      "chip": {
+        "37": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361123/chip/goods_37_361123_chip.jpg",
+        "64": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361123/chip/goods_64_361123_chip.jpg",
+        "65": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361123/chip/goods_65_361123_chip.jpg",
+        "66": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361123/chip/goods_66_361123_chip.jpg",
+        "05": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361123/chip/goods_05_361123_chip.jpg",
+        "08": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361123/chip/goods_08_361123_chip.jpg",
+        "09": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361123/chip/goods_09_361123_chip.jpg"
+      },
+      "features": [
+        {
+          "imageUrl": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/361123/feature/usgoods_361123_feature1.jpg",
+          "text": "Denim material in just the right thickness to wear all year round."
+        },
+        {
+          "imageUrl": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/361123/feature/usgoods_361123_feature2.jpg",
+          "text": "Twisted side seams and inseams create a three-dimensional barrel silhouette."
+        },
+        {
+          "imageUrl": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/361123/feature/usgoods_361123_feature3.jpg",
+          "text": "Sleek design features a coin pocket in the seam."
+        }
+      ],
+      "main": {
+        "37": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/361123/item/usgoods_37_361123_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1514",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "183"
+                },
+                "us": {
+                  "height": "72"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "361123",
+                  "sampleCode": "326F007C",
+                  "colorCode": "37",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361577",
+                  "sampleCode": "346F058A",
+                  "colorCode": "18",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361528",
+                  "sampleCode": "356F012B",
+                  "colorCode": "30",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361602",
+                  "sampleCode": "376F107B",
+                  "colorCode": "36",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "361086",
+                  "sampleCode": "366F004A",
+                  "colorCode": "45",
+                  "sizeCode": "GSH280"
+                },
+                {
+                  "itemId": "361170",
+                  "sampleCode": "266F127A",
+                  "colorCode": "25",
+                  "sizeCode": "NCL999"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "64": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/361123/item/usgoods_64_361123_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1622",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "184"
+                },
+                "us": {
+                  "height": "72.4"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362052",
+                  "sampleCode": "327H007A",
+                  "colorCode": "64",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "363692",
+                  "sampleCode": "347H049A",
+                  "colorCode": "69",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "360721",
+                  "sampleCode": "376F093A",
+                  "colorCode": "01",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "360788",
+                  "sampleCode": "366F014A",
+                  "colorCode": "09",
+                  "sizeCode": "GSH280"
+                },
+                {
+                  "itemId": "362103",
+                  "sampleCode": "367H087A",
+                  "colorCode": "09",
+                  "sizeCode": "NCL999"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "65": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/361123/item/usgoods_65_361123_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1642",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "183"
+                },
+                "us": {
+                  "height": "72"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362052",
+                  "sampleCode": "327H007C",
+                  "colorCode": "65",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362099",
+                  "sampleCode": "317H001A",
+                  "colorCode": "09",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361862",
+                  "sampleCode": "337H014I",
+                  "colorCode": "61",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "360408",
+                  "sampleCode": "356F052B",
+                  "colorCode": "09",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "360728",
+                  "sampleCode": "376F062A",
+                  "colorCode": "09",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "360788",
+                  "sampleCode": "366F014A",
+                  "colorCode": "09",
+                  "sizeCode": "GSH280"
+                },
+                {
+                  "itemId": "362105",
+                  "sampleCode": "367H088A",
+                  "colorCode": "09",
+                  "sizeCode": "NCL999"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "66": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/361123/item/usgoods_66_361123_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1622",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "184"
+                },
+                "us": {
+                  "height": "72.4"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362052",
+                  "sampleCode": "327H007D",
+                  "colorCode": "66",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "363691",
+                  "sampleCode": "347H037A",
+                  "colorCode": "62",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362414",
+                  "sampleCode": "357H028B",
+                  "colorCode": "68",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "360721",
+                  "sampleCode": "376F093A",
+                  "colorCode": "01",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "361086",
+                  "sampleCode": "366F004A",
+                  "colorCode": "06",
+                  "sizeCode": "GSH280"
+                },
+                {
+                  "itemId": "362103",
+                  "sampleCode": "367H087A",
+                  "colorCode": "09",
+                  "sizeCode": "NCL999"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "05": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/361123/item/usgoods_05_361123_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1583",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "184"
+                },
+                "us": {
+                  "height": "72.4"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362052",
+                  "sampleCode": "327H007B",
+                  "colorCode": "05",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361756",
+                  "sampleCode": "356F028B",
+                  "colorCode": "09",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "358959",
+                  "sampleCode": "376N001B",
+                  "colorCode": "00",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "360721",
+                  "sampleCode": "376F093A",
+                  "colorCode": "01",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "361571",
+                  "sampleCode": "366F002A",
+                  "colorCode": "09",
+                  "sizeCode": "GSH280"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "08": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/361123/item/usgoods_08_361123_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1642",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "183"
+                },
+                "us": {
+                  "height": "72"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362052",
+                  "sampleCode": "327H007N",
+                  "colorCode": "08",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362098",
+                  "sampleCode": "317H023A",
+                  "colorCode": "34",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "363691",
+                  "sampleCode": "347H037A",
+                  "colorCode": "36",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "360721",
+                  "sampleCode": "376F093A",
+                  "colorCode": "36",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "361086",
+                  "sampleCode": "366F004A",
+                  "colorCode": "06",
+                  "sizeCode": "GSH280"
+                },
+                {
+                  "itemId": "362116",
+                  "sampleCode": "367H032A",
+                  "colorCode": "36",
+                  "sizeCode": "NCL999"
+                },
+                {
+                  "itemId": "362105",
+                  "sampleCode": "367H088A",
+                  "colorCode": "09",
+                  "sizeCode": "NCL999"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "09": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/361123/item/usgoods_09_361123_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1399",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "184"
+                },
+                "us": {
+                  "height": "72.4"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "361123",
+                  "sampleCode": "326F007D",
+                  "colorCode": "09",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361506",
+                  "sampleCode": "246F022C",
+                  "colorCode": "30",
+                  "sizeCode": "GML004"
+                },
+                {
+                  "itemId": "360555",
+                  "sampleCode": "356F063A",
+                  "colorCode": "69",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "360728",
+                  "sampleCode": "376F062A",
+                  "colorCode": "12",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "361086",
+                  "sampleCode": "366F004A",
+                  "colorCode": "45",
+                  "sizeCode": "GSH280"
+                },
+                {
+                  "itemId": "361232",
+                  "sampleCode": "266F207C",
+                  "colorCode": "90",
+                  "sizeCode": "NCL999"
+                },
+                {
+                  "itemId": "361828",
+                  "sampleCode": "266F214C",
+                  "colorCode": "30",
+                  "sizeCode": "NCL999"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        }
+      },
+      "sub": [
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361123/sub/goods_361123_sub1_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361123/sub/goods_361123_sub2_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/361123/sub/usgoods_361123_sub18_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/361123/sub/usgoods_361123_sub19_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "video": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361123/subvideo/goods_361123_sub28_video_3x4.mp4",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361123/sub/goods_361123_sub51_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361123/sub/goods_361123_sub52_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361123/sub/goods_361123_sub53_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361123/sub/goods_361123_sub54_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361123/sub/goods_361123_sub55_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361123/sub/goods_361123_sub56_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361123/sub/goods_361123_sub57_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361123/sub/goods_361123_sub58_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361123/sub/goods_361123_sub81_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361123/sub/goods_361123_sub82_3x4.jpg",
+          "showProductsInImageLink": false
+        }
+      ]
+    },
+    "colors": [
+      {
+        "code": "GCL09",
+        "displayCode": "09",
+        "name": "BLACK",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BLACK"
+      },
+      {
+        "code": "GCL05",
+        "displayCode": "05",
+        "name": "GRAY",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "GRAY"
+      },
+      {
+        "code": "GCL37",
+        "displayCode": "37",
+        "name": "BROWN",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BROWN"
+      },
+      {
+        "code": "GCL64",
+        "displayCode": "64",
+        "name": "BLUE",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BLUE"
+      },
+      {
+        "code": "GCL65",
+        "displayCode": "65",
+        "name": "BLUE",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BLUE"
+      },
+      {
+        "code": "GCL66",
+        "displayCode": "66",
+        "name": "BLUE",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BLUE"
+      }
+    ]
+  },
+  "E361353-000_00": {
+    "productId": "E361353-000",
+    "priceGroup": "00",
+    "name": "Slim Jeans",
+    "images": {
+      "chip": {
+        "67": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361353/chip/goods_67_361353_chip.jpg",
+        "07": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361353/chip/goods_07_361353_chip.jpg",
+        "09": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361353/chip/goods_09_361353_chip.jpg"
+      },
+      "features": [
+        {
+          "imageUrl": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/361353/feature/usgoods_361353_feature1.jpg",
+          "text": "Combines a stylish look with a flexible, comfortable fit."
+        },
+        {
+          "imageUrl": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/361353/feature/usgoods_361353_feature2.jpg",
+          "text": "Authentic material with just the right thickness for year-round wear."
+        }
+      ],
+      "main": {
+        "67": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/361353/item/usgoods_67_361353_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1622",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "184"
+                },
+                "us": {
+                  "height": "72.4"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362056",
+                  "sampleCode": "327H002I",
+                  "colorCode": "67",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362876",
+                  "sampleCode": "347H024A",
+                  "colorCode": "76",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "363692",
+                  "sampleCode": "347H049A",
+                  "colorCode": "55",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361341",
+                  "sampleCode": "376F085A",
+                  "colorCode": "30",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "361086",
+                  "sampleCode": "366F004A",
+                  "colorCode": "55",
+                  "sizeCode": "GSH280"
+                },
+                {
+                  "itemId": "360669",
+                  "sampleCode": "266F088A",
+                  "colorCode": "34",
+                  "sizeCode": "NCL999"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "07": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/361353/item/usgoods_07_361353_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1642",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "183"
+                },
+                "us": {
+                  "height": "72"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362056",
+                  "sampleCode": "327H002J",
+                  "colorCode": "07",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362276",
+                  "sampleCode": "317H012D",
+                  "colorCode": "09",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361889",
+                  "sampleCode": "347N001A",
+                  "colorCode": "17",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361889",
+                  "sampleCode": "347N001A",
+                  "colorCode": "43",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362406",
+                  "sampleCode": "357H009A",
+                  "colorCode": "41",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361562",
+                  "sampleCode": "376F064A",
+                  "colorCode": "45",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "361086",
+                  "sampleCode": "366F004A",
+                  "colorCode": "18",
+                  "sizeCode": "GSH280"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "09": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/361353/item/usgoods_09_361353_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1622",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "184"
+                },
+                "us": {
+                  "height": "72.4"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362056",
+                  "sampleCode": "327H002C",
+                  "colorCode": "09",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362876",
+                  "sampleCode": "347H024A",
+                  "colorCode": "12",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361983",
+                  "sampleCode": "377H068A",
+                  "colorCode": "00",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "360777",
+                  "sampleCode": "366F078A",
+                  "colorCode": "09",
+                  "sizeCode": "GML004"
+                },
+                {
+                  "itemId": "361086",
+                  "sampleCode": "366F004A",
+                  "colorCode": "18",
+                  "sizeCode": "GSH280"
+                },
+                {
+                  "itemId": "362116",
+                  "sampleCode": "367H032A",
+                  "colorCode": "36",
+                  "sizeCode": "NCL999"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        }
+      },
+      "sub": [
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/361353/sub/usgoods_361353_sub18_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/361353/sub/usgoods_361353_sub19_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "video": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361353/subvideo/goods_361353_sub28_video_3x4.mp4",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361353/sub/goods_361353_sub51_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361353/sub/goods_361353_sub52_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361353/sub/goods_361353_sub53_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361353/sub/goods_361353_sub54_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361353/sub/goods_361353_sub81_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361353/sub/goods_361353_sub82_3x4.jpg",
+          "showProductsInImageLink": false
+        }
+      ]
+    },
+    "colors": [
+      {
+        "code": "GCL07",
+        "displayCode": "07",
+        "name": "GRAY",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "GRAY"
+      },
+      {
+        "code": "GCL09",
+        "displayCode": "09",
+        "name": "BLACK",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BLACK"
+      },
+      {
+        "code": "GCL67",
+        "displayCode": "67",
+        "name": "BLUE",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BLUE"
+      }
+    ]
+  },
+  "E361525-000_00": {
+    "productId": "E361525-000",
+    "priceGroup": "00",
+    "name": "Cotton Boxy T-Shirt | Long",
+    "images": {
+      "chip": {
+        "00": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361525/chip/goods_00_361525_chip.jpg",
+        "09": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361525/chip/goods_09_361525_chip.jpg"
+      },
+      "features": [
+        {
+          "imageUrl": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/361525/feature/usgoods_361525_feature1.jpg",
+          "text": "Cotton jersey material becomes more comfy with every wash."
+        }
+      ],
+      "main": {
+        "00": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/361525/item/usgoods_00_361525_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1666",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "186"
+                },
+                "us": {
+                  "height": "73.2"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "363690",
+                  "sampleCode": "347H057A",
+                  "colorCode": "00",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362060",
+                  "sampleCode": "327H096C",
+                  "colorCode": "58",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362033",
+                  "sampleCode": "377N010B",
+                  "colorCode": "10",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "360721",
+                  "sampleCode": "376F093A",
+                  "colorCode": "01",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "360793",
+                  "sampleCode": "366F009A",
+                  "colorCode": "09",
+                  "sizeCode": "GSH280"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "09": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/361525/item/usgoods_09_361525_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1642",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "183"
+                },
+                "us": {
+                  "height": "72"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "363690",
+                  "sampleCode": "347H057A",
+                  "colorCode": "09",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362052",
+                  "sampleCode": "327H007C",
+                  "colorCode": "65",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362033",
+                  "sampleCode": "377N010B",
+                  "colorCode": "61",
+                  "sizeCode": "GML005"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        }
+      },
+      "sub": [
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/361525/sub/usgoods_361525_sub3_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1640",
+              "modelGender": "Women",
+              "modelSize": {
+                "universal": {
+                  "height": "170"
+                },
+                "us": {
+                  "height": "66.9"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "363690",
+                  "sampleCode": "347H057A",
+                  "colorCode": "09",
+                  "sizeCode": "GML004"
+                },
+                {
+                  "itemId": "363103",
+                  "sampleCode": "247H003C",
+                  "colorCode": "01",
+                  "sizeCode": "GML004"
+                },
+                {
+                  "itemId": "362117",
+                  "sampleCode": "327H096B",
+                  "colorCode": "08",
+                  "sizeCode": "GML003"
+                },
+                {
+                  "itemId": "360970",
+                  "sampleCode": "266F140A",
+                  "colorCode": "09",
+                  "sizeCode": "FRE900"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Women"
+          ],
+          "showProductsInImageLink": true
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/361525/sub/usgoods_361525_sub10_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1666",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "186"
+                },
+                "us": {
+                  "height": "73.2"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "363690",
+                  "sampleCode": "347H057A",
+                  "colorCode": "00",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362060",
+                  "sampleCode": "327H096C",
+                  "colorCode": "58",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362033",
+                  "sampleCode": "377N010B",
+                  "colorCode": "10",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "360721",
+                  "sampleCode": "376F093A",
+                  "colorCode": "01",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "360793",
+                  "sampleCode": "366F009A",
+                  "colorCode": "09",
+                  "sizeCode": "GSH280"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "showProductsInImageLink": true
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/361525/sub/usgoods_361525_sub18_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/361525/sub/usgoods_361525_sub19_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "video": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361525/subvideo/goods_361525_sub28_video_3x4.mp4",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361525/sub/goods_361525_sub51_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361525/sub/goods_361525_sub52_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361525/sub/goods_361525_sub81_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361525/sub/goods_361525_sub82_3x4.jpg",
+          "showProductsInImageLink": false
+        }
+      ]
+    },
+    "colors": [
+      {
+        "code": "GCL00",
+        "displayCode": "00",
+        "name": "WHITE",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "WHITE"
+      },
+      {
+        "code": "GCL09",
+        "displayCode": "09",
+        "name": "BLACK",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BLACK"
+      }
+    ]
+  },
+  "E361573-000_00": {
+    "productId": "E361573-000",
+    "priceGroup": "00",
+    "name": "Washed Cotton Boxy T-Shirt | Long",
+    "images": {
+      "chip": {
+        "36": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361573/chip/goods_36_361573_chip.jpg",
+        "56": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361573/chip/goods_56_361573_chip.jpg",
+        "62": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361573/chip/goods_62_361573_chip.jpg",
+        "08": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361573/chip/goods_08_361573_chip.jpg"
+      },
+      "features": [
+        {
+          "imageUrl": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/361573/feature/usgoods_361573_feature1.jpg",
+          "text": "Main body made from cotton jersey material, garment-washed for an authentic vintage look."
+        }
+      ],
+      "main": {
+        "36": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/361573/item/usgoods_36_361573_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1672",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "184"
+                },
+                "us": {
+                  "height": "72.4"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "363691",
+                  "sampleCode": "347H037A",
+                  "colorCode": "36",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362060",
+                  "sampleCode": "327H096C",
+                  "colorCode": "01",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "360769",
+                  "sampleCode": "366F071A",
+                  "colorCode": "37",
+                  "sizeCode": "NCL999"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "56": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/361573/item/usgoods_56_361573_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1311",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "186"
+                },
+                "us": {
+                  "height": "73.2"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "361573",
+                  "sampleCode": "346F046A",
+                  "colorCode": "56",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362645",
+                  "sampleCode": "326F096G",
+                  "colorCode": "36",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "360970",
+                  "sampleCode": "266F140A",
+                  "colorCode": "54",
+                  "sizeCode": "NCL999"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "62": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/361573/item/usgoods_62_361573_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1642",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "183"
+                },
+                "us": {
+                  "height": "72"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "363691",
+                  "sampleCode": "347H037A",
+                  "colorCode": "62",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362421",
+                  "sampleCode": "327H072C",
+                  "colorCode": "32",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362105",
+                  "sampleCode": "367H088A",
+                  "colorCode": "38",
+                  "sizeCode": "GML004"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "08": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/361573/item/usgoods_08_361573_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1666",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "186"
+                },
+                "us": {
+                  "height": "73.2"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "363691",
+                  "sampleCode": "347H037A",
+                  "colorCode": "08",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362053",
+                  "sampleCode": "327H007F",
+                  "colorCode": "64",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "360721",
+                  "sampleCode": "376F093A",
+                  "colorCode": "01",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "360793",
+                  "sampleCode": "366F009A",
+                  "colorCode": "09",
+                  "sizeCode": "GSH280"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        }
+      },
+      "sub": [
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/361573/sub/usgoods_361573_sub3_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1640",
+              "modelGender": "Women",
+              "modelSize": {
+                "universal": {
+                  "height": "170"
+                },
+                "us": {
+                  "height": "66.9"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "363691",
+                  "sampleCode": "347H037A",
+                  "colorCode": "62",
+                  "sizeCode": "GML004"
+                },
+                {
+                  "itemId": "361954",
+                  "sampleCode": "227H078A",
+                  "colorCode": "01",
+                  "sizeCode": "GML004"
+                },
+                {
+                  "itemId": "362295",
+                  "sampleCode": "367H045A",
+                  "colorCode": "12",
+                  "sizeCode": "FRE900"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Women"
+          ],
+          "showProductsInImageLink": true
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/361573/sub/usgoods_361573_sub10_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1666",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "186"
+                },
+                "us": {
+                  "height": "73.2"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "363691",
+                  "sampleCode": "347H037A",
+                  "colorCode": "08",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362053",
+                  "sampleCode": "327H007F",
+                  "colorCode": "64",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "360721",
+                  "sampleCode": "376F093A",
+                  "colorCode": "01",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "360793",
+                  "sampleCode": "366F009A",
+                  "colorCode": "09",
+                  "sizeCode": "GSH280"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "showProductsInImageLink": true
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/361573/sub/usgoods_361573_sub18_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/361573/sub/usgoods_361573_sub19_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "video": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361573/subvideo/goods_361573_sub28_video_3x4.mp4",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361573/sub/goods_361573_sub51_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361573/sub/goods_361573_sub52_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361573/sub/goods_361573_sub53_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361573/sub/goods_361573_sub54_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361573/sub/goods_361573_sub81_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/361573/sub/goods_361573_sub82_3x4.jpg",
+          "showProductsInImageLink": false
+        }
+      ]
+    },
+    "colors": [
+      {
+        "code": "GCL08",
+        "displayCode": "08",
+        "name": "DARK GRAY",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "GRAY"
+      },
+      {
+        "code": "GCL56",
+        "displayCode": "56",
+        "name": "OLIVE",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "GREEN"
+      },
+      {
+        "code": "GCL62",
+        "displayCode": "62",
+        "name": "BLUE",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BLUE"
+      }
+    ]
+  },
+  "E362412-000_00": {
+    "productId": "E362412-000",
+    "priceGroup": "00",
+    "name": "Sweat Look Knit Half-Zip Sweater",
+    "images": {
+      "chip": {
+        "65": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/362412/chip/goods_65_362412_chip.jpg",
+        "05": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/362412/chip/goods_05_362412_chip.jpg",
+        "09": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/362412/chip/goods_09_362412_chip.jpg"
+      },
+      "features": [
+        {
+          "imageUrl": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/362412/feature/usgoods_362412_feature1.jpg",
+          "text": "Wear the collar open or closed for a variety of looks."
+        }
+      ],
+      "main": {
+        "65": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/362412/item/usgoods_65_362412_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1643",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "187"
+                },
+                "us": {
+                  "height": "73.6"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362412",
+                  "sampleCode": "357H031A",
+                  "colorCode": "65",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361888",
+                  "sampleCode": "347N002A",
+                  "colorCode": "00",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "363239",
+                  "sampleCode": "327H055D",
+                  "colorCode": "69",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361345",
+                  "sampleCode": "376F069B",
+                  "colorCode": "61",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "360788",
+                  "sampleCode": "366F014A",
+                  "colorCode": "09",
+                  "sizeCode": "GSH280"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "05": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/362412/item/usgoods_05_362412_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1642",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "183"
+                },
+                "us": {
+                  "height": "72"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362412",
+                  "sampleCode": "357H031A",
+                  "colorCode": "05",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361861",
+                  "sampleCode": "337H018A",
+                  "colorCode": "40",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362058",
+                  "sampleCode": "327H037C",
+                  "colorCode": "08",
+                  "sizeCode": "GML005"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "09": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/362412/item/usgoods_09_362412_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1642",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "183"
+                },
+                "us": {
+                  "height": "72"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362412",
+                  "sampleCode": "357H031A",
+                  "colorCode": "09",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362250",
+                  "sampleCode": "327H055A",
+                  "colorCode": "09",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "358959",
+                  "sampleCode": "376N001B",
+                  "colorCode": "00",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362116",
+                  "sampleCode": "367H032A",
+                  "colorCode": "09",
+                  "sizeCode": "NCL999"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        }
+      },
+      "sub": [
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/362412/sub/usgoods_362412_sub3_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1664",
+              "modelGender": "Women",
+              "modelSize": {
+                "universal": {
+                  "height": "170"
+                },
+                "us": {
+                  "height": "66.9"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362412",
+                  "sampleCode": "357H031A",
+                  "colorCode": "09",
+                  "sizeCode": "GML004"
+                },
+                {
+                  "itemId": "362774",
+                  "sampleCode": "237H005A",
+                  "colorCode": "61",
+                  "sizeCode": "GML004"
+                },
+                {
+                  "itemId": "363044",
+                  "sampleCode": "227H054B",
+                  "colorCode": "69",
+                  "sizeCode": "GML004"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Women"
+          ],
+          "colorCode": "09",
+          "showProductsInImageLink": true
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/362412/sub/usgoods_362412_sub10_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1643",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "187"
+                },
+                "us": {
+                  "height": "73.6"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362412",
+                  "sampleCode": "357H031A",
+                  "colorCode": "65",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361888",
+                  "sampleCode": "347N002A",
+                  "colorCode": "00",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "363239",
+                  "sampleCode": "327H055D",
+                  "colorCode": "69",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361345",
+                  "sampleCode": "376F069B",
+                  "colorCode": "61",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "360788",
+                  "sampleCode": "366F014A",
+                  "colorCode": "09",
+                  "sizeCode": "GSH280"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "colorCode": "65",
+          "showProductsInImageLink": true
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/362412/sub/usgoods_362412_sub18_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/362412/sub/usgoods_362412_sub19_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "video": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/362412/subvideo/goods_362412_sub28_video_3x4.mp4",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/362412/sub/goods_362412_sub51_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/362412/sub/goods_362412_sub52_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/362412/sub/goods_362412_sub53_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/362412/sub/goods_362412_sub81_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/362412/sub/goods_362412_sub82_3x4.jpg",
+          "showProductsInImageLink": false
+        }
+      ]
+    },
+    "colors": [
+      {
+        "code": "GCL05",
+        "displayCode": "05",
+        "name": "GRAY",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "GRAY"
+      },
+      {
+        "code": "GCL09",
+        "displayCode": "09",
+        "name": "BLACK",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BLACK"
+      },
+      {
+        "code": "GCL65",
+        "displayCode": "65",
+        "name": "BLUE",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BLUE"
+      }
+    ]
+  },
+  "E362415-000_00": {
+    "productId": "E362415-000",
+    "priceGroup": "00",
+    "name": "Sweat Look Knit Crew Neck Sweater",
+    "images": {
+      "chip": {
+        "11": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/362415/chip/goods_11_362415_chip.jpg",
+        "01": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/362415/chip/goods_01_362415_chip.jpg",
+        "05": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/362415/chip/goods_05_362415_chip.jpg",
+        "09": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/362415/chip/goods_09_362415_chip.jpg"
+      },
+      "features": [
+        {
+          "imageUrl": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/362415/feature/usgoods_362415_feature1.jpg",
+          "text": "As easy to wear as a sweatshirt, in just the right thickness. Smooth surface for exceptional comfort."
+        }
+      ],
+      "main": {
+        "11": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/362415/item/usgoods_11_362415_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1643",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "187"
+                },
+                "us": {
+                  "height": "73.6"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362415",
+                  "sampleCode": "357H030B",
+                  "colorCode": "11",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361861",
+                  "sampleCode": "337H018A",
+                  "colorCode": "00",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362053",
+                  "sampleCode": "327H007G",
+                  "colorCode": "05",
+                  "sizeCode": "GML005"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "01": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/362415/item/usgoods_01_362415_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1643",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "187"
+                },
+                "us": {
+                  "height": "73.6"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362415",
+                  "sampleCode": "357H030B",
+                  "colorCode": "01",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361888",
+                  "sampleCode": "347N002A",
+                  "colorCode": "61",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362059",
+                  "sampleCode": "327H037D",
+                  "colorCode": "09",
+                  "sizeCode": "GML005"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "05": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/362415/item/usgoods_05_362415_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1642",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "183"
+                },
+                "us": {
+                  "height": "72"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362415",
+                  "sampleCode": "357H030B",
+                  "colorCode": "05",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361888",
+                  "sampleCode": "347N002A",
+                  "colorCode": "00",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362412",
+                  "sampleCode": "357H031A",
+                  "colorCode": "05",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "363239",
+                  "sampleCode": "327H055D",
+                  "colorCode": "06",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "360729",
+                  "sampleCode": "376F101A",
+                  "colorCode": "08",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "360788",
+                  "sampleCode": "366F014A",
+                  "colorCode": "09",
+                  "sizeCode": "GSH280"
+                },
+                {
+                  "itemId": "362116",
+                  "sampleCode": "367H032A",
+                  "colorCode": "02",
+                  "sizeCode": "NCL999"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "09": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/362415/item/usgoods_09_362415_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1546",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "175"
+                },
+                "us": {
+                  "height": "68.9"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362415",
+                  "sampleCode": "357H030B",
+                  "colorCode": "09",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361573",
+                  "sampleCode": "346F046A",
+                  "colorCode": "08",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "363291",
+                  "sampleCode": "327H007K",
+                  "colorCode": "05",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362116",
+                  "sampleCode": "367H032A",
+                  "colorCode": "09",
+                  "sizeCode": "NCL999"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        }
+      },
+      "sub": [
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/362415/sub/usgoods_362415_sub3_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1668",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "170"
+                },
+                "us": {
+                  "height": "66.9"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362415",
+                  "sampleCode": "357H030B",
+                  "colorCode": "01",
+                  "sizeCode": "GML004"
+                },
+                {
+                  "itemId": "361888",
+                  "sampleCode": "347N002A",
+                  "colorCode": "54",
+                  "sizeCode": "GML004"
+                },
+                {
+                  "itemId": "362060",
+                  "sampleCode": "327H096C",
+                  "colorCode": "58",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362116",
+                  "sampleCode": "367H032A",
+                  "colorCode": "36",
+                  "sizeCode": "FRE900"
+                },
+                {
+                  "itemId": "362485",
+                  "sampleCode": "266F050A",
+                  "colorCode": "37",
+                  "sizeCode": "FRE900"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "colorCode": "01",
+          "showProductsInImageLink": true
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/362415/sub/usgoods_362415_sub10_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1642",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "183"
+                },
+                "us": {
+                  "height": "72"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362415",
+                  "sampleCode": "357H030B",
+                  "colorCode": "05",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361888",
+                  "sampleCode": "347N002A",
+                  "colorCode": "00",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362412",
+                  "sampleCode": "357H031A",
+                  "colorCode": "05",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "363239",
+                  "sampleCode": "327H055D",
+                  "colorCode": "06",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "360729",
+                  "sampleCode": "376F101A",
+                  "colorCode": "08",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "360788",
+                  "sampleCode": "366F014A",
+                  "colorCode": "09",
+                  "sizeCode": "GSH280"
+                },
+                {
+                  "itemId": "362116",
+                  "sampleCode": "367H032A",
+                  "colorCode": "02",
+                  "sizeCode": "NCL999"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "colorCode": "05",
+          "showProductsInImageLink": true
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/362415/sub/usgoods_362415_sub18_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/362415/sub/usgoods_362415_sub19_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "video": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/362415/subvideo/goods_362415_sub28_video_3x4.mp4",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/362415/sub/goods_362415_sub51_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/362415/sub/goods_362415_sub52_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/362415/sub/goods_362415_sub53_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/362415/sub/goods_362415_sub54_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/362415/sub/goods_362415_sub81_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/362415/sub/goods_362415_sub82_3x4.jpg",
+          "showProductsInImageLink": false
+        }
+      ]
+    },
+    "colors": [
+      {
+        "code": "GCL01",
+        "displayCode": "01",
+        "name": "OFF WHITE",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "WHITE"
+      },
+      {
+        "code": "GCL05",
+        "displayCode": "05",
+        "name": "GRAY",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "GRAY"
+      },
+      {
+        "code": "GCL09",
+        "displayCode": "09",
+        "name": "BLACK",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BLACK"
+      },
+      {
+        "code": "GCL11",
+        "displayCode": "11",
+        "name": "PINK",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "PINK"
+      }
+    ]
+  },
+  "E362876-000_00": {
+    "productId": "E362876-000",
+    "priceGroup": "00",
+    "name": "Light Weight Sweatshirt",
+    "images": {
+      "chip": {
+        "12": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/362876/chip/goods_12_362876_chip.jpg",
+        "76": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/362876/chip/goods_76_362876_chip.jpg",
+        "02": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/362876/chip/goods_02_362876_chip.jpg",
+        "08": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/362876/chip/goods_08_362876_chip.jpg",
+        "09": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/362876/chip/goods_09_362876_chip.jpg"
+      },
+      "features": [
+        {
+          "imageUrl": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/362876/feature/usgoods_362876_feature1.jpg",
+          "text": "Lightweight, comfortable sweat material for transitional styling."
+        },
+        {
+          "imageUrl": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/362876/feature/usgoods_362876_feature2.jpg",
+          "text": "Classic details include raglan sleeves and stitching across the seams. Seam lines designed for durability and comfort."
+        }
+      ],
+      "main": {
+        "12": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/362876/item/usgoods_12_362876_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1643",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "187"
+                },
+                "us": {
+                  "height": "73.6"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362876",
+                  "sampleCode": "347H024A",
+                  "colorCode": "12",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362234",
+                  "sampleCode": "337H022C",
+                  "colorCode": "15",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361524",
+                  "sampleCode": "346F010A",
+                  "colorCode": "02",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "360392",
+                  "sampleCode": "326F003A",
+                  "colorCode": "65",
+                  "sizeCode": "GML005"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "76": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/362876/item/usgoods_76_362876_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1643",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "187"
+                },
+                "us": {
+                  "height": "73.6"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362876",
+                  "sampleCode": "347H024A",
+                  "colorCode": "76",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361900",
+                  "sampleCode": "347H048A",
+                  "colorCode": "51",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "363004",
+                  "sampleCode": "327H098C",
+                  "colorCode": "55",
+                  "sizeCode": "GML005"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "02": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/362876/item/usgoods_02_362876_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1643",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "187"
+                },
+                "us": {
+                  "height": "73.6"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362876",
+                  "sampleCode": "347H024A",
+                  "colorCode": "02",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361901",
+                  "sampleCode": "347N006E",
+                  "colorCode": "76",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362052",
+                  "sampleCode": "327H007B",
+                  "colorCode": "05",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "360721",
+                  "sampleCode": "376F093A",
+                  "colorCode": "07",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "361086",
+                  "sampleCode": "366F004A",
+                  "colorCode": "06",
+                  "sizeCode": "GSH280"
+                },
+                {
+                  "itemId": "362105",
+                  "sampleCode": "367H088A",
+                  "colorCode": "09",
+                  "sizeCode": "GML004"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "08": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/362876/item/usgoods_08_362876_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1642",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "183"
+                },
+                "us": {
+                  "height": "72"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362876",
+                  "sampleCode": "347H024B",
+                  "colorCode": "08",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362820",
+                  "sampleCode": "347H006A",
+                  "colorCode": "78",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362117",
+                  "sampleCode": "327H096B",
+                  "colorCode": "08",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "360997",
+                  "sampleCode": "266F141A",
+                  "colorCode": "17",
+                  "sizeCode": "NCL999"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "09": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/362876/item/usgoods_09_362876_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1546",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "175"
+                },
+                "us": {
+                  "height": "68.9"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362876",
+                  "sampleCode": "347H024A",
+                  "colorCode": "09",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "363692",
+                  "sampleCode": "347H049A",
+                  "colorCode": "55",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "363291",
+                  "sampleCode": "327H007J",
+                  "colorCode": "64",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362105",
+                  "sampleCode": "367H088A",
+                  "colorCode": "09",
+                  "sizeCode": "NCL999"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        }
+      },
+      "sub": [
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/362876/sub/usgoods_362876_sub3_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1650",
+              "modelGender": "Women",
+              "modelSize": {
+                "universal": {
+                  "height": "172"
+                },
+                "us": {
+                  "height": "67.7"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362876",
+                  "sampleCode": "347H024A",
+                  "colorCode": "12",
+                  "sizeCode": "GML004"
+                },
+                {
+                  "itemId": "364060",
+                  "sampleCode": "247H031A",
+                  "colorCode": "71",
+                  "sizeCode": "GML004"
+                },
+                {
+                  "itemId": "361958",
+                  "sampleCode": "227H064M",
+                  "colorCode": "10",
+                  "sizeCode": "GML004"
+                },
+                {
+                  "itemId": "362116",
+                  "sampleCode": "367H032A",
+                  "colorCode": "02",
+                  "sizeCode": "FRE900"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Women"
+          ],
+          "colorCode": "12",
+          "showProductsInImageLink": true
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/362876/sub/usgoods_362876_sub10_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1643",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "187"
+                },
+                "us": {
+                  "height": "73.6"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "362876",
+                  "sampleCode": "347H024A",
+                  "colorCode": "02",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361901",
+                  "sampleCode": "347N006E",
+                  "colorCode": "76",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362052",
+                  "sampleCode": "327H007B",
+                  "colorCode": "05",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "360721",
+                  "sampleCode": "376F093A",
+                  "colorCode": "07",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "361086",
+                  "sampleCode": "366F004A",
+                  "colorCode": "06",
+                  "sizeCode": "GSH280"
+                },
+                {
+                  "itemId": "362105",
+                  "sampleCode": "367H088A",
+                  "colorCode": "09",
+                  "sizeCode": "GML004"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "colorCode": "02",
+          "showProductsInImageLink": true
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/362876/sub/usgoods_362876_sub18_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/362876/sub/usgoods_362876_sub19_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "video": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/362876/subvideo/goods_362876_sub28_video_3x4.mp4",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/362876/sub/goods_362876_sub31_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/362876/sub/goods_362876_sub51_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/362876/sub/goods_362876_sub52_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/362876/sub/goods_362876_sub53_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/362876/sub/goods_362876_sub54_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/362876/sub/goods_362876_sub55_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/362876/sub/goods_362876_sub81_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/362876/sub/goods_362876_sub82_3x4.jpg",
+          "showProductsInImageLink": false
+        }
+      ]
+    },
+    "colors": [
+      {
+        "code": "GCL02",
+        "displayCode": "02",
+        "name": "LIGHT GRAY",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "GRAY"
+      },
+      {
+        "code": "GCL08",
+        "displayCode": "08",
+        "name": "DARK GRAY",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "GRAY"
+      },
+      {
+        "code": "GCL09",
+        "displayCode": "09",
+        "name": "BLACK",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BLACK"
+      },
+      {
+        "code": "GCL12",
+        "displayCode": "12",
+        "name": "PINK",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "PINK"
+      },
+      {
+        "code": "GCL76",
+        "displayCode": "76",
+        "name": "PURPLE",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "PURPLE"
+      }
+    ]
+  },
+  "E363174-000_00": {
+    "productId": "E363174-000",
+    "priceGroup": "00",
+    "name": "Fine Gauge Knit Striped Skipper Polo Shirt",
+    "images": {
+      "chip": {
+        "54": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/363174/chip/goods_54_363174_chip.jpg",
+        "65": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/363174/chip/goods_65_363174_chip.jpg"
+      },
+      "main": {
+        "54": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/363174/item/usgoods_54_363174_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1642",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "183"
+                },
+                "us": {
+                  "height": "72"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "363174",
+                  "sampleCode": "357H018A",
+                  "colorCode": "54",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362420",
+                  "sampleCode": "327H072B",
+                  "colorCode": "32",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362105",
+                  "sampleCode": "367H088A",
+                  "colorCode": "38",
+                  "sizeCode": "NCL999"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "65": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/363174/item/usgoods_65_363174_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1643",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "187"
+                },
+                "us": {
+                  "height": "73.6"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "363174",
+                  "sampleCode": "357H018A",
+                  "colorCode": "65",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "363131",
+                  "sampleCode": "327H065B",
+                  "colorCode": "36",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "358959",
+                  "sampleCode": "376N001B",
+                  "colorCode": "00",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "360732",
+                  "sampleCode": "376F072A",
+                  "colorCode": "38",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "361086",
+                  "sampleCode": "366F004A",
+                  "colorCode": "06",
+                  "sizeCode": "GSH280"
+                },
+                {
+                  "itemId": "362114",
+                  "sampleCode": "367H094A",
+                  "colorCode": "38",
+                  "sizeCode": "NCL999"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        }
+      },
+      "sub": [
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/363174/sub/usgoods_363174_sub10_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1643",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "187"
+                },
+                "us": {
+                  "height": "73.6"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "363174",
+                  "sampleCode": "357H018A",
+                  "colorCode": "65",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "363131",
+                  "sampleCode": "327H065B",
+                  "colorCode": "36",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "358959",
+                  "sampleCode": "376N001B",
+                  "colorCode": "00",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "360732",
+                  "sampleCode": "376F072A",
+                  "colorCode": "38",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "361086",
+                  "sampleCode": "366F004A",
+                  "colorCode": "06",
+                  "sizeCode": "GSH280"
+                },
+                {
+                  "itemId": "362114",
+                  "sampleCode": "367H094A",
+                  "colorCode": "38",
+                  "sizeCode": "NCL999"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "colorCode": "65",
+          "showProductsInImageLink": true
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/363174/sub/usgoods_363174_sub18_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/363174/sub/usgoods_363174_sub19_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/363174/sub/goods_363174_sub51_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/363174/sub/goods_363174_sub52_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/363174/sub/goods_363174_sub81_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/363174/sub/goods_363174_sub82_3x4.jpg",
+          "showProductsInImageLink": false
+        }
+      ]
+    },
+    "colors": [
+      {
+        "code": "GCL54",
+        "displayCode": "54",
+        "name": "GREEN",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "GREEN"
+      },
+      {
+        "code": "GCL65",
+        "displayCode": "65",
+        "name": "BLUE",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BLUE"
+      }
+    ]
+  },
+  "E363500-000_00": {
+    "productId": "E363500-000",
+    "priceGroup": "00",
+    "name": "Heavy Weight Sweat Shorts | Bicolor",
+    "images": {
+      "chip": {
+        "69": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/363500/chip/goods_69_363500_chip.jpg",
+        "03": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/363500/chip/goods_03_363500_chip.jpg"
+      },
+      "main": {
+        "69": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/363500/item/usgoods_69_363500_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1642",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "183"
+                },
+                "us": {
+                  "height": "72"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "363500",
+                  "sampleCode": "326F049A",
+                  "colorCode": "69",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "360698",
+                  "sampleCode": "336F014B",
+                  "colorCode": "61",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "360442",
+                  "sampleCode": "346F015A",
+                  "colorCode": "03",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "360721",
+                  "sampleCode": "376F093A",
+                  "colorCode": "01",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "360788",
+                  "sampleCode": "366F014A",
+                  "colorCode": "09",
+                  "sizeCode": "GSH280"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        },
+        "03": {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/363500/item/usgoods_03_363500_3x4.jpg",
+          "model": [
+            {
+              "modelId": "1643",
+              "modelGender": "Men",
+              "modelSize": {
+                "universal": {
+                  "height": "187"
+                },
+                "us": {
+                  "height": "73.6"
+                }
+              },
+              "modelExpirationDate": {
+                "nh": "",
+                "sh": ""
+              },
+              "products": [
+                {
+                  "itemId": "363500",
+                  "sampleCode": "326F049A",
+                  "colorCode": "03",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361577",
+                  "sampleCode": "346F058A",
+                  "colorCode": "00",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "362874",
+                  "sampleCode": "346F071A",
+                  "colorCode": "69",
+                  "sizeCode": "GML005"
+                },
+                {
+                  "itemId": "361596",
+                  "sampleCode": "376F121A",
+                  "colorCode": "03",
+                  "sizeCode": "MCM025"
+                },
+                {
+                  "itemId": "361086",
+                  "sampleCode": "366F004A",
+                  "colorCode": "06",
+                  "sizeCode": "GSH280"
+                }
+              ]
+            }
+          ],
+          "gender": [
+            "Men"
+          ],
+          "productCombinations": [],
+          "showProductsInImageLink": true
+        }
+      },
+      "sub": [
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/363500/sub/usgoods_363500_sub18_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/363500/sub/usgoods_363500_sub19_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/363500/sub/goods_363500_sub31_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/363500/sub/goods_363500_sub51_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/363500/sub/goods_363500_sub52_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/363500/sub/goods_363500_sub53_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/363500/sub/goods_363500_sub81_3x4.jpg",
+          "showProductsInImageLink": false
+        },
+        {
+          "image": "https://image.uniqlo.com/GU/ST3/WesternCommon/imagesgoods/363500/sub/goods_363500_sub82_3x4.jpg",
+          "showProductsInImageLink": false
+        }
+      ]
+    },
+    "colors": [
+      {
+        "code": "GCL03",
+        "displayCode": "03",
+        "name": "GRAY",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "GRAY"
+      },
+      {
+        "code": "GCL69",
+        "displayCode": "69",
+        "name": "NAVY",
+        "display": {
+          "showFlag": true,
+          "chipType": 0
+        },
+        "filterCode": "BLUE"
+      }
+    ]
+  }
+}
