@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-26",
+  "market": "us",
+  "scope": "full-daily",
+  "complete": true,
+  "id_complete": true,
+  "products": 12,
+  "photos": 15,
+  "details": 2479,
+  "changes": {
+    "added": 0,
+    "changed": 0,
+    "absent": 0
+  },
+  "reused": 24285,
+  "compared": 162,
+  "checked": 24447,
+  "total": 24447,
+  "threshold": 0.363,
+  "matched": 47,
+  "errors": 0,
+  "new_candidates": 0
+}
