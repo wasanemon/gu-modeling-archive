@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-26",
+  "market": "jp",
+  "scope": "daily",
+  "complete": true,
+  "id_complete": true,
+  "products": 19,
+  "photos": 25,
+  "details": 1260,
+  "changes": {
+    "added": 2,
+    "changed": 0,
+    "absent": 0
+  },
+  "checked": 199,
+  "total": 199,
+  "threshold": 0.363,
+  "matched": 4,
+  "errors": 0,
+  "new_candidates": 0
+}
