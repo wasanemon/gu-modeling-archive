@@ -2,10 +2,11 @@
 
 毎朝8時（日本時間）から日米の全商品を確認します。モデルID一致分を保存し、それ以外の写真は顔の類似度で候補を選びます。
 
-## 日本版　2026-12-27　25枚
+## 日本版　2026-12-28　27枚
 
 [保存写真](jp/photos)　·　[実行記録](jp/runs)　·　[追加候補](jp/shortlist/README.md)
 
+<a href="jp/photos/b6d9c6daa6600a44661d07db9b814dc571336f8dd6564931d702b8302e747a0e.jpg"><img src="jp/photos/b6d9c6daa6600a44661d07db9b814dc571336f8dd6564931d702b8302e747a0e.jpg" width="190" alt="E361905-000"></a>
 <a href="jp/photos/c25950a2f98f779743d3c855481606c23badd14d67afe2d3f9828a09b913a672.jpg"><img src="jp/photos/c25950a2f98f779743d3c855481606c23badd14d67afe2d3f9828a09b913a672.jpg" width="190" alt="E361889-000"></a>
 <a href="jp/photos/7469c5026dd325b6918d7f25b3122ff710e37535536f1960b08ed8fac79a62c0.jpg"><img src="jp/photos/7469c5026dd325b6918d7f25b3122ff710e37535536f1960b08ed8fac79a62c0.jpg" width="190" alt="E363240-000"></a>
 <a href="jp/photos/535a4dbe188b3f730708747c60138ba2d61c05548ae60b2d663f967a7305d180.jpg"><img src="jp/photos/535a4dbe188b3f730708747c60138ba2d61c05548ae60b2d663f967a7305d180.jpg" width="190" alt="E363176-000"></a>
@@ -23,6 +24,7 @@
 <a href="jp/photos/cd2f0d7b391873399fc87be09a3cbe8ca432db7e49b4fe502979a270a48bd3c9.jpg"><img src="jp/photos/cd2f0d7b391873399fc87be09a3cbe8ca432db7e49b4fe502979a270a48bd3c9.jpg" width="190" alt="E361573-000"></a>
 <a href="jp/photos/33934486c656b20fb9f7e66788d4f19f03b1c9d056bb8f8c2f13ce050eb51a20.jpg"><img src="jp/photos/33934486c656b20fb9f7e66788d4f19f03b1c9d056bb8f8c2f13ce050eb51a20.jpg" width="190" alt="E361525-000"></a>
 <a href="jp/photos/1ad750733a953f0e65e758d161102c6a6edc4739c8e9baa495311dd6e131f07b.jpg"><img src="jp/photos/1ad750733a953f0e65e758d161102c6a6edc4739c8e9baa495311dd6e131f07b.jpg" width="190" alt="E360420-000"></a>
+<a href="jp/photos/28f4f67c28e7e9eaafff127cc2f5921045950375ed516bf70f6ee90e3e63da96.jpg"><img src="jp/photos/28f4f67c28e7e9eaafff127cc2f5921045950375ed516bf70f6ee90e3e63da96.jpg" width="190" alt="E362492-000"></a>
 <a href="jp/photos/db76655eb6a78afec5e27e13c7bd32303b86d484a1026bc902fe41085a8e0efd.jpg"><img src="jp/photos/db76655eb6a78afec5e27e13c7bd32303b86d484a1026bc902fe41085a8e0efd.jpg" width="190" alt="E363174-000"></a>
 <a href="jp/photos/be06ac19d1286992840bbce5295b49a43bf1ac5ac156203466d7a7337ed4fd9b.jpg"><img src="jp/photos/be06ac19d1286992840bbce5295b49a43bf1ac5ac156203466d7a7337ed4fd9b.jpg" width="190" alt="E363500-000"></a>
 <a href="jp/photos/2f59637a993cc6f8788adfc84a3cb2f781ca5b5a972ce54f77ccfa5da4fd16d5.jpg"><img src="jp/photos/2f59637a993cc6f8788adfc84a3cb2f781ca5b5a972ce54f77ccfa5da4fd16d5.jpg" width="190" alt="E361863-000"></a>

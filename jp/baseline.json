@@ -1,6 +1,20 @@
 {
-  "checked": "2026-12-27T08:02:06+09:00",
+  "checked": "2026-12-28T08:03:36+09:00",
   "photos": [
+    {
+      "product": "E361905-000",
+      "group": "00",
+      "name": "スウェT(5分袖)",
+      "page": "https://www.gu-global.com/jp/ja/products/E361905-000/00?colorDisplayCode=09",
+      "color": "09",
+      "slot": "main/09",
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361905/item/jpgoods_09_361905_3x4.jpg",
+      "models": [
+        "1642"
+      ],
+      "sha256": "b6d9c6daa6600a44661d07db9b814dc571336f8dd6564931d702b8302e747a0e",
+      "file": "photos/b6d9c6daa6600a44661d07db9b814dc571336f8dd6564931d702b8302e747a0e.jpg"
+    },
     {
       "product": "E361889-000",
       "group": "00",
@@ -266,6 +280,20 @@
       ],
       "sha256": "1ad750733a953f0e65e758d161102c6a6edc4739c8e9baa495311dd6e131f07b",
       "file": "photos/1ad750733a953f0e65e758d161102c6a6edc4739c8e9baa495311dd6e131f07b.jpg"
+    },
+    {
+      "product": "E362492-000",
+      "group": "00",
+      "name": "ツイルテーラードジャケット",
+      "page": "https://www.gu-global.com/jp/ja/products/E362492-000/00?colorDisplayCode=69",
+      "color": "69",
+      "slot": "main/69",
+      "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362492/item/jpgoods_69_362492_3x4.jpg",
+      "models": [
+        "1642"
+      ],
+      "sha256": "28f4f67c28e7e9eaafff127cc2f5921045950375ed516bf70f6ee90e3e63da96",
+      "file": "photos/28f4f67c28e7e9eaafff127cc2f5921045950375ed516bf70f6ee90e3e63da96.jpg"
     },
     {
       "product": "E363174-000",

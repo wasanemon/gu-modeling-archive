@@ -1674,6 +1674,24 @@
     "priority": false
   },
   {
+    "product": "E362948-000",
+    "group": "00",
+    "name": "パラシュートバルーンパンツ(丈短め)",
+    "page": "https://www.gu-global.com/jp/ja/products/E362948-000/00?colorDisplayCode=67",
+    "color": "67",
+    "slot": "main/67",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362948/item/jpgoods_67_362948_3x4.jpg",
+    "models": [
+      "1397"
+    ],
+    "sha256": "706907452cb18ec3a56d15c2cfc238f0e81ed37753c7164d3c4f8a2a61e07c9a",
+    "file": "shortlist/706907452cb18ec3a56d15c2cfc238f0e81ed37753c7164d3c4f8a2a61e07c9a.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": false
+  },
+  {
     "product": "E362968-000",
     "group": "00",
     "name": "GIRLS2ピースチェックキャミソールT(半袖)",
@@ -1686,6 +1704,24 @@
     ],
     "sha256": "30a101b4db0cbe7a230ebc81900ffa4d56bcc943063ef451fea6cd4fb7b55686",
     "file": "shortlist/30a101b4db0cbe7a230ebc81900ffa4d56bcc943063ef451fea6cd4fb7b55686.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": false
+  },
+  {
+    "product": "E362999-000",
+    "group": "00",
+    "name": "GIRLSコットンラウンジセット(半袖＆ショートパンツ)(フリル)",
+    "page": "https://www.gu-global.com/jp/ja/products/E362999-000/00?colorDisplayCode=69",
+    "color": "69",
+    "slot": "main/69",
+    "url": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/362999/item/jpgoods_69_362999_3x4.jpg",
+    "models": [
+      "1687"
+    ],
+    "sha256": "41b04a1de3cf3d990949828c67fa70f79b5f9ffd35cb672ddf43283eb4bab5f1",
+    "file": "shortlist/41b04a1de3cf3d990949828c67fa70f79b5f9ffd35cb672ddf43283eb4bab5f1.jpg",
     "reasons": [
       "face"
     ],
