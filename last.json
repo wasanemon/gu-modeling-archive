@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-27T15:19:37+09:00",
+  "checked": "2026-12-28T16:14:56+09:00",
   "categories": {
     "sitemap": 2615,
     "redirects": 134
@@ -9,15 +9,15 @@
   "detail_errors": {},
   "image_errors": {},
   "complete": true,
-  "products": 11,
-  "pages": 12,
-  "unique_photos": 14,
-  "placements": 15,
+  "products": 12,
+  "pages": 13,
+  "unique_photos": 15,
+  "placements": 16,
   "initial": false,
-  "run": "runs/2026-12-27",
+  "run": "runs/2026-12-28",
   "changes": {
-    "added": 0,
+    "added": 1,
     "changed": 0,
-    "absent": 1
+    "absent": 0
   }
 }

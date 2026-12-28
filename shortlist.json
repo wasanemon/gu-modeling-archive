@@ -1,21 +1,5 @@
 [
   {
-    "product": "E362415-000",
-    "group": "00",
-    "name": "Sweat Look Knit Crew Neck Sweater",
-    "page": "https://www.gu-global.com/us/en/products/E362415-000/00",
-    "color": null,
-    "slot": "sub/2",
-    "url": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/362415/sub/usgoods_362415_sub18_3x4.jpg",
-    "models": [],
-    "sha256": "59719a21ec899605179a5269ddb6c7c4e02a644d73a1df6ccc4dee2486c1369c",
-    "file": "shortlist/59719a21ec899605179a5269ddb6c7c4e02a644d73a1df6ccc4dee2486c1369c.jpg",
-    "reasons": [
-      "face"
-    ],
-    "priority": true
-  },
-  {
     "product": "E361353-000",
     "group": "00",
     "name": "Slim Jeans",
@@ -26,6 +10,22 @@
     "models": [],
     "sha256": "4c18decd56f2c4810acb87c9d65206841d031bb488f577809ce7f31a8a90fd94",
     "file": "shortlist/4c18decd56f2c4810acb87c9d65206841d031bb488f577809ce7f31a8a90fd94.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": true
+  },
+  {
+    "product": "E362415-000",
+    "group": "00",
+    "name": "Sweat Look Knit Crew Neck Sweater",
+    "page": "https://www.gu-global.com/us/en/products/E362415-000/00",
+    "color": null,
+    "slot": "sub/2",
+    "url": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/362415/sub/usgoods_362415_sub18_3x4.jpg",
+    "models": [],
+    "sha256": "59719a21ec899605179a5269ddb6c7c4e02a644d73a1df6ccc4dee2486c1369c",
+    "file": "shortlist/59719a21ec899605179a5269ddb6c7c4e02a644d73a1df6ccc4dee2486c1369c.jpg",
     "reasons": [
       "face"
     ],
