@@ -16,6 +16,22 @@
     "priority": true
   },
   {
+    "product": "E363005-000",
+    "group": "00",
+    "name": "Dry Multi Striped T-shirt | Long",
+    "page": "https://www.gu-global.com/us/en/products/E363005-000/00",
+    "color": null,
+    "slot": "sub/2",
+    "url": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/363005/sub/usgoods_363005_sub18_3x4.jpg",
+    "models": [],
+    "sha256": "9e4edb7f09e1c41ba26c170a1d14ae9a0d9adefeaf6fe996b828666034dbd1d1",
+    "file": "shortlist/9e4edb7f09e1c41ba26c170a1d14ae9a0d9adefeaf6fe996b828666034dbd1d1.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": true
+  },
+  {
     "product": "E363176-000",
     "group": "00",
     "name": "Fine Gauge Knit Striped V Neck Cardigan",
@@ -1020,6 +1036,42 @@
     ],
     "sha256": "f446d3a6ace7cf5df8dc3a5f31d62abc43d17241da0b37ba8a7a6a555a212ab6",
     "file": "shortlist/f446d3a6ace7cf5df8dc3a5f31d62abc43d17241da0b37ba8a7a6a555a212ab6.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": false
+  },
+  {
+    "product": "E362948-000",
+    "group": "00",
+    "name": "Parachute Balloon Pants | Short",
+    "page": "https://www.gu-global.com/us/en/products/E362948-000/00?colorDisplayCode=67",
+    "color": "67",
+    "slot": "main/67",
+    "url": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/362948/item/usgoods_67_362948_3x4.jpg",
+    "models": [
+      "1397"
+    ],
+    "sha256": "706907452cb18ec3a56d15c2cfc238f0e81ed37753c7164d3c4f8a2a61e07c9a",
+    "file": "shortlist/706907452cb18ec3a56d15c2cfc238f0e81ed37753c7164d3c4f8a2a61e07c9a.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": false
+  },
+  {
+    "product": "E363453-000",
+    "group": "00",
+    "name": "Draped Neck T-Shirt | Long",
+    "page": "https://www.gu-global.com/us/en/products/E363453-000/00?colorDisplayCode=09",
+    "color": "09",
+    "slot": "main/09",
+    "url": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/363453/item/usgoods_09_363453_3x4.jpg",
+    "models": [
+      "1691"
+    ],
+    "sha256": "dad6578b7d747ae50c70902cd6f35cc813215a9948a9b109dc42ec2e3a2ace61",
+    "file": "shortlist/dad6578b7d747ae50c70902cd6f35cc813215a9948a9b109dc42ec2e3a2ace61.jpg",
     "reasons": [
       "face"
     ],
