@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-23",
+  "market": "us",
+  "scope": "daily",
+  "complete": false,
+  "id_complete": false,
+  "error": "US incomplete: 2477 details, 1 errors: [('E363598-000_00', 'HTTP 404')]"
+}

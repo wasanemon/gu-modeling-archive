@@ -1,0 +1,25 @@
+{
+  "checked": "2026-12-23T16:18:36+09:00",
+  "categories": {
+    "sitemap": 2609,
+    "redirects": 132
+  },
+  "listed": 2478,
+  "checked_details": 2477,
+  "detail_errors": {
+    "E363598-000_00": "HTTP 404"
+  },
+  "image_errors": {},
+  "complete": false,
+  "products": 12,
+  "pages": 13,
+  "unique_photos": 15,
+  "placements": 16,
+  "initial": false,
+  "run": "runs/2026-12-23",
+  "changes": {
+    "added": 1,
+    "changed": 0,
+    "absent": 0
+  }
+}

@@ -1,22 +1,24 @@
 {
-  "checked": "2026-12-21T22:21:12+09:00",
+  "checked": "2026-12-23T16:18:36+09:00",
   "categories": {
-    "sitemap": 2595,
-    "redirects": 133
+    "sitemap": 2609,
+    "redirects": 132
   },
-  "listed": 2463,
-  "checked_details": 2463,
-  "detail_errors": {},
+  "listed": 2478,
+  "checked_details": 2477,
+  "detail_errors": {
+    "E363598-000_00": "HTTP 404"
+  },
   "image_errors": {},
-  "complete": true,
+  "complete": false,
   "products": 12,
   "pages": 13,
-  "unique_photos": 16,
-  "placements": 17,
-  "initial": true,
-  "run": "/Users/hitodekai/Desktop/photo/monitoring/model-1642-us/runs/2026-12-21",
+  "unique_photos": 15,
+  "placements": 16,
+  "initial": false,
+  "run": "runs/2026-12-23",
   "changes": {
-    "added": 17,
+    "added": 1,
     "changed": 0,
     "absent": 0
   }
