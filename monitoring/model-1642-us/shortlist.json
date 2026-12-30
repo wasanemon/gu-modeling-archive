@@ -16,6 +16,22 @@
     "priority": true
   },
   {
+    "product": "E363005-000",
+    "group": "00",
+    "name": "Dry Multi Striped T-shirt | Long",
+    "page": "https://www.gu-global.com/us/en/products/E363005-000/00",
+    "color": null,
+    "slot": "sub/2",
+    "url": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/363005/sub/usgoods_363005_sub18_3x4.jpg",
+    "models": [],
+    "sha256": "9e4edb7f09e1c41ba26c170a1d14ae9a0d9adefeaf6fe996b828666034dbd1d1",
+    "file": "shortlist/9e4edb7f09e1c41ba26c170a1d14ae9a0d9adefeaf6fe996b828666034dbd1d1.jpg",
+    "reasons": [
+      "face"
+    ],
+    "priority": true
+  },
+  {
     "product": "E363176-000",
     "group": "00",
     "name": "Fine Gauge Knit Striped V Neck Cardigan",
