@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-29T16:38:31+09:00",
+  "checked": "2026-12-30T16:05:23+09:00",
   "photos": [
     {
       "product": "E360408-000",
@@ -196,6 +196,34 @@
       ],
       "sha256": "98c02f6ef868a19dd99b9b0adff9d4dd41a8939ecf53012df8deffcdb8822c0a",
       "file": "photos/98c02f6ef868a19dd99b9b0adff9d4dd41a8939ecf53012df8deffcdb8822c0a.jpg"
+    },
+    {
+      "product": "E363005-000",
+      "group": "00",
+      "name": "Dry Multi Striped T-shirt | Long",
+      "page": "https://www.gu-global.com/us/en/products/E363005-000/00?colorDisplayCode=69",
+      "color": "69",
+      "slot": "main/69",
+      "url": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/363005/item/usgoods_69_363005_3x4.jpg",
+      "models": [
+        "1642"
+      ],
+      "sha256": "5043af2b7c4f2ce180b3420c6ad2f41bb061677aa88fc9ed3e761833fb0075d9",
+      "file": "photos/5043af2b7c4f2ce180b3420c6ad2f41bb061677aa88fc9ed3e761833fb0075d9.jpg"
+    },
+    {
+      "product": "E363005-000",
+      "group": "00",
+      "name": "Dry Multi Striped T-shirt | Long",
+      "page": "https://www.gu-global.com/us/en/products/E363005-000/00?colorDisplayCode=69",
+      "color": "69",
+      "slot": "sub/1",
+      "url": "https://image.uniqlo.com/GU/ST3/us/imagesgoods/363005/sub/usgoods_363005_sub10_3x4.jpg",
+      "models": [
+        "1642"
+      ],
+      "sha256": "50a1da353349ee1e1b505d5bf2611eb8a024ceaad496b0ca3f00a589e7135b3b",
+      "file": "photos/50a1da353349ee1e1b505d5bf2611eb8a024ceaad496b0ca3f00a589e7135b3b.jpg"
     },
     {
       "product": "E363174-000",
