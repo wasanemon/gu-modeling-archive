@@ -1,0 +1,23 @@
+{
+  "date": "2027-01-01",
+  "market": "jp",
+  "scope": "full-daily",
+  "complete": true,
+  "id_complete": true,
+  "products": 21,
+  "photos": 27,
+  "details": 1230,
+  "changes": {
+    "added": 0,
+    "changed": 0,
+    "absent": 0
+  },
+  "reused": 14522,
+  "compared": 22,
+  "checked": 14544,
+  "total": 14544,
+  "threshold": 0.363,
+  "matched": 84,
+  "errors": 0,
+  "new_candidates": 0
+}
