@@ -1,11 +1,11 @@
 {
-  "checked": "2026-12-30T16:05:23+09:00",
+  "checked": "2026-12-31T16:07:07+09:00",
   "categories": {
-    "sitemap": 2636,
+    "sitemap": 2643,
     "redirects": 133
   },
-  "listed": 2504,
-  "checked_details": 2504,
+  "listed": 2511,
+  "checked_details": 2511,
   "detail_errors": {},
   "image_errors": {},
   "complete": true,
@@ -14,9 +14,9 @@
   "unique_photos": 17,
   "placements": 18,
   "initial": false,
-  "run": "runs/2026-12-30",
+  "run": "runs/2026-12-31",
   "changes": {
-    "added": 2,
+    "added": 0,
     "changed": 0,
     "absent": 0
   }
