@@ -1,8 +1,8 @@
 {
-  "checked": "2027-01-01T16:28:10+09:00",
+  "checked": "2027-01-02T15:58:12+09:00",
   "categories": {
     "WOMEN": 843,
-    "MEN": 500,
+    "MEN": 499,
     "KIDS・TEEN": 180
   },
   "listed": 1233,
@@ -15,7 +15,7 @@
   "unique_photos": 27,
   "placements": 29,
   "initial": false,
-  "run": "runs/2027-01-01",
+  "run": "runs/2027-01-02",
   "changes": {
     "added": 0,
     "changed": 0,
